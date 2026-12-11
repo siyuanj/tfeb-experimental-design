@@ -1,5 +1,227 @@
 # 工作进展
 
+## 2026-12-11 11:45 EST 提交、开 PR 并交第一版作业（Claude 工作线，分支 `claude/materials-primers-20261205`）
+
+### 这次做了什么
+
+- 用户要求（2026-12-11）：“PR 然后先给我交一版作业”。
+- 把此前未提交的改动按主题拆成 5 个本地提交并推送：`cf42e36` 寡核苷酸设计脚本与记录、`331c808` SI 章节、`fc6b2c9` 正文重写与双栏、`2aed03c` 检查脚本与 `.gitignore`、`b220546` 核验记录/STATUS/README/`main.pdf`。之后追加本节所在提交。开 [PR #8](https://github.com/siyuanj/tfeb-experimental-design/pull/8) 到 `main`；未启用自动合并（仓库未开放该功能）。两个“双栏试排”的 STATUS 小节标题里的“未提交”已过时，以本节为准。
+- 提交的作业是学号版 `报告/submission.pdf`（git 忽略，28 页，794,724 字节，SHA-256 `bd668a563c2b73fb2372429c9643c3279755755e4a33f5149469ac17a76a84ad`），由 `b220546` 的源码重建；`pdftotext` 比对：与入库 `main.pdf` 只差作者行的学号，学号全文出现 1 次，入库提交里 0 次。上传到网络学堂“实验报告3：综合实验设计或选修实验报告”，回执在 `10-18 分子生物学实验` 仓库的 `docs/提交回执/2026-12-11-实验报告3/`。
+
+### 现在真实状态
+
+- 服务端回查（2026-12-11 11:33 EST）：已交、未批改，提交日期 2026-12-12 00:33（北京时间），附件哈希与本地一致（`matches_local=true`）。截止 2026-12-24 23:59。
+- PR #8：开启时 0 项检查（仓库没有 CI）；本节之前的 5 个提交已推送。
+
+### 卡在哪
+
+- 无。
+
+### 还没验证的
+
+- 第二作者宋子彦的学号在提交版中为空；作者贡献声明是计划分工，实际贡献由用户确认。
+- 前面各节已列的限制不变：寡核苷酸与质粒只做了计算设计；阈值为预设；Addgene 66800 全序列、pGL3-Promoter/pRL-TK 货号未核；缩小后的图 1、图 3 的印刷可读性与课程对版式的要求未核。
+- 提交前 4 个中间提交各自不能单独编译，只有分支末端可以。
+
+### 要用户定的
+
+- 补上宋子彦的学号并确认作者贡献后，是否在截止前重交一版。
+- 是否合并 PR #8。
+
+## 2026-12-11 11:35 EST 正文改为双栏并应用到正式报告（Claude 工作线，分支 `claude/materials-primers-20261205`，未提交）
+
+### 这次做了什么
+
+- 用户决定（2026-12-11）：采用双栏试排的版式；只有正文双栏，SI 不用（保持单栏）。双栏的目的是省页数，图可以小一些。
+- 应用方式：把试排脚本 `scripts/B-figures/make_twocolumn_trial.py` 的结果拷入 `报告/`，只改 5 个文件：`main.tex`、`sections/design.tex`、`sections/results-cell.tex`、`sections/results-cloning.tex`、`sections/research-extension.tex`。改前备份在 `docs/备份/claude-twocol-20261211/`。设计、文字内容、编号、计数均未变。
+- 版式（试排阶段我的判断，用户看过后认可）：正文 1–5 节与署名/AI 声明双栏，页边距 0.8/0.85 in，正文 10 pt、表 8.5 pt；标题与摘要跨栏；图 1、2、4 栏宽，图 3、表 1、2、5、6 跨栏；公式 (2)(3) 拆两行；参考文献与 SI 回到单栏、原字号与页边距。
+- 排版修复：双栏结束后 `\setlength\parindent{2em}` 曾在 10 pt 下取值，使 SI 段首缩进少 2 pt；改为先 `\normalsize` 再设缩进，SI 页面与单栏版逐像素一致。
+
+### 现在真实状态
+
+- `报告/main.pdf`：28 页（正文 1–9，参考文献 10–11，SI 12–28），SHA-256 `e65bfbd282bcf1cd8179d721bba6ea647692330cd70e280d31e0b162c0e59034`；编译无 Overfull、无未定义引用，文本无 `??`。上一版单栏 32 页 `d263f592a801ae758cede014277cf0a8e6f2f6bac8aa5e24811b3c9e92e360f2` 保留在 Git 之外的历史记录中，未再生成。
+- 门禁本次实跑：`compile_report.py` passed（28 页）；`check_research_condition_plan.py` 6 项通过（45/39 条件）；`check_report_consistency.py` 12 项通过；`报告逐页核验.json` 已按 28 页重写；`finalize_report.py` ready（215 个文件，PDF 28 页）。
+- 页面核对：第 1–12 页在本次 28 页版直接目视（第 1–8 页在缩进修复前后逐像素相同）；第 13–28 页与上一版已目视的单栏第 17–32 页逐像素一致（页码脚注除外）。
+- `报告/submission.pdf`（git 忽略，含学号）已重建，28 页；`main.pdf` 与入库文件中无学号。
+
+### 卡在哪
+
+- 无。
+
+### 还没验证的
+
+- 版面检查为拼图分辨率目视，未逐字校对；第 9 页（表 5、表 6）和第 11 页下部留白，已接受。
+- 图 1、图 3 缩小后在打印稿上的可读性只在屏幕上看过。
+- 课程对版式（栏数、字号、页边距）是否有要求未核实。
+
+### 要用户定的
+
+- 无。
+
+
+## 2026-12-11 11:10 EST 正文双栏试排（Claude 工作线，分支 `claude/materials-primers-20261205`，未应用到正文，未提交）
+
+### 这次做了什么
+
+- 用户要求：试排双栏；只有正文双栏；双栏主要为了省页数；图可以小一些。
+- 试排在报告副本上进行，项目内 `报告/` 的源文件未改动。可重跑脚本 `scripts/B-figures/make_twocolumn_trial.py`（参数：源 `报告/` 目录、输出目录；输出目录必须不存在），产物 PDF 复制到 `报告/build/双栏试排-main.pdf`（git 忽略，SHA-256 前缀 `07fcff0185d7e807`）。
+- 试排做法（我的判断）：正文 1–5 节双栏，页边距 1 in 收到 0.8/0.85 in，正文 11pt 改 10pt、表格字号 8.5pt；标题块与摘要用 `\twocolumn[...]` 跨栏；署名与 AI 声明留在双栏内，之后 `\onecolumn` 并恢复页边距，参考文献和 SI 保持单栏、原字号、原页边距。
+- 图按用户要求缩小：图 1、图 2、图 4 改为栏宽（原 0.88/0.72/0.8 倍版心），图 3 跨栏但由 0.94 倍版心缩到 0.66 倍。
+- 跨栏浮动体：表 1（对照矩阵）、表 2（研究构建体）、表 5、表 6 与图 3 用 `table*`/`figure*`；表 3、表 4 改为栏宽。式 (2)、(3) 用 `split` 拆成两行。
+- 另加：双栏浮动页顶对齐（`\@dblfptop/\@dblfpsep/\@dblfpbot`），章节标题关闭连字符断词。
+
+### 现在真实状态
+
+- 双栏试排 PDF：28 页（正文 1–9，参考文献 10–11，SI 12–28），tectonic 编译无 Overfull、无未定义引用，PDF 文本无 `??`。
+- 对照：现行单栏正文为 32 页（正文 1–13，参考文献 13–15，SI 16–32）。正文加参考文献 15 页减到 11 页，SI 仍为 17 页。
+- 已直接查看双栏版第 1–12 页版面：表格、公式、图注未见裁切；第 9 页是表 5、表 6 的浮动页，下部留白。
+- 项目 `报告/` 正文仍是单栏 32 页版（SHA-256 `d263f592a801ae758cede014277cf0a8e6f2f6bac8aa5e24811b3c9e92e360f2`），门禁与逐页记录对应该版本，未受本次试排影响。
+
+### 卡在哪
+
+- 无。等用户决定是否把双栏应用到 `报告/`；应用后需重跑编译/一致性/逐页核验并重建 `submission.pdf`。
+
+### 还没验证的
+
+- 试排 PDF 只做了版面目视检查（110 dpi），未逐字校对；SI 页未重新逐页查看（内容与单栏版一致，仅页码偏移）。
+- 未检查课程是否对版式（单栏/双栏、字号、页边距）有要求。
+- 缩小后的图 1、图 3 在打印稿上的可读性未验证，只在屏幕上看过。
+
+### 要用户定的
+
+- 是否把双栏应用到正式报告。
+
+
+## 2026-12-11 08:14 EST 报告改为“正文 + 补充材料（SI）”结构（Claude 工作线，分支 `claude/materials-primers-20261205`，未提交）
+
+### 这次做了什么
+
+- 用户要求（2026-12-11）：实验设计不改；描述文字不需要那么多；老师会跳过的内容放到后面当 SI，像期刊论文一样前面只讲设计，方法和实验材料放后面。
+- 结构调整（用户决定的体例，具体划分是我的判断）：
+  - 正文（第 1–13 页，参考文献之前）：摘要、1 依据与目标、2 实验设计（概览、构建体设计与验证、核心研究的刺激/对照/读数、对照矩阵、分析与成功判据）、3 研究扩展（理由、构建体、因子设计与验收门槛、表达校准、估计量与统计、R02–R08 各一段、工作量）、4 预期结果、5 讨论、署名与 AI 声明；参考文献在第 13–15 页。
+  - SI（第 16–32 页，编号 S1–S6，表、图同样加 S 前缀）：S1 材料与试剂；S2 分子克隆方法（引物、Q5、酶切连接、菌落 PCR、Sanger 表）；S3 突变构建（密码子表、突变引物与反应表、SnapGene 图）；S4 细胞实验方法（培养、成像、免疫印迹、siRNA 与 qPCR 表、自噬）；S5 扩展方法（剂量与药物 pilot、模块对照、R06 构建、R07 报告基因寡核苷酸与克隆、R08）；S6 执行计划（M01–M12 表）。
+  - 文件：`design.tex` 重写为正文设计节；`research-extension.tex` 重写为正文版（保留 `$39\times6\times2=468$`、`$18\times6\times2=216$` 等审计字符串）；新增 `extension-methods.tex`、`execution-plan.tex`、`si.tex`（切换 S 编号，并同步设置 hyperref 编号避免重复目标）；`methods-cloning.tex`、`control-constructs.tex`、`methods-cell.tex`、`materials.tex` 改成 SI 小节（`methods-cell.tex` 去掉对照矩阵、分析判据、执行计划，前两者移入 `design.tex`）；`results-cloning.tex` 的融合蛋白示意图和克隆流程图移到 `design.tex`；`discussion.tex` 压缩；`main.tex` 末尾加 `\input{sections/si}` 并放宽浮动体比例（`topfraction` 等）以避免图页半空。
+  - 同时压缩 SI 方法文字（克隆、突变、细胞方法逐段改写，约 10–15%）；实验设计本身（条件、阈值、孔数、构建体、引物、siRNA）未改，审计脚本 6 项和 84 行条件表保持通过。
+- 设计问题审查与上一节相同，未新增修改。
+- 用户要求（2026-12-11，晚些时候）：正文要提到 SI 的每一张图；图不要删。更正我此前的做法：上一节压缩时我擅自把 6 张图从正文拿掉，文件仍在 `报告/images/B/`。现已全部恢复为 SI 图并在正文逐一引用：图 S1 EGFP-only/WT 质粒图、S2 三个突变质粒图（`control-constructs.tex`）；S3、S4 带标签与无标签研究质粒图（同文件）；S5 取样时间表（`methods-cell.tex`）；S6 R06 融合架构（`extension-methods.tex`）；S7 证据结构（`execution-plan.tex`）。正文引用位置：`design.tex`（S1、S2、S5、S7）、`research-extension.tex`（S3、S4、S6）。
+- 结果：PDF 由 28 页增至 32 页（SI 第 16–32 页）；已重跑检查链并重写逐页记录。第 22、31、32 页下部有空白（图作为浮动体顺延），已接受。
+
+### 现在真实状态
+
+- 最终 PDF（入库版，不含学号）：32 页，SHA-256 `d263f592a801ae758cede014277cf0a8e6f2f6bac8aa5e24811b3c9e92e360f2`；日志无 Overfull、未定义引用，PDF 文本无 “??”。来源：`docs/协作/报告编译核验.json`。
+- 字数（源文件去命令后，含表内文字，不含生成表）：正文各节约 5,476 词，SI 各节约 4,991 词。总量与上一节（约 11,100）基本持平，变化在于老师读到的前 13 页只含设计与预期结果。
+- 门禁：`compile_report.py` passed；`check_research_condition_plan.py` 6 项通过；`check_report_consistency.py` 12 项通过；逐页核验 32 页（双页拼图，页高 1150 px）；`finalize_report.py` ready（214 个文件哈希）。
+- `报告/submission.pdf`（git 忽略，含学号）已重建，32 页；入库文件无学号。
+- 写前备份：`docs/备份/claude-shorten-20261211/`（STATUS-before-SI、报告验收-before-SI；本地，不入 Git）。写后核对：本节以下原 STATUS 正文哈希未变（见终端校验）。
+- 当前状态：未提交，未推送，未开 PR。
+
+### 卡在哪
+
+- 无阻塞。
+
+### 还没验证的
+
+- 逐页核验在拼图分辨率下判断版面、截断、浮动体和表格完整性，没有逐字校对；第 3 页下部（图 1、图 2 后）与第 15、28 页末尾有空白，已接受。
+- 正文与 SI 之间有少量有意重复（例如 R07 的条件数在正文，SI 只指向正文），没有逐句检查重复是否一致。
+- 上一节列出的设计阈值未经 pilot、MK-8722 在 HeLa 的效力、若干文献细节未核实等限制仍然有效。
+
+### 要用户定的
+
+- 是否继续缩小设计规模、是否把 untag-F 终止子改成 TAA、是否分小提交并开 PR（均见上一节，仍未答复）。
+
+## 2026-12-11 07:55 EST 报告精简、设计与预期结果审查（Claude 工作线，分支 `claude/materials-primers-20261205`，未提交）
+
+### 这次做了什么
+
+- 用户要求（2026-12-11）：再审查实验设计和预期结果有无问题；正文不要防御性写作；尽量精简，字数太多老师不便阅读。
+- 审查（我的做法）：两个只读子任务各自独立审查，一个查细胞设计，一个重算克隆数字并查预期结果与成功标准（后者审的是旧的 41 页版）。其脚本与笔记在会话 scratchpad，不入库。
+- 精简（我的判断）：
+  - 重写 `methods-cloning.tex`、`control-constructs.tex`、`methods-cell.tex`、`research-extension.tex`、`results-cloning.tex`、`results-cell.tex`、`background.tex`、`abstract.tex`、`discussion.tex`、`declarations.tex`；`workplan.tex` 并入 `methods-cell.tex` 的 2.16，`screening-results.tex` 并入 `results-cloning.tex`（两个旧文件已删），外加 `materials.tex`、`design.tex` 小改。扩展结果解读表移到 4.3。
+  - 删去试剂盒缓冲液体积、送测体积、pydna 双链跨度等操作细节和重复论述；删去“不能/尚未”式限制句，决策规则（阈值、判据）保留并改成肯定句。
+  - 正文不再引用 6 张图：evidence-design、control-schedule、architecture、mutant-plasmids、research-tagged、research-untagged。图文件仍在 `报告/images/B/`，需要时在对应 `.tex` 加回 `\includegraphics` 即可。
+  - 删去 9 条低价值厂商页面引用（M05、M08、M09、M10、M11、M14、M15、M16、M18）。
+  - qPCR 表改为可跨页的 longtable；材料表末两行合并；对照矩阵合并两行。
+- 审查发现并已改（均为我的判断，来源标注于括号）：
+  - 样本量与精度：C 的 6/11/22 天对应每均值 SD 0.15/0.25/0.40；A_M、A_T 在 σ≤约 0.3 时六天够用；C 需超过 12 天时降为次要；写明最小关注效应 log2 1.5，pilot 用 SD 的 80% 上限（细胞设计审查 #1，预期结果审查 #2）。
+  - WT 拯救门控改为两种架构各自适用，加数值定义（拯救比例公式、损失需大于 pilot 日间 SD 的 2 倍）；报告两种架构的拯救程度，相差 2 倍以上时加相对拯救的敏感性分析；药物不达标不进主对比和 C（细胞 #2、#7；预期 #9）。
+  - 报告 A_V（vehicle 基线）；Negoita 模型对 3A 的预期标注为推断，模型判别对比（每架构 3A−WT）明确列为次要对比（细胞 #3；预期 #6）。
+  - MK-8722：首轮 pilot 在 HeLa 与 HEK293 并行检验仅 WT 的响应，摘要和 Aim 4 改为条件化；R08 措辞改正（Negoita 的功能数据在 MEF，HEK293 只用于抗体 S→T 对照）（细胞 #4；预期 #1）。
+  - 表达门控：剂量 pilot 扩到 0.01–0.50 μg（补载体 DNA），近内源比例改为报告实得值；去掉需要新克隆的 Flp-In/慢病毒后备；未标记的无标签 TFEB 用平行孔 anti-TFEB IF 测转染比例（细胞 #5）。
+  - 转基因 qPCR 会扩增质粒：DNase 处理，所有 TFEB 转基因 assay 加 no-RT 且需高出 RT 反应至少 5 Cq；3′UTR 扩增子位于两个 siRNA 位点 5′ 侧，敲低主要以蛋白判定（细胞 #6；预期 #7）。
+  - R06：触发条件改为经 Holm 校正的 A_M 或 A_T；归因规则改为 ±0.5 log2 等效边界，否则不下结论；注明 L−U 包含终止子 TGA/TAA 差异；R07 用自己的 3 检验 Holm 家族；R08 的一致性判据改为同号（细胞 #9；预期 #3、#8）。
+  - Akt 读数改为 p-AKT(T308) 与 p-PRAS40(T246)，S473 仅作 mTORC2 读数；材料表补 p-AMPK(T172)、C 端磷酸抗体、ChIP 抗体、拯救构建体、tandem LC3 报告基因（细胞 #11、#12）。
+  - 克隆与预期：引物发夹判据改为“65 °C 退火温度下不稳定”（预期 #5：TFEB-HindIII-F 全长发夹 Tm 56.4 °C 高于旧判据 55 °C，但低于退火温度）；GC 富集 CDS 合成被拒时用 HeLa cDNA 扩增；游离 EGFP 判据（anti-GFP 27 kDa 条带低于融合蛋白信号的 10%）；每基因型各自的 LMB 上限；S211A、S142A、LC3 的预期改成有方向的陈述；去掉“30–60 分钟复饲”的无出处时间（预期 #10–12、#4）。
+- 未采纳、留给用户（见下）：缩小规模、删模块、把 untag-F 终止子改成 TAA。
+
+### 现在真实状态
+
+- 最终 PDF（入库版，不含学号）：28 页（原 41 页），SHA-256 `01b30dd7ed8250ce0804ffcc3cd9bb1e5ce7275b0d5321c095a1cb0c91a4c357`，Tectonic；日志无 Overfull、未定义引用。`pdftotext` 词数 16,929 → 11,984（含参考文献与表中序列）。来源：`docs/协作/报告编译核验.json`。
+- 门禁：`compile_report.py` passed（28 页）；`check_research_condition_plan.py` 6 项通过；`check_report_consistency.py` 12 项通过；逐页核验记录 28 页（双页拼图，页高 1150 px；第 1–11 页与上一版查看过的光栅逐字节相同）；`finalize_report.py` ready（211 个文件哈希）。
+- `报告/submission.pdf`（git 忽略，含学号）已用 tectonic 重建，28 页；入库文件无学号（`git ls-files -co --exclude-standard | xargs grep` 无命中）。
+- 审查子任务独立重算的结果（对旧 41 页版）：1,457-bp 产物、1,439/4,695 nt 酶切片段、38-nt MCS、读框与 Kozak、722 aa 与 80,425 Da、全部 Sanger 位点与覆盖、菌落 PCR 全部长度、10 个突变反应、15 个 qPCR 扩增子与 12 条 siRNA 位置、45/39/51/18/216/540/468/612/1,008 孔数均与设计文件一致。
+- 写前备份：`docs/备份/claude-shorten-20261211/`（STATUS、验收、README；本地，不入 Git）。写后核对：本节以下原 STATUS 正文哈希 `6583286135d8e123` 未变。
+- 当前状态：未提交，未推送，未开 PR。
+
+### 卡在哪
+
+- 无阻塞。
+
+### 还没验证的
+
+- 本次新写的修订句子（例如 6/11/22 天的数字、±0.5 log2 边界、5 Cq 的 no-RT 间隔、10% 游离 EGFP、拯救比例公式）是设计选择，未经 pilot；样本量数字用审查子任务和我的 t 分位数计算，σ 取值是假设。
+- MK-8722 在 LKB1 缺失 HeLa 中的效力无来源；Negoita 与 Paquette 正式版全文未读，细胞系说法依据 bioRxiv 版。
+- NEB 末端切割表对 3 bp 保护碱基的说法（NEB 页面返回 403）、Martina 2014 的 RPTOR/RICTOR 实验臂、Settembre 2011 作为 MCOLN1/LAMP1/CTSD 面板的出处、Torin1 在 HeLa 的 N/C 幅度与复饲动力学、gBlocks 对 62% GC 且含 30-nt CAG/CAA 重复的 CDS 是否接受，均未核实。
+- 逐页核验在拼图分辨率下判断版面、截断、浮动体和表格完整性，没有逐字校对；第 8 页下部约三分之一空白（图 1 浮到下一页），第 15 页模块表只剩 M12 一行，已接受。
+- 旧结论（2026-12-05 节）中的寡核苷酸计算设计限制仍然有效。
+
+### 要用户定的
+
+- 是否进一步缩小设计规模（我的建议，未做）：删 3T 的 6 个核心条件及 J05/J08，NT+WT/3A 只保留带标签一支，第二 siRNA 只做 WT/3A 的 Torin1 与 vehicle，R06 的 51 条件改 21 条件；删 M08/M09/M11、R04、R05 等与 Aim 4 关系弱的模块。这会牵动 `设计/research-v3`、条件表、审计脚本和研究设计图，需要用户拍板后再做。
+- 是否把 untag-F 的终止子 TGA 改成 TAA（一碱基改动，使无标签与 linker-only 终止子一致）。
+- 是否分小提交并开 PR（上轮已问，未答）。
+
+## 2026-12-05 07:20 EST 评分点缺口补全、R07/R08 与寡核苷酸设计（Claude 工作线，分支 `claude/materials-primers-20261205`，未提交）
+
+### 这次做了什么
+
+- 用户要求（2026-12-05）：把我此前评估指出的四个评分点缺口改正，并补上 CLEAR 报告基因和第二细胞系。用户决定：不加溶酶体功能读数是我的判断（设计已超规模，LC3/p62 流量模块覆盖功能终点）。
+- 新增内容与来源：
+  - Q5 定点突变引物 11 条、10 个反应：`scripts/B-oligos/design_mutagenesis_primers.py` → `设计/oligos-v5/mutagenesis_*`。
+  - 15 个 qPCR assay、6 个基因各 2 条 siRNA：`design_qpcr_primers.py`、`design_sirna_targets.py`、`blast_specificity.py`、`verify_oligos.py` → `设计/oligos-v5/`（由后台子任务完成，我重跑 `verify_oligos.py` 并用 Biopython 独立回算）。
+  - 4×CLEAR 荧光素酶报告基因及突变对照：`design_clear_reporter.py` → `设计/reporter-v5/`；新增 `资料/序列/U47298.2.gb`、`AF025846.2.gb`。
+  - 正文：2.2 节材料与试剂表（`materials.tex`）、表 7、8、10、11、17、R07/R08（`research-extension.tex`）、摘要/讨论/工作计划同步；表格由 `write_oligo_tex.py` 生成。
+  - 署名与声明：日期改为 2026-12-05，去掉 “Working draft”，AI 声明追加 12 月修订的实际用途（Claude Code，Sonnet 5.5）。学号不入库：`main.tex` 用 `\providecommand`，提交版由 git 忽略的 `报告/submission.tex` 注入（本机已生成 `报告/submission.pdf`，不入库）。
+- 排版修复（我的判断）：生成表末行的行结束符会导致 `Misplaced \noalign`，改为由宿主文件在 `\input` 后补；58–64 nt 寡核苷酸改用 seqsplit；材料表末行孤立、表 2 页间断开（`methods-cloning.tex` 加 `\\*` 与 Needspace）。
+- 门禁脚本：`check_research_condition_plan.py` 增加 R07（39 条件/468 孔）与 R08（18 条件/216 孔）核验；`finalize_report.py` 与 `scripts/B-figures/README.md` 里过期的 “siRNA/qPCR 尚未设计” 表述已改。
+- 设计依据与限制：`docs/12-05 补充项设计依据.md`；README 增加新目录入口。
+
+### 现在真实状态
+
+- 最终 PDF（入库版，不含学号）：41 页，SHA-256 `0ec95d564ba75c7ee29a09d4ac5af24876021f4c4717e9d46619b70de68b6d8d`，Tectonic 0.17.0；日志无 Overfull、未定义引用。来源：`docs/协作/报告编译核验.json`。
+- 门禁：`compile_report.py` passed；`check_report_consistency.py` 12 项通过；`check_research_condition_plan.py` 6 项通过；逐页核验记录 41 页（第 20 页 140 dpi 全分辨率，其余 40 页双页拼图），`finalize_report.py` 输出 ready（213 个文件哈希）。逐页核验的分辨率限制已写入 `docs/协作/报告逐页核验.json`。
+- 设计文件哈希（SHA-256 前 16 位）：`qpcr_primers.tsv` 1a091909ee1e2b5c；`sirna_targets.tsv` fdadec5b691c666b；`verification.json` eccf9fb4fa77da08（`verify_oligos.py` 本次重跑）；`mutagenesis_primers.tsv` e71a3c385d264cf9；`mutagenesis_jobs.tsv` 523845bbdf13e4df；`pGL3P-4xCLEAR.gb` b90470d5faf70352；`pGL3P-4xCLEAR-mut.gb` 05c9d5ea94cda708。
+- 独立回算（Biopython）：14 个转录本 qPCR assay 的产物长度和位置与表一致；12 条 siRNA 的位置、GC、互补一致；TFEB 连接处 assay 在构建体上唯一（131 bp）；siTFEB 靶点和 TFEB-3′UTR 引物不在 25 个质粒记录中。
+- 货号：本次在供应商页面核对 NEB E0554、R0146、R3131 与 Promega E1910；其余沿用原报告已有货号，未重新核对。
+- 写前备份：`docs/备份/claude-supplement-20261205/`（STATUS、逐页核验、验收、report-ready、一致性核验；本地，不入 Git）。写后核对：本节以下的原 STATUS 正文哈希 `282bfe4e8bbbd18e` 未变。
+- 当前状态：未提交，未推送，未开 PR；工作分支从 main `1dd8065` 切出，36 个路径有改动或未跟踪。
+
+### 卡在哪
+
+- 无阻塞。提交与 PR 需用户决定（见下）；`设计/oligos-v5/blast/`（约 6 MB gzip XML）与 `ncbi/` 是否入 Git 也待定。
+
+### 还没验证的
+
+- 所有寡核苷酸与质粒都是计算设计：没有订购、合成、扩增或测序；Tm 为最近邻估计，效率、熔解曲线、敲低效率均未测。
+- BLAST 只比对人 RefSeq RNA，未筛基因组、加工假基因、SNP；siTFEB-2 保留 1 个引导链弱标志（FZD7 NM_003507，16/19），siTFE3-1 有 7 个过客链标志；TFEB 3′UTR assay 不跨内含子，需要 no-RT 对照。
+- Addgene 66800 完整序列需要登录而未取得，R07 只依据其公开注释的基序；pGL3-Promoter、pRL-TK 货号未核对；Sardiello 2009、Palmieri 2011、Cortes 2014 全文未读。
+- 逐页目视检查以拼图分辨率进行；R07 的 log2 1.5、四分之一等阈值是预设设计选择，未经 pilot。
+- HEK293 表达 LKB1 的说法依据一般文献共识，本次没有为它单独检索原始文献。
+
+### 要用户定的
+
+- Ziyan Song 的学号和两人的真实分工：`报告/submission.tex` 里 `\IDSong` 为空；`declarations.tex` 的 Author Contributions 仍是计划分工。
+- 是否提交并开 PR（建议提交时把 `scripts/B-oligos/`、`设计/oligos-v5/`、`设计/reporter-v5/`、新增序列记录和报告改动分成小提交）。
+
 ## 2026-10-25 21:42 EDT Claude 审稿修订分支合并 main（Claude 工作线）
 
 ### 这次做了什么

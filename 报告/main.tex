@@ -14,24 +14,56 @@
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \newcommand{\oligo}[1]{\texttt{#1}}
+\usepackage{seqsplit}
+\newcommand{\oligoseq}[1]{\texttt{\seqsplit{#1}}}% long oligos that may break across lines
 % Float pages: top-aligned content, free space at the bottom (default centers floats vertically).
 \makeatletter\setlength{\@fptop}{0pt}\setlength{\@fpsep}{14pt}\setlength{\@fpbot}{0pt plus 1fil}\makeatother
+\renewcommand{\topfraction}{0.85}\renewcommand{\textfraction}{0.1}\renewcommand{\floatpagefraction}{0.75}\setcounter{topnumber}{3}
 \addbibresource{references.bib}
 \title{Human TFEB in HeLa Cells: Controlled Replication and a Test of C-Terminal Regulation}
-\author{Siyuan Jiang \and Ziyan Song}
+% Student numbers are kept out of the public repository. The submission copy is built from the git-ignored wrapper
+% submission.tex, which defines \IDJiang and \IDSong and then inputs this file; a plain build prints names only.
+\makeatletter
+\providecommand{\IDJiang}{}\providecommand{\IDSong}{}
+\newcommand{\IDtag}[1]{\edef\@idtmp{#1}\ifx\@idtmp\@empty\else\ (\@idtmp)\fi}
+\makeatother
+\author{Siyuan Jiang\IDtag{\IDJiang} \and Ziyan Song\IDtag{\IDSong}}
 \institute{Molecular Biology Laboratory Course}
-\version{Working draft}
-\date{October 25, 2026}
+\date{December 5, 2026}
 \input{sections/construct-values}
+\input{sections/oligo-values}
+\makeatletter
+\newcommand\TwoColOn{%
+  \let\oldnormalsize\normalsize\let\oldsmall\small\let\oldfootnotesize\footnotesize
+  \let\oldsection\section\let\oldsubsection\subsection
+  \renewcommand\normalsize{\@setfontsize\normalsize\@xpt{12}}%
+  \renewcommand\small{\@setfontsize\small{8.5}{10}}%
+  \renewcommand\footnotesize{\@setfontsize\footnotesize\@viiipt{9.5}}%
+  \renewcommand\section{\@startsection{section}{1}{\z@}{-2.6ex \@plus -1ex \@minus -.2ex}{1.4ex \@plus.2ex}{\normalfont\large\bfseries\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 }}%
+  \renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-2.2ex \@plus -1ex \@minus -.2ex}{1ex \@plus.2ex}{\normalfont\normalsize\bfseries\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 }}%
+  \setlength\columnsep{1.6em}\setlength\parindent{1.1em}\normalsize}
+\newcommand\TwoColOff{\FloatBarrier\onecolumn
+  \let\normalsize\oldnormalsize\let\small\oldsmall\let\footnotesize\oldfootnotesize
+  \let\section\oldsection\let\subsection\oldsubsection
+  \normalsize\setlength\parindent{2em}\restoregeometry}
+\makeatother
+\renewcommand{\dbltopfraction}{0.9}\renewcommand{\dblfloatpagefraction}{0.7}\setcounter{dbltopnumber}{3}
+\makeatletter\setlength{\@fpbot}{0pt plus 1fil}%
+\setlength{\@dblfptop}{0pt}\setlength{\@dblfpsep}{14pt}\setlength{\@dblfpbot}{0pt plus 1fil}\makeatother
 \begin{document}
-\maketitle
-\input{sections/abstract}
+\newgeometry{left=0.8in,right=0.8in,top=0.85in,bottom=0.85in}
+\makeatletter
+\twocolumn[\@maketitle\input{sections/abstract}]
+\thispagestyle{plain}
+\makeatother
+\TwoColOn
 \input{sections/background}
 \input{sections/design}
 \input{sections/research-extension}
 \input{sections/expected-results}
 \input{sections/discussion}
 \input{sections/declarations}
-\FloatBarrier
+\TwoColOff
 \printbibliography[heading=bibintoc,title={References}]
+\input{sections/si}
 \end{document}

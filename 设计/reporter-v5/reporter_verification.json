@@ -1,0 +1,115 @@
+{
+  "status": "passed",
+  "scope": "In-silico design and simulation; no oligonucleotide or plasmid was tested",
+  "motif": {
+    "core": "GTCACGTGAC",
+    "mutant": "GTCAATATAC",
+    "spacer": "AACAAC",
+    "copies": 4,
+    "source": "CLEAR consensus as annotated for Addgene plasmid 66800 (4XCLEAR-luciferase reporter, pGL3 backbone, HTK promoter)"
+  },
+  "vector": {
+    "accession": "U47298.2",
+    "length_bp": 5010,
+    "nheI_cut_after_1based": 21,
+    "xhoI_cut_after_1based": 32,
+    "removed_between_cuts": "CTAGCCCGGGC",
+    "sha256": "ad47477635d726e83ce31683b4cf2fd4a7139a775ae9e77fc851e52fbb34c1a1"
+  },
+  "control_vector": {
+    "accession": "AF025846.2",
+    "length_bp": 4045,
+    "cds": [
+      "[1033:1969](+)",
+      "[2358:3219](+)"
+    ],
+    "sha256": "8f20bdaf85b50d07ddaf73412c770c3cb26df6f58c6c25435d41553caa4bfa64"
+  },
+  "constructs": {
+    "pGL3P-4xCLEAR": {
+      "length_bp": 5063,
+      "payload": "GTCACGTGACAACAACGTCACGTGACAACAACGTCACGTGACAACAACGTCACGTGAC",
+      "payload_bp": 58,
+      "top": "CTAGCGTCACGTGACAACAACGTCACGTGACAACAACGTCACGTGACAACAACGTCACGTGACC",
+      "bottom": "TCGAGGTCACGTGACGTTGTTGTCACGTGACGTTGTTGTCACGTGACGTTGTTGTCACGTGACG",
+      "checks": {
+        "length_bp": 5063,
+        "nhei_xhoi_sites": [
+          1,
+          1
+        ],
+        "smai_sites": 0,
+        "luc_orf_identical": true,
+        "ebox_hexamers_in_payload": 4
+      }
+    },
+    "pGL3P-4xCLEAR-mut": {
+      "length_bp": 5063,
+      "payload": "GTCAATATACAACAACGTCAATATACAACAACGTCAATATACAACAACGTCAATATAC",
+      "payload_bp": 58,
+      "top": "CTAGCGTCAATATACAACAACGTCAATATACAACAACGTCAATATACAACAACGTCAATATACC",
+      "bottom": "TCGAGGTATATTGACGTTGTTGTATATTGACGTTGTTGTATATTGACGTTGTTGTATATTGACG",
+      "checks": {
+        "length_bp": 5063,
+        "nhei_xhoi_sites": [
+          1,
+          1
+        ],
+        "smai_sites": 0,
+        "luc_orf_identical": true,
+        "ebox_hexamers_in_payload": 0
+      }
+    }
+  },
+  "control_pGL3_promoter_checks": {
+    "length_bp": 5010,
+    "nhei_xhoi_sites": [
+      1,
+      1
+    ],
+    "smai_sites": 1,
+    "luc_orf_identical": true,
+    "ebox_hexamers_in_payload": null
+  },
+  "screening_pcr_bp": {
+    "pGL3-Promoter": 362,
+    "pGL3P-4xCLEAR": 415,
+    "pGL3P-4xCLEAR-mut": 415
+  },
+  "copy_number_pcr_bp": {
+    "2": 383,
+    "3": 399,
+    "4": 415,
+    "5": 431,
+    "6": 447
+  },
+  "screening_primers": {
+    "RVprimer3": {
+      "sequence_5to3": "CTAGCAAAATAGGCTGTCCC",
+      "length_nt": 20,
+      "tm_c": 58.0,
+      "gc_percent": 50.0,
+      "hairpin_tm_c": 42.7,
+      "homodimer_tm_c": -3.0,
+      "site_source": "GenBank U47298.2 primer_bind feature (Promega RV primer 3 / GL primer 2)"
+    },
+    "GLprimer2": {
+      "sequence_5to3": "CTTTATGTTTTTGGCGTCTTCCA",
+      "length_nt": 23,
+      "tm_c": 60.0,
+      "gc_percent": 39.1,
+      "hairpin_tm_c": null,
+      "homodimer_tm_c": -20.2,
+      "site_source": "GenBank U47298.2 primer_bind feature (Promega RV primer 3 / GL primer 2)"
+    }
+  },
+  "screening_primer_heterodimer_tm_c": -8.7,
+  "tm_conditions": {
+    "mv_conc": 50.0,
+    "dv_conc": 1.8,
+    "dntp_conc": 0.8,
+    "dna_conc": 200.0
+  },
+  "primer3_py": "2.4.0",
+  "script_sha256": "56fc86fec25d7f1a747a378232b86f127ef4362b8ce100bfa6d6872ff1ce4360"
+}

@@ -1,0 +1,27 @@
+% Consolidated materials list required by the course report format; oligonucleotides are in the tables referenced here.
+\section{Materials and Reagents}\label{sec:si-materials}
+Table~\ref{tab:materials} lists the materials of the design. Supplier, catalog number and lot of items without a catalog number are recorded at purchase and checked in the cell-assay pilot (M03).
+
+\begingroup\small
+\renewcommand{\arraystretch}{1.0}
+\begin{longtable}{@{}L{0.17\linewidth}L{0.50\linewidth}L{0.28\linewidth}@{}}
+\caption{Materials and reagents.}\label{tab:materials}\\
+\toprule Category & Item and identifier & Used for\\\midrule
+\endfirsthead
+\toprule Category & Item and identifier & Used for\\\midrule
+\endhead
+\bottomrule\endfoot
+Cells and strains & HeLa cells, authenticated and mycoplasma-negative, source and passage recorded; HEK293 cells with the same checks; \textit{E. coli} NEB 5-alpha C2987 (DH5$\alpha$ derivative) & Cell assays; R08; cloning and mutagenesis\\
+Plasmids and DNA & pEGFP-N1 (GenBank U55762.1); TFEB reference CDS, 1,431 nt, native sequence, synthesized as linear double-stranded DNA (gBlocks HiFi, IDT); pEGFP-N1-TFEB-Bv1 (6,134 bp) and its ten derivatives, this design; pGL3-Promoter (Promega, GenBank U47298.2); pRL-TK (Promega, GenBank AF025846.2); pGL3P-4xCLEAR and pGL3P-4xCLEAR-mut (5,063 bp each), this design; nonexpressing carrier plasmid; RNAi-resistant RPTOR and AMPK rescue constructs and a tandem mCherry--GFP--LC3 reporter (sequence-defined at procurement) & Cloning; reporter assays; DNA-mass matching\\
+Cloning enzymes and kits & Q5 High-Fidelity $2\times$ Master Mix (NEB M0492); Q5 Site-Directed Mutagenesis Kit (NEB E0554); HindIII-HF (R3104), BamHI-HF (R3136), NheI-HF (R3131), XhoI (R0146); T4 DNA Ligase (M0202); T4 polynucleotide kinase (NEB); OneTaq (M0482) & Cloning PCR, mutagenesis, digestion, ligation, colony PCR\\
+Purification and electrophoresis & Monarch PCR \& DNA Cleanup (T1130), Gel Extraction (T1120) and Plasmid Miniprep (T1110) kits; NEB N3232 1 kb ladder; Purple Gel Loading Dye B7024; agarose, $1\times$ TAE, DNA stain & Purification, gel analysis\\
+Bacterial culture & LB broth and agar; kanamycin 30 $\mu$g/mL (pEGFP-N1 derivatives); ampicillin 100 $\mu$g/mL (pGL3, pUC19); SOC & Selection, plasmid preparation\\
+Sequencing & Sanger primer walking (Eurofins Standard Read, Table~\ref{tab:sanger}); RVprimer3 and GLprimer2 for the reporters (Table~\ref{tab:reporter-oligos}); endotoxin-removal midi-scale plasmid kit, fixed at procurement & Clone acceptance; transfection-grade DNA\\
+Oligonucleotides & Cloning primers (Table~\ref{tab:cloning-primers}); Sanger and diagnostic primers (Table~\ref{tab:sanger}); mutagenesis primers (Table~\ref{tab:sdm-primers}); reporter oligonucleotides (Table~\ref{tab:reporter-oligos}); qPCR primers (Table~\ref{tab:qpcr}); siRNAs and a non-targeting control siRNA (Table~\ref{tab:sirna}) & All oligonucleotide steps\\
+Cell culture and transfection & DMEM with 10\% FBS; amino-acid-free DMEM with matched glucose, salts and vitamins, the amino-acid supplement and 10\% dialyzed FBS; one lipid DNA-transfection reagent and one siRNA-transfection reagent used throughout & Culture, starvation, refeeding, transfection\\
+Compounds & Torin1; MK-8722; DMSO (vehicle, at most 0.1\%); bafilomycin A1; leptomycin B; 4-thiouridine and biotinylation reagents for R02; Akt inhibitor (R03, if needed) & Pathway perturbation, flux, nuclear ceiling, nascent RNA\\
+Antibodies & Anti-GFP; anti-TFEB (epitope outside the C-terminal region); anti-p-TFEB(S211); anti-p-S6K(T389)/S6K; anti-p-AKT(S473 and T308)/AKT; anti-p-PRAS40(T246); anti-p-ACC/ACC; anti-p-AMPK(T172); anti-p-TFEB(S466/S467/S469) (custom if no commercial reagent); ChIP-grade anti-TFEB; anti-LC3, -SQSTM1/p62, -14-3-3, -TFE3, -RPTOR, -RICTOR, -AMPK$\alpha$; lamin B1 or histone H3; tubulin; HRP and fluorophore-conjugated secondary antibodies & Blots, imaging, co-IP, fractionation\\
+Imaging and fixation & 4\% paraformaldehyde; DAPI; boundary marker or transmitted-light segmentation; widefield or confocal fluorescence microscope with fixed acquisition settings & Localization (N/C)\\
+RNA, qPCR, reporter assay & RNA extraction kit with on-column DNase treatment; reverse transcriptase with random and oligo-dT primers; SYBR Green qPCR master mix; no-RT/no-template controls; Dual-Luciferase Reporter Assay System (Promega E1910), white-walled plates, luminometer & Target-gene RNA, knockdown checks; R07\\
+\end{longtable}
+\endgroup

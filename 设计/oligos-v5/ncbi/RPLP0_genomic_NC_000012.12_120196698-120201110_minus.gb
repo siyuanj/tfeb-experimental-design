@@ -1,0 +1,461 @@
+LOCUS       NC_000012               4413 bp    DNA     linear   CON 12-NOV-2026
+DEFINITION  Homo sapiens chromosome 12, GRCh38.p14 Primary Assembly.
+ACCESSION   NC_000012 REGION: complement(120196698..120201110)
+VERSION     NC_000012.12
+DBLINK      BioProject: PRJNA168
+            Assembly: GCF_000001405.40
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 4413)
+  AUTHORS   Gregory,S.G., Barlow,K.F., McLay,K.E., Kaul,R., Swarbreck,D.,
+            Dunham,A., Scott,C.E., Howe,K.L., Woodfine,K., Spencer,C.C.,
+            Jones,M.C., Gillson,C., Searle,S., Zhou,Y., Kokocinski,F.,
+            McDonald,L., Evans,R., Phillips,K., Atkinson,A., Cooper,R.,
+            Jones,C., Hall,R.E., Andrews,T.D., Lloyd,C., Ainscough,R.,
+            Almeida,J.P., Ambrose,K.D., Anderson,F., Andrew,R.W., Ashwell,R.I.,
+            Aubin,K., Babbage,A.K., Bagguley,C.L., Bailey,J., Beasley,H.,
+            Bethel,G., Bird,C.P., Bray-Allen,S., Brown,J.Y., Brown,A.J.,
+            Buckley,D., Burton,J., Bye,J., Carder,C., Chapman,J.C., Clark,S.Y.,
+            Clarke,G., Clee,C., Cobley,V., Collier,R.E., Corby,N.,
+            Coville,G.J., Davies,J., Deadman,R., Dunn,M., Earthrowl,M.,
+            Ellington,A.G., Errington,H., Frankish,A., Frankland,J., French,L.,
+            Garner,P., Garnett,J., Gay,L., Ghori,M.R., Gibson,R., Gilby,L.M.,
+            Gillett,W., Glithero,R.J., Grafham,D.V., Griffiths,C.,
+            Griffiths-Jones,S., Grocock,R., Hammond,S., Harrison,E.S., Hart,E.,
+            Haugen,E., Heath,P.D., Holmes,S., Holt,K., Howden,P.J., Hunt,A.R.,
+            Hunt,S.E., Hunter,G., Isherwood,J., James,R., Johnson,C.,
+            Johnson,D., Joy,A., Kay,M., Kershaw,J.K., Kibukawa,M.,
+            Kimberley,A.M., King,A., Knights,A.J., Lad,H., Laird,G., Lawlor,S.,
+            Leongamornlert,D.A., Lloyd,D.M., Loveland,J., Lovell,J., Lush,M.J.,
+            Lyne,R., Martin,S., Mashreghi-Mohammadi,M., Matthews,L.,
+            Matthews,N.S., McLaren,S., Milne,S., Mistry,S., Moore,M.J.,
+            Nickerson,T., O'Dell,C.N., Oliver,K., Palmeiri,A., Palmer,S.A.,
+            Parker,A., Patel,D., Pearce,A.V., Peck,A.I., Pelan,S., Phelps,K.,
+            Phillimore,B.J., Plumb,R., Rajan,J., Raymond,C., Rouse,G.,
+            Saenphimmachak,C., Sehra,H.K., Sheridan,E., Shownkeen,R., Sims,S.,
+            Skuce,C.D., Smith,M., Steward,C., Subramanian,S., Sycamore,N.,
+            Tracey,A., Tromans,A., Van Helmond,Z., Wall,M., Wallis,J.M.,
+            White,S., Whitehead,S.L., Wilkinson,J.E., Willey,D.L., Williams,H.,
+            Wilming,L., Wray,P.W., Wu,Z., Coulson,A., Vaudin,M., Sulston,J.E.,
+            Durbin,R., Hubbard,T., Wooster,R., Dunham,I., Carter,N.P.,
+            McVean,G., Ross,M.T., Harrow,J., Olson,M.V., Beck,S., Rogers,J.,
+            Bentley,D.R., Banerjee,R., Bryant,S.P., Burford,D.C., Burrill,W.D.,
+            Clegg,S.M., Dhami,P., Dovey,O., Faulkner,L.M., Gribble,S.M.,
+            Langford,C.F., Pandian,R.D., Porter,K.M. and Prigmore,E.
+  TITLE     The DNA sequence and biological annotation of human chromosome 1
+  JOURNAL   Nature 441 (7091), 315-321 (2006)
+   PUBMED   16710414
+  REMARK    Erratum:[Nature. 2006 Oct 26;443(7114):1013. Banerjee, R [added];
+            Bryant, SP [added]; Burford, DC [added]; Burrill, WDH [added];
+            Clegg, SM [added]; Dhami, P [added]; Dovey, O [added]; Faulkner, LM
+            [added]; Gribble, SM [added]; Langford, CF [added]; Pandian, RD
+            [added]; Porter, KM [added]; Prigmore, E [added]]
+REFERENCE   2  (bases 1 to 4413)
+  AUTHORS   Scherer,S.E., Muzny,D.M., Buhay,C.J., Chen,R., Cree,A., Ding,Y.,
+            Dugan-Rocha,S., Gill,R., Gunaratne,P., Harris,R.A., Hawes,A.C.,
+            Hernandez,J., Hodgson,A.V., Hume,J., Jackson,A., Khan,Z.M.,
+            Kovar-Smith,C., Lewis,L.R., Lozado,R.J., Metzker,M.L.,
+            Milosavljevic,A., Miner,G.R., Montgomery,K.T., Morgan,M.B.,
+            Nazareth,L.V., Scott,G., Sodergren,E., Song,X.Z., Steffen,D.,
+            Lovering,R.C., Wheeler,D.A., Worley,K.C., Yuan,Y., Zhang,Z.,
+            Adams,C.Q., Ansari-Lari,M.A., Ayele,M., Brown,M.J., Chen,G.,
+            Chen,Z., Clerc-Blankenburg,K.P., Davis,C., Delgado,O., Dinh,H.H.,
+            Draper,H., Gonzalez-Garay,M.L., Havlak,P., Jackson,L.R.,
+            Jacob,L.S., Kelly,S.H., Li,L., Li,Z., Liu,J., Liu,W., Lu,J.,
+            Maheshwari,M., Nguyen,B.V., Okwuonu,G.O., Pasternak,S., Perez,L.M.,
+            Plopper,F.J., Santibanez,J., Shen,H., Tabor,P.E., Verduzco,D.,
+            Waldron,L., Wang,Q., Williams,G.A., Zhang,J., Zhou,J., Allen,C.C.,
+            Amin,A.G., Anyalebechi,V., Bailey,M., Barbaria,J.A., Bimage,K.E.,
+            Bryant,N.P., Burch,P.E., Burkett,C.E., Burrell,K.L., Calderon,E.,
+            Cardenas,V., Carter,K., Casias,K., Cavazos,I., Cavazos,S.R.,
+            Ceasar,H., Chacko,J., Chan,S.N., Chavez,D., Christopoulos,C.,
+            Chu,J., Cockrell,R., Cox,C.D., Dang,M., Dathorne,S.R., David,R.,
+            Davis,C.M., Davy-Carroll,L., Deshazo,D.R., Donlin,J.E., D'Souza,L.,
+            Eaves,K.A., Egan,A., Emery-Cohen,A.J., Escotto,M., Flagg,N.,
+            Forbes,L.D., Gabisi,A.M., Garza,M., Hamilton,C., Henderson,N.,
+            Hernandez,O., Hines,S., Hogues,M.E., Huang,M., Idlebird,D.G.,
+            Johnson,R., Jolivet,A., Jones,S., Kagan,R., King,L.M., Leal,B.,
+            Lebow,H., Lee,S., LeVan,J.M., Lewis,L.C., London,P.,
+            Lorensuhewa,L.M., Loulseged,H., Lovett,D.A., Lucier,A.,
+            Lucier,R.L., Ma,J., Madu,R.C., Mapua,P., Martindale,A.D.,
+            Martinez,E., Massey,E., Mawhiney,S., Meador,M.G., Mendez,S.,
+            Mercado,C., Mercado,I.C., Merritt,C.E., Miner,Z.L., Minja,E.,
+            Mitchell,T., Mohabbat,F., Mohabbat,K., Montgomery,B., Moore,N.,
+            Morris,S., Munidasa,M., Ngo,R.N., Nguyen,N.B., Nickerson,E.,
+            Nwaokelemeh,O.O., Nwokenkwo,S., Obregon,M., Oguh,M., Oragunye,N.,
+            Oviedo,R.J., Parish,B.J., Parker,D.N., Parrish,J., Parks,K.L.,
+            Paul,H.A., Payton,B.A., Perez,A., Perrin,W., Pickens,A.,
+            Primus,E.L., Pu,L.L., Puazo,M., Quiles,M.M., Quiroz,J.B.,
+            Rabata,D., Reeves,K., Ruiz,S.J., Shao,H., Sisson,I., Sonaike,T.,
+            Sorelle,R.P., Sutton,A.E., Svatek,A.F., Svetz,L.A., Tamerisa,K.S.,
+            Taylor,T.R., Teague,B., Thomas,N., Thorn,R.D., Trejos,Z.Y.,
+            Trevino,B.K., Ukegbu,O.N., Urban,J.B., Vasquez,L.I., Vera,V.A.,
+            Villasana,D.M., Wang,L., Ward-Moore,S., Warren,J.T., Wei,X.,
+            White,F., Williamson,A.L., Wleczyk,R., Wooden,H.S., Wooden,S.H.,
+            Yen,J., Yoon,L., Yoon,V., Zorrilla,S.E., Nelson,D.,
+            Kucherlapati,R., Weinstock,G. and Gibbs,R.A.
+  CONSRTM   Baylor College of Medicine Human Genome Sequencing Center Sequence
+            Production Team
+  TITLE     The finished DNA sequence of human chromosome 12
+  JOURNAL   Nature 440 (7082), 346-351 (2006)
+   PUBMED   16541075
+REFERENCE   3  (bases 1 to 4413)
+  CONSRTM   International Human Genome Sequencing Consortium
+  TITLE     Finishing the euchromatic sequence of the human genome
+  JOURNAL   Nature 431 (7011), 931-945 (2004)
+   PUBMED   15496913
+REFERENCE   4  (bases 1 to 4413)
+  AUTHORS   Lander,E.S., Linton,L.M., Birren,B., Nusbaum,C., Zody,M.C.,
+            Baldwin,J., Devon,K., Dewar,K., Doyle,M., FitzHugh,W., Funke,R.,
+            Gage,D., Harris,K., Heaford,A., Howland,J., Kann,L., Lehoczky,J.,
+            LeVine,R., McEwan,P., McKernan,K., Meldrim,J., Mesirov,J.P.,
+            Miranda,C., Morris,W., Naylor,J., Raymond,C., Rosetti,M.,
+            Santos,R., Sheridan,A., Sougnez,C., Stange-Thomann,N.,
+            Stojanovic,N., Subramanian,A., Wyman,D., Rogers,J., Sulston,J.,
+            Ainscough,R., Beck,S., Bentley,D., Burton,J., Clee,C., Carter,N.,
+            Coulson,A., Deadman,R., Deloukas,P., Dunham,A., Dunham,I.,
+            Durbin,R., French,L., Grafham,D., Gregory,S., Hubbard,T.,
+            Humphray,S., Hunt,A., Jones,M., Lloyd,C., McMurray,A., Matthews,L.,
+            Mercer,S., Milne,S., Mullikin,J.C., Mungall,A., Plumb,R., Ross,M.,
+            Shownkeen,R., Sims,S., Waterston,R.H., Wilson,R.K., Hillier,L.W.,
+            McPherson,J.D., Marra,M.A., Mardis,E.R., Fulton,L.A.,
+            Chinwalla,A.T., Pepin,K.H., Gish,W.R., Chissoe,S.L., Wendl,M.C.,
+            Delehaunty,K.D., Miner,T.L., Delehaunty,A., Kramer,J.B., Cook,L.L.,
+            Fulton,R.S., Johnson,D.L., Minx,P.J., Clifton,S.W., Hawkins,T.,
+            Branscomb,E., Predki,P., Richardson,P., Wenning,S., Slezak,T.,
+            Doggett,N., Cheng,J.F., Olsen,A., Lucas,S., Elkin,C.,
+            Uberbacher,E., Frazier,M., Gibbs,R.A., Muzny,D.M., Scherer,S.E.,
+            Bouck,J.B., Sodergren,E.J., Worley,K.C., Rives,C.M., Gorrell,J.H.,
+            Metzker,M.L., Naylor,S.L., Kucherlapati,R.S., Nelson,D.L.,
+            Weinstock,G.M., Sakaki,Y., Fujiyama,A., Hattori,M., Yada,T.,
+            Toyoda,A., Itoh,T., Kawagoe,C., Watanabe,H., Totoki,Y., Taylor,T.,
+            Weissenbach,J., Heilig,R., Saurin,W., Artiguenave,F., Brottier,P.,
+            Bruls,T., Pelletier,E., Robert,C., Wincker,P., Smith,D.R.,
+            Doucette-Stamm,L., Rubenfield,M., Weinstock,K., Lee,H.M.,
+            Dubois,J., Rosenthal,A., Platzer,M., Nyakatura,G., Taudien,S.,
+            Rump,A., Yang,H., Yu,J., Wang,J., Huang,G., Gu,J., Hood,L.,
+            Rowen,L., Madan,A., Qin,S., Davis,R.W., Federspiel,N.A.,
+            Abola,A.P., Proctor,M.J., Myers,R.M., Schmutz,J., Dickson,M.,
+            Grimwood,J., Cox,D.R., Olson,M.V., Kaul,R., Raymond,C., Shimizu,N.,
+            Kawasaki,K., Minoshima,S., Evans,G.A., Athanasiou,M., Schultz,R.,
+            Roe,B.A., Chen,F., Pan,H., Ramser,J., Lehrach,H., Reinhardt,R.,
+            McCombie,W.R., de la Bastide,M., Dedhia,N., Blocker,H.,
+            Hornischer,K., Nordsiek,G., Agarwala,R., Aravind,L., Bailey,J.A.,
+            Bateman,A., Batzoglou,S., Birney,E., Bork,P., Brown,D.G.,
+            Burge,C.B., Cerutti,L., Chen,H.C., Church,D., Clamp,M.,
+            Copley,R.R., Doerks,T., Eddy,S.R., Eichler,E.E., Furey,T.S.,
+            Galagan,J., Gilbert,J.G., Harmon,C., Hayashizaki,Y., Haussler,D.,
+            Hermjakob,H., Hokamp,K., Jang,W., Johnson,L.S., Jones,T.A.,
+            Kasif,S., Kaspryzk,A., Kennedy,S., Kent,W.J., Kitts,P.,
+            Koonin,E.V., Korf,I., Kulp,D., Lancet,D., Lowe,T.M., McLysaght,A.,
+            Mikkelsen,T., Moran,J.V., Mulder,N., Pollara,V.J., Ponting,C.P.,
+            Schuler,G., Schultz,J., Slater,G., Smit,A.F., Stupka,E.,
+            Szustakowski,J., Thierry-Mieg,D., Thierry-Mieg,J., Wagner,L.,
+            Wallis,J., Wheeler,R., Williams,A., Wolf,Y.I., Wolfe,K.H.,
+            Yang,S.P., Yeh,R.F., Collins,F., Guyer,M.S., Peterson,J.,
+            Felsenfeld,A., Wetterstrand,K.A., Patrinos,A., Morgan,M.J., de
+            Jong,P., Catanese,J.J., Osoegawa,K., Shizuya,H., Choi,S. and
+            Chen,Y.J.
+  CONSRTM   International Human Genome Sequencing Consortium
+  TITLE     Initial sequencing and analysis of the human genome
+  JOURNAL   Nature 409 (6822), 860-921 (2001)
+   PUBMED   11237011
+  REMARK    Erratum:[Nature 2001 Aug 2;412(6846):565]
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CM000674.2.
+            
+            On Feb 3, 2014 this sequence version replaced NC_000012.11.
+            Assembly Name: GRCh38.p14 Primary Assembly
+            The DNA sequence is composed of genomic sequence, primarily
+            finished clones that were sequenced as part of the Human Genome
+            Project. PCR products and WGS shotgun sequence have been added
+            where necessary to fill gaps or correct errors. All such additions
+            are manually curated by GRC staff. For more information see:
+            https://genomereference.org.
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI RefSeq
+            Annotation Status           :: Updated annotation
+            Annotation Name             :: GCF_000001405.40-RS_2026_11
+            Annotation Pipeline         :: NCBI Eukaryotic Genome Annotation
+                                           Pipeline (EGAP)
+            Annotation Software Version :: 10.6
+            Annotation Method           :: Best-placed RefSeq; Gnomon;
+                                           RefSeqFE; cmsearch; tRNAscan-SE
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            Annotation Date             :: 11/07/2026
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..4413
+                     /organism="Homo sapiens"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="12"
+     gene            <1..4412
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="ribosomal protein lateral stalk subunit P0; Derived
+                     by automated computational analysis using gene prediction
+                     method: BestRefSeq."
+                     /db_xref="GeneID:6175"
+                     /db_xref="HGNC:HGNC:10371"
+                     /db_xref="MIM:180510"
+     mRNA            join(<1..28,280..381,1626..1801,1906..1993,2111..2257,
+                     2372..2557,3649..3789,4177..4412)
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /product="ribosomal protein lateral stalk subunit P0,
+                     transcript variant 1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: BestRefSeq."
+                     /transcript_id="NM_001002.4"
+                     /db_xref="Ensembl:ENST00000392514.9"
+                     /db_xref="GeneID:6175"
+                     /db_xref="HGNC:HGNC:10371"
+                     /db_xref="MIM:180510"
+     mRNA            join(<1..28,220..381,1626..1801,1906..1993,2111..2257,
+                     2372..2557,3649..3789,4177..4412)
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /product="ribosomal protein lateral stalk subunit P0,
+                     transcript variant 2"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: BestRefSeq."
+                     /transcript_id="NM_053275.4"
+                     /db_xref="GeneID:6175"
+                     /db_xref="HGNC:HGNC:10371"
+                     /db_xref="MIM:180510"
+     misc_feature    complement(245..314)
+                     /standard_name="ATAC-STARR-seq lymphoblastoid active
+                     region 7133"
+                     /note="Region: biological region; Derived by automated
+                     computational analysis using gene prediction method:
+                     RefSeqFE."
+                     /db_xref="GeneID:130008925"
+     regulatory      245..314
+                     /regulatory_class="enhancer"
+                     /experiment="EXISTENCE:reporter gene assay evidence
+                     [ECO:0000049][PMID:35858748]"
+                     /note="active region_7133; Derived by automated
+                     computational analysis using gene prediction method:
+                     RefSeqFE."
+                     /function="activates an Ori minimal core promoter by
+                     ATAC-STARR-seq in GM12878 lymphoblastoid cells
+                     {active_cell/tissue: GM12878}"
+                     /db_xref="GeneID:130008925"
+     CDS             join(328..381,1626..1801,1906..1993,2111..2257,2372..2557,
+                     3649..3789,4177..4338)
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: BestRefSeq."
+                     /codon_start=1
+                     /product="large ribosomal subunit protein uL10"
+                     /protein_id="NP_444505.1"
+                     /db_xref="CCDS:CCDS9193.1"
+                     /db_xref="GeneID:6175"
+                     /db_xref="HGNC:HGNC:10371"
+                     /db_xref="MIM:180510"
+                     /translation="MPREDRATWKSNYFLKIIQLLDDYPKCFIVGADNVGSKQMQQIR
+                     MSLRGKAVVLMGKNTMMRKAIRGHLENNPALEKLLPHIRGNVGFVFTKEDLTEIRDML
+                     LANKVPAAARAGAIAPCEVTVPAQNTGLGPEKTSFFQALGITTKISRGTIEILSDVQL
+                     IKTGDKVGASEATLLNMLNISPFSFGLVIQQVFDNGSIYNPEVLDITEETLHSRFLEG
+                     VRNVASVCLQIGYPTVASVPHSIINGYKRVLALSVETDYTFPLAEKVKAFLADPSAFV
+                     AAAPVAAATTAAPAAAAAPAKVEAKEESEESDEDMGFGLFD"
+     misc_feature    1641..1643
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="Phosphotyrosine.
+                     /evidence=ECO:0000250|UniProtKB:P14869; propagated from
+                     UniProtKB/Swiss-Prot (P05388.1); phosphorylation site"
+     misc_feature    1746..1748
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P05388.1); phosphorylation site"
+     misc_feature    4264..4335
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="propagated from UniProtKB/Swiss-Prot (P05388.1);
+                     Region: Disordered. /evidence=ECO:0000256|SAM:MobiDB-lite"
+     misc_feature    4294..4296
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:19369195; propagated from
+                     UniProtKB/Swiss-Prot (P05388.1); phosphorylation site"
+     misc_feature    4303..4305
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:19369195; propagated from
+                     UniProtKB/Swiss-Prot (P05388.1); phosphorylation site"
+     CDS             join(328..381,1626..1801,1906..1993,2111..2257,2372..2557,
+                     3649..3789,4177..4338)
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: BestRefSeq."
+                     /codon_start=1
+                     /product="large ribosomal subunit protein uL10"
+                     /protein_id="NP_000993.1"
+                     /db_xref="CCDS:CCDS9193.1"
+                     /db_xref="Ensembl:ENSP00000376299.4"
+                     /db_xref="GeneID:6175"
+                     /db_xref="HGNC:HGNC:10371"
+                     /db_xref="MIM:180510"
+                     /translation="MPREDRATWKSNYFLKIIQLLDDYPKCFIVGADNVGSKQMQQIR
+                     MSLRGKAVVLMGKNTMMRKAIRGHLENNPALEKLLPHIRGNVGFVFTKEDLTEIRDML
+                     LANKVPAAARAGAIAPCEVTVPAQNTGLGPEKTSFFQALGITTKISRGTIEILSDVQL
+                     IKTGDKVGASEATLLNMLNISPFSFGLVIQQVFDNGSIYNPEVLDITEETLHSRFLEG
+                     VRNVASVCLQIGYPTVASVPHSIINGYKRVLALSVETDYTFPLAEKVKAFLADPSAFV
+                     AAAPVAAATTAAPAAAAAPAKVEAKEESEESDEDMGFGLFD"
+     misc_feature    1641..1643
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="Phosphotyrosine.
+                     /evidence=ECO:0000250|UniProtKB:P14869; propagated from
+                     UniProtKB/Swiss-Prot (P05388.1); phosphorylation site"
+     misc_feature    1746..1748
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P05388.1); phosphorylation site"
+     misc_feature    4264..4335
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="propagated from UniProtKB/Swiss-Prot (P05388.1);
+                     Region: Disordered. /evidence=ECO:0000256|SAM:MobiDB-lite"
+     misc_feature    4294..4296
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:19369195; propagated from
+                     UniProtKB/Swiss-Prot (P05388.1); phosphorylation site"
+     misc_feature    4303..4305
+                     /gene="RPLP0"
+                     /gene_synonym="L10E; LP0; P0; PRLP0; RPP0; uL10"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:19369195; propagated from
+                     UniProtKB/Swiss-Prot (P05388.1); phosphorylation site"
+     misc_feature    complement(1355..2296)
+                     /standard_name="H3K27ac hESC enhancer
+                     GRCh37_chr12:120636618-120637559"
+                     /note="Region: biological region; Derived by automated
+                     computational analysis using gene prediction method:
+                     RefSeqFE."
+                     /db_xref="GeneID:127825309"
+     regulatory      1355..2296
+                     /regulatory_class="enhancer"
+                     /experiment="EXISTENCE:reporter gene assay evidence
+                     [ECO:0000049][PMID:30033119]"
+                     /note="H3K27ac hESC enhancer chr12:120636618-120637559
+                     (GRCh37/hg19 assembly coordinates); Derived by automated
+                     computational analysis using gene prediction method:
+                     RefSeqFE."
+                     /function="activates a minimal SCP1, AML or CMV promoter
+                     by ChIP-STARR-seq in primed H9 embryonic stem cells
+                     {active_cell/tissue: H9 hESC(primed)}"
+                     /db_xref="GeneID:127825309"
+     misc_feature    complement(2416..2915)
+                     /standard_name="H3K4me1 hESC enhancer
+                     GRCh37_chr12:120635999-120636498"
+                     /note="Region: biological region; Derived by automated
+                     computational analysis using gene prediction method:
+                     RefSeqFE."
+                     /db_xref="GeneID:127825308"
+     regulatory      2416..2915
+                     /regulatory_class="enhancer"
+                     /experiment="EXISTENCE:reporter gene assay evidence
+                     [ECO:0000049][PMID:30033119]"
+                     /note="H3K4me1 hESC enhancer chr12:120635999-120636498
+                     (GRCh37/hg19 assembly coordinates); Derived by automated
+                     computational analysis using gene prediction method:
+                     RefSeqFE."
+                     /function="activates a minimal SCP1, AML or CMV promoter
+                     by ChIP-STARR-seq in primed H9 embryonic stem cells
+                     {active_cell/tissue: H9 hESC(primed)}"
+                     /db_xref="GeneID:127825308"
+ORIGIN      
+        1 cttctctcgc caggcgtcct cgtggaaggt tcgtgtgcta gttagatggg cgccaggggt
+       61 cgccggcggg aagcatggag gggtctttgg gggcctttgg gaacatggag tcctattctg
+      121 ttccgcctgg ggcctcggtg gcggcttgca cgccccgaga tgacggccgc tgccctaggc
+      181 agggccggcg ggcgattgcg cgtgtcctgc tcctcttagg cccgggaccg cgggatgggt
+      241 gtcggcgtga ccaggcctga gctccctgtc tctcctcagt gacatcgtct ttaaaccctg
+      301 cgtggcaatc cctgacgcac cgccgtgatg cccagggaag acagggcgac ctggaagtcc
+      361 aactacttcc ttaagatcat cgtaagtgca gggtgggtcg cctctgctct tcatgttgcc
+      421 ccagcgcaaa tagggacagt cagctgctat gtgctgaggg tctactcaca ccggctactg
+      481 aattaggcca tttttgggaa aatactgttt agttaacaat ttcctgagat aggtcccttc
+      541 tgttgcagat aaacgggctc aggcaagtta agtgggtcct aagatgacag cattcgtatc
+      601 caggtctgtc tggcttctaa aagagcgcgc tttatacttt ttttttttta aacggagtct
+      661 cgctctgttg tccaggctgg agtgcagtgg cttgatcttg gcttactgca acctccgctt
+      721 cccaggttca agcgattctc ctgcttcagc ctcccgagta gctgggatta caggggcgcg
+      781 acaccacacc cagctaattt ttgtattttc aatagagaca gggattcacc atgttggcca
+      841 ggatggtctc gatctcttga cttcatgatc caccttcctc ggcctcccta agtgctagga
+      901 ttacaggtgt gagccaccgc gcccggccgc acattacagt tttactccat ttttgagaag
+      961 gtctgaggtc aggaatgact cattgtaagg aagcaagctg ttgcatattt aggacctgtc
+     1021 agccaagaaa cttaagtgtc caatgacttt tggatggcct ttgaggtggg tctcccttgc
+     1081 ccagaaatgc tgactgtact gcgcttaagc aattaggcag cattgtagag catagcttgt
+     1141 attacatttt cccacactta gaaggttttc agacacaaaa cccaaaggaa ttgtgtaaca
+     1201 atccggataa acacgcctag attgttttta caaataataa tgttgctata tttgcttaac
+     1261 gtggtgcttt taatgctgtg aatctagccc tcctcttgac caacttactt ggaacattcc
+     1321 ttttttatcc tgttaaccat tttagtgaat cagaagcatg cctggtaatt gggaaaaatt
+     1381 aaaaactaag taaaaaaaga aaaaactcct tgattgaatg tagaaaccta attttcagcg
+     1441 ttcataccca gctagccaat catccagttt ggcagtgtta caacgtagct cccaatctcc
+     1501 ctctgacttc aaaagcttag aagaaaggga gtgggatgga aacaaattgt ggggttcagt
+     1561 ttcttctggc attttttccc tctctcttcc tgttaaactt ggctcctctg gcttgttttt
+     1621 tgtagcaact attggatgat tatccgaaat gtttcattgt gggagcagac aatgtgggct
+     1681 ccaagcagat gcagcagatc cgcatgtccc ttcgcgggaa ggctgtggtg ctgatgggca
+     1741 agaacaccat gatgcgcaag gccatccgag ggcacctgga aaacaaccca gctctggaga
+     1801 agtcagttcc cctggcagtt ttgtcctttc tccccagtgc ccgtctccct cttcctggag
+     1861 aatggtgctg aaaggtgatt gtctcccata aacttctctt tgcagactgc tgcctcatat
+     1921 ccgggggaat gtgggctttg tgttcaccaa ggaggacctc actgagatca gggacatgtt
+     1981 gctggccaat aaggtaaggg gacaattggg ttggctaaag agactttgtt gttgctcctt
+     2041 aaagcaaaat ggaccattct caggttgtgt gagtggagag gcttttctca ctgtttgttg
+     2101 tctttgtcag gtgccagctg ctgcccgtgc tggtgccatt gccccatgtg aagtcactgt
+     2161 gccagcccag aacactggtc tcgggcccga gaagacctcc tttttccagg ctttaggtat
+     2221 caccactaaa atctccaggg gcaccattga aatcctggtg agtggacctg gtttgcctgt
+     2281 gctaaccagg caaatgggga gctgctttta gtggccatgg atctgctggt tgtccaacag
+     2341 gtgtttactg ccccactatt atctggttca gagtgatgtg cagctgatca agactggaga
+     2401 caaagtggga gccagcgaag ccacgctgct gaacatgctc aacatctccc ccttctcctt
+     2461 tgggctggtc atccagcagg tgttcgacaa tggcagcatc tacaaccctg aagtgcttga
+     2521 tatcacagag gaaactctgc attctcgctt cctggaggta tatgctgtca gccttgcccc
+     2581 ctcttacact gatggttgag agcatgacaa ggttcagact gagtccctgt aaccaaggac
+     2641 tgtgttttca tctgtctacc tacctcatct gtaaaatgtc agtaacaaca taagattgtt
+     2701 gaaggatttt tttttttttt ttttggagac agagtcttgc tgtgtcgccc aggctggagt
+     2761 gcagtggcac aatctcccgg ctcactgcaa gctccgcctc cgggttcaca ccattctcct
+     2821 gcctcagcct cctgagtagc tgggactaca ggcacccgcc actacgcccg gctaattttt
+     2881 ttgtattttt aggtttcacc gcgttagcca ggatggtgtc gatctcctga cctcgtgatc
+     2941 cgcccaactc ggcctcccaa agtgctggga ttacaggcat gagccaccac gcctggccaa
+     3001 aggatttaat gaattaatgg atgtacagtg ctggggctgt tattctaggg cctgcattga
+     3061 gactcacatt ttgccatcaa aagcctttta agaggtggag gttgcggtga gctgacatgg
+     3121 tgccactgca ctccggcctg agtgacagag tgagactctg tctcacaaaa aaaataatgc
+     3181 cctttaaata atgaataata gtgatagaaa atgtcatttc ttggacaaat gaaaaattga
+     3241 aattaatgta tataattaga tattattagc tactcttagg tagcttcatt tgttgaaagt
+     3301 ttgacaagtg aatgaagttc acatctggaa atcgttgaac atttttcgtt catggaactc
+     3361 aatggctacg ttagtcgttt atgcttttca ctgttgtggt aggggctttg gaagtaaatg
+     3421 ccatcaacaa tggatacaga agacctggat ttggaataag ggcaaaattt atttgatggg
+     3481 gctgaattgc tctgccagga gcatttggta tgagatgaaa tggcctctct tgagactgag
+     3541 ctgccaacct ggcaattatt gtctgctaag ggttctcttt attcaccctt acttggactt
+     3601 cctttcctgt agggaatctc acgtaaaatg aaatcttccc tcccccaggg tgtccgcaat
+     3661 gttgccagtg tctgtctgca gattggctac ccaactgttg catcagtacc ccattctatc
+     3721 atcaacgggt acaaacgagt cctggccttg tctgtggaga cggattacac cttcccactt
+     3781 gctgaaaagg taaaaggatc ccaccaggac cacagtgggc ctgactgtga caaattagca
+     3841 gggtgatgtg gccttctacc ttactgcttt tatagttgta ttttatatag cagataattt
+     3901 tgtgagggga tatttgagag gttgggaggc agggaaggcg tttctcactt gagaaatgac
+     3961 aagagaccca aagagggggt taatgggcaa gagctgggcc ttaggaaccc tgcctcacta
+     4021 ggccataccc aagctgtcct gcttgggctg cttctgacag gaaaggcttc acacggactt
+     4081 tgatattgtt ggtccttaaa ctctaccaag gcaggagggt ggtgggtaat agaggagtgt
+     4141 ggatgaccat tttgaccact tcccccctcc tttcaggtca aggccttctt ggctgatcca
+     4201 tctgcctttg tggctgctgc ccctgtggct gctgccacca cagctgctcc tgctgctgct
+     4261 gcagccccag ctaaggttga agccaaggaa gagtcggagg agtcggacga ggatatggga
+     4321 tttggtctct ttgactaatc accaaaaagc aaccaactta gccagtttta tttgcaaaac
+     4381 aaggaaataa aggcttactt ctttaaaaag tct
+//
+

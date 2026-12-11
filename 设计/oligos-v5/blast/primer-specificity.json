@@ -1,0 +1,2771 @@
+{
+  "created_utc": "2026-12-05T12:04:06.395849+00:00",
+  "database": "refseq_rna",
+  "entrez_query": "Homo sapiens[organism]",
+  "biopython": "1.88",
+  "blast": "BLASTN 2.18.0+",
+  "rule": {
+    "max_mismatch": 2,
+    "max_amplicon": 4000
+  },
+  "request_mode": "stored batch requests (fallback)",
+  "xml_sha256": {
+    "primers-batch1.xml": "7ed555a60fa3fca54de5608e4e8313a2f60a78152bba6c176f5b129331649f34",
+    "primers-batch2.xml": "2f53ba3ae3f1f6028917817594438cd61a480f4875e8d82966b9f27da7169867",
+    "primers-batch3a.xml": "0b5dd7d09c95e85798bc7cd35379cf941e2fe2fe92e7a37d4f9867006eea83f2",
+    "primers-batch3b.xml": "a07cd4098802ea9fb3849560484ed7da82ec5386c13da8667a835c4daba0547b",
+    "primers-batch3c.xml": "2885670046d112e6d38eb3c2c28f7fe61a84593eb20bf8f8df7df1dc4ae9b65a",
+    "primers-batch3d.xml": "aa78faabec455a2d4fd6b8831d6378f9357b09eef6d144a90b96975ab96079ee",
+    "primers-batch4.xml": "800d0a1c266fc59404031072f12a59bfae80a432304b155fc79a5a97391700c2"
+  },
+  "query_sha256": {
+    "primers-batch1-query.fasta": "12cbbc5228956ddaa133e0bc4c2d9d8511c20783620a01ef3860e6b57fa97cee",
+    "primers-batch2-query.fasta": "aecf45f9fb910e96275ed3c63bbe203af7f69feb35565cf4a2ee9f9975b502ce",
+    "primers-batch3a-query.fasta": "78ed5b53811d7a358a8d7b5146e2e06b77f6205a9f10fce36d46c8741c2866c7",
+    "primers-batch3b-query.fasta": "0f224dfc308d6b8810ce86b9ba40d405c4ef45e54be41309a7713e2b802b6c39",
+    "primers-batch3c-query.fasta": "e0ef151150d62bd4156eb5991e99160276f959b7052514100d915191e403f86e",
+    "primers-batch3d-query.fasta": "8d9e392164c080f7ca2839277b7dee3d6eae0922961ab1dadff32fb538d6d4e1",
+    "primers-batch4-query.fasta": "10a2753bd93ed0458de612d5a4206598f80684ccee8d55d935221ceb14578266",
+    "primers-query.fasta": "c075aa44d967d98b03269436690c8d254e59917a18ecc25315cb74c788ee9389"
+  },
+  "assays": {
+    "MCOLN1": [
+      {
+        "candidate": 1,
+        "forward": "ATCCGATGGTGGTTACTGACTG",
+        "reverse": "TGGAGCTGCTTTCCAAGAGG",
+        "forward_sites": 1,
+        "reverse_sites": 10,
+        "on_target_products": [
+          {
+            "accession": "NM_020533",
+            "gene": "MCOLN1",
+            "title": "Homo sapiens mucolipin TRP cation channel 1 (MCOLN1), mRNA",
+            "size": 96,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "MCOLN1.c1.F": {
+            "alignments": 9,
+            "max_listed_e": 31.6351
+          },
+          "MCOLN1.c1.R": {
+            "alignments": 200,
+            "max_listed_e": 31.6353
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "ACGCTCAAATTCCACAAGCTG",
+        "reverse": "TAGCAGTCCGGGATCTCATTATTG",
+        "forward_sites": 1,
+        "reverse_sites": 1,
+        "on_target_products": [
+          {
+            "accession": "NM_020533",
+            "gene": "MCOLN1",
+            "title": "Homo sapiens mucolipin TRP cation channel 1 (MCOLN1), mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "MCOLN1.c2.F": {
+            "alignments": 186,
+            "max_listed_e": 31.6352
+          },
+          "MCOLN1.c2.R": {
+            "alignments": 48,
+            "max_listed_e": 31.635
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "GCGACAAGTTTCGAGCCAAG",
+        "reverse": "ACTGAGCCCAAACAGGATGAG",
+        "forward_sites": 1,
+        "reverse_sites": 1,
+        "on_target_products": [
+          {
+            "accession": "NM_020533",
+            "gene": "MCOLN1",
+            "title": "Homo sapiens mucolipin TRP cation channel 1 (MCOLN1), mRNA",
+            "size": 101,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "MCOLN1.c3.F": {
+            "alignments": 9,
+            "max_listed_e": 31.6353
+          },
+          "MCOLN1.c3.R": {
+            "alignments": 173,
+            "max_listed_e": 31.6352
+          }
+        }
+      }
+    ],
+    "LAMP1": [
+      {
+        "candidate": 1,
+        "forward": "CAGGTCCACATGAACAACGTG",
+        "reverse": "TGTTCACAGCGTGTCTCTCC",
+        "forward_sites": 4,
+        "reverse_sites": 4,
+        "on_target_products": [
+          {
+            "accession": "NM_001445942",
+            "gene": "LAMP1",
+            "title": "Homo sapiens lysosome associated membrane protein 1 (LAMP1), transcript variant 2, mRNA",
+            "size": 101,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_005561",
+            "gene": "LAMP1",
+            "title": "Homo sapiens lysosome associated membrane protein 1 (LAMP1), transcript variant 1, mRNA",
+            "size": 101,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054374518",
+            "gene": "LAMP1",
+            "title": "PREDICTED: Homo sapiens lysosome associated membrane protein 1 (LAMP1), transcript variant X1, mRNA",
+            "size": 101,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_011537494",
+            "gene": "LAMP1",
+            "title": "PREDICTED: Homo sapiens lysosome associated membrane protein 1 (LAMP1), transcript variant X1, mRNA",
+            "size": 101,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "LAMP1.c1.F": {
+            "alignments": 151,
+            "max_listed_e": 31.6352
+          },
+          "LAMP1.c1.R": {
+            "alignments": 106,
+            "max_listed_e": 31.6353
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "ATGCGAGCTCCAAAGAAATCAAG",
+        "reverse": "CACGTTGTTCATGTGGACCTG",
+        "forward_sites": 4,
+        "reverse_sites": 4,
+        "on_target_products": [
+          {
+            "accession": "NM_001445942",
+            "gene": "LAMP1",
+            "title": "Homo sapiens lysosome associated membrane protein 1 (LAMP1), transcript variant 2, mRNA",
+            "size": 110,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_005561",
+            "gene": "LAMP1",
+            "title": "Homo sapiens lysosome associated membrane protein 1 (LAMP1), transcript variant 1, mRNA",
+            "size": 110,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054374518",
+            "gene": "LAMP1",
+            "title": "PREDICTED: Homo sapiens lysosome associated membrane protein 1 (LAMP1), transcript variant X1, mRNA",
+            "size": 110,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_011537494",
+            "gene": "LAMP1",
+            "title": "PREDICTED: Homo sapiens lysosome associated membrane protein 1 (LAMP1), transcript variant X1, mRNA",
+            "size": 110,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "LAMP1.c2.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6351
+          },
+          "LAMP1.c2.R": {
+            "alignments": 151,
+            "max_listed_e": 31.6352
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "CATAATGGCCAACTTCTCTGCTG",
+        "reverse": "TCTGATGGCAGGTCAAAGGTC",
+        "forward_sites": 4,
+        "reverse_sites": 4,
+        "on_target_products": [
+          {
+            "accession": "NM_001445942",
+            "gene": "LAMP1",
+            "title": "Homo sapiens lysosome associated membrane protein 1 (LAMP1), transcript variant 2, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_005561",
+            "gene": "LAMP1",
+            "title": "Homo sapiens lysosome associated membrane protein 1 (LAMP1), transcript variant 1, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054374518",
+            "gene": "LAMP1",
+            "title": "PREDICTED: Homo sapiens lysosome associated membrane protein 1 (LAMP1), transcript variant X1, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_011537494",
+            "gene": "LAMP1",
+            "title": "PREDICTED: Homo sapiens lysosome associated membrane protein 1 (LAMP1), transcript variant X1, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "LAMP1.c3.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6351
+          },
+          "LAMP1.c3.R": {
+            "alignments": 90,
+            "max_listed_e": 31.6352
+          }
+        }
+      }
+    ],
+    "CTSD": [
+      {
+        "candidate": 1,
+        "forward": "TGGACATCGCTTGCTGGATC",
+        "reverse": "CCCGAGCCATAGTGGATGTC",
+        "forward_sites": 1,
+        "reverse_sites": 2,
+        "on_target_products": [
+          {
+            "accession": "NM_001909",
+            "gene": "CTSD",
+            "title": "Homo sapiens cathepsin D (CTSD), mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "CTSD.c1.F": {
+            "alignments": 30,
+            "max_listed_e": 31.6353
+          },
+          "CTSD.c1.R": {
+            "alignments": 8,
+            "max_listed_e": 31.6353
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "TTCCCGAGGTGCTCAAGAAC",
+        "reverse": "AGACGACTGTGAAGCACTGG",
+        "forward_sites": 2,
+        "reverse_sites": 14,
+        "on_target_products": [
+          {
+            "accession": "NM_001909",
+            "gene": "CTSD",
+            "title": "Homo sapiens cathepsin D (CTSD), mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "CTSD.c2.F": {
+            "alignments": 73,
+            "max_listed_e": 31.6353
+          },
+          "CTSD.c2.R": {
+            "alignments": 69,
+            "max_listed_e": 31.6353
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "TGGAGGACCTGATTGCCAAAG",
+        "reverse": "CGTAGTACTGGGCGTCCATG",
+        "forward_sites": 2,
+        "reverse_sites": 1,
+        "on_target_products": [
+          {
+            "accession": "NM_001909",
+            "gene": "CTSD",
+            "title": "Homo sapiens cathepsin D (CTSD), mRNA",
+            "size": 114,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "CTSD.c3.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6352
+          },
+          "CTSD.c3.R": {
+            "alignments": 26,
+            "max_listed_e": 31.6353
+          }
+        }
+      }
+    ],
+    "SQSTM1": [
+      {
+        "candidate": 1,
+        "forward": "CTTCTGGTCCATCGGAGGATC",
+        "reverse": "CGATATCAACTTCAATGCCCAGAG",
+        "forward_sites": 3,
+        "reverse_sites": 3,
+        "on_target_products": [
+          {
+            "accession": "NM_001142299",
+            "gene": "SQSTM1",
+            "title": "Homo sapiens sequestosome 1 (SQSTM1), transcript variant 3, mRNA",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001142298",
+            "gene": "SQSTM1",
+            "title": "Homo sapiens sequestosome 1 (SQSTM1), transcript variant 2, mRNA",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_003900",
+            "gene": "SQSTM1",
+            "title": "Homo sapiens sequestosome 1 (SQSTM1), transcript variant 1, mRNA",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "SQSTM1.c1.F": {
+            "alignments": 86,
+            "max_listed_e": 31.6352
+          },
+          "SQSTM1.c1.R": {
+            "alignments": 200,
+            "max_listed_e": 31.635
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "AGCTGCCTTGTACCCACATC",
+        "reverse": "AGCCGCCTTCATCAGAGAAG",
+        "forward_sites": 3,
+        "reverse_sites": 3,
+        "on_target_products": [
+          {
+            "accession": "NM_001142299",
+            "gene": "SQSTM1",
+            "title": "Homo sapiens sequestosome 1 (SQSTM1), transcript variant 3, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001142298",
+            "gene": "SQSTM1",
+            "title": "Homo sapiens sequestosome 1 (SQSTM1), transcript variant 2, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_003900",
+            "gene": "SQSTM1",
+            "title": "Homo sapiens sequestosome 1 (SQSTM1), transcript variant 1, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "SQSTM1.c2.F": {
+            "alignments": 135,
+            "max_listed_e": 31.6353
+          },
+          "SQSTM1.c2.R": {
+            "alignments": 132,
+            "max_listed_e": 31.6353
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "AAGCCGGGTGGGAATGTTG",
+        "reverse": "CGACTCCATCTGTTCCTCAGG",
+        "forward_sites": 3,
+        "reverse_sites": 3,
+        "on_target_products": [
+          {
+            "accession": "NM_001142299",
+            "gene": "SQSTM1",
+            "title": "Homo sapiens sequestosome 1 (SQSTM1), transcript variant 3, mRNA",
+            "size": 102,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001142298",
+            "gene": "SQSTM1",
+            "title": "Homo sapiens sequestosome 1 (SQSTM1), transcript variant 2, mRNA",
+            "size": 102,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_003900",
+            "gene": "SQSTM1",
+            "title": "Homo sapiens sequestosome 1 (SQSTM1), transcript variant 1, mRNA",
+            "size": 102,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "SQSTM1.c3.F": {
+            "alignments": 84,
+            "max_listed_e": 31.6348
+          },
+          "SQSTM1.c3.R": {
+            "alignments": 200,
+            "max_listed_e": 31.6346
+          }
+        }
+      }
+    ],
+    "TFE3": [
+      {
+        "candidate": 1,
+        "forward": "AGGTGCTCAAGGTGCAGAC",
+        "reverse": "CGAGTGTGGTGGACAGGTAC",
+        "forward_sites": 20,
+        "reverse_sites": 6,
+        "on_target_products": [
+          {
+            "accession": "XR_008485505",
+            "gene": "TFE3",
+            "title": "PREDICTED: Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant X2, misc_RNA",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001282142",
+            "gene": "TFE3",
+            "title": "Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant 2, mRNA",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_024452432",
+            "gene": "TFE3",
+            "title": "PREDICTED: Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant X1, mRNA >gi|2462499780|ref|XM_054333412.",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054327658",
+            "gene": "TFE3",
+            "title": "PREDICTED: Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant X1, mRNA",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XR_007068199",
+            "gene": "TFE3",
+            "title": "PREDICTED: Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant X2, misc_RNA >gi|2462499782|ref|XR_008485",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_006521",
+            "gene": "TFE3",
+            "title": "Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant 1, mRNA",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "TFE3.c1.F": {
+            "alignments": 80,
+            "max_listed_e": 31.6348
+          },
+          "TFE3.c1.R": {
+            "alignments": 177,
+            "max_listed_e": 31.6347
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "GCTGCCCAACATCAAACGG",
+        "reverse": "CTGCGACGCTCAATTAGGTTG",
+        "forward_sites": 9,
+        "reverse_sites": 4,
+        "on_target_products": [
+          {
+            "accession": "NM_001282142",
+            "gene": "TFE3",
+            "title": "Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant 2, mRNA",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_024452432",
+            "gene": "TFE3",
+            "title": "PREDICTED: Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant X1, mRNA >gi|2462499780|ref|XM_054333412.",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054327658",
+            "gene": "TFE3",
+            "title": "PREDICTED: Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant X1, mRNA",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_006521",
+            "gene": "TFE3",
+            "title": "Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant 1, mRNA",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "TFE3.c2.F": {
+            "alignments": 54,
+            "max_listed_e": 31.6348
+          },
+          "TFE3.c2.R": {
+            "alignments": 4,
+            "max_listed_e": 0.00501286
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "TCCTGCCATCTCTGTGGTTG",
+        "reverse": "ATGGGTCTGCACCTTGAGC",
+        "forward_sites": 9,
+        "reverse_sites": 13,
+        "on_target_products": [
+          {
+            "accession": "XR_008485505",
+            "gene": "TFE3",
+            "title": "PREDICTED: Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant X2, misc_RNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001282142",
+            "gene": "TFE3",
+            "title": "Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant 2, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_024452432",
+            "gene": "TFE3",
+            "title": "PREDICTED: Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant X1, mRNA >gi|2462499780|ref|XM_054333412.",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054327658",
+            "gene": "TFE3",
+            "title": "PREDICTED: Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant X1, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XR_007068199",
+            "gene": "TFE3",
+            "title": "PREDICTED: Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant X2, misc_RNA >gi|2462499782|ref|XR_008485",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_006521",
+            "gene": "TFE3",
+            "title": "Homo sapiens transcription factor binding to IGHM enhancer 3 (TFE3), transcript variant 1, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "TFE3.c3.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6347
+          },
+          "TFE3.c3.R": {
+            "alignments": 49,
+            "max_listed_e": 31.6348
+          }
+        }
+      }
+    ],
+    "RPLP0": [
+      {
+        "candidate": 1,
+        "forward": "AAGGCTGTGGTGCTGATGG",
+        "reverse": "TATGAGGCAGCAGTTTCTCCAG",
+        "forward_sites": 47,
+        "reverse_sites": 2,
+        "on_target_products": [
+          {
+            "accession": "NM_001002",
+            "gene": "RPLP0",
+            "title": "Homo sapiens ribosomal protein lateral stalk subunit P0 (RPLP0), transcript variant 1, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_053275",
+            "gene": "RPLP0",
+            "title": "Homo sapiens ribosomal protein lateral stalk subunit P0 (RPLP0), transcript variant 2, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "RPLP0.c1.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6348
+          },
+          "RPLP0.c1.R": {
+            "alignments": 200,
+            "max_listed_e": 31.6345
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "GGCACCATTGAAATCCTGAGTG",
+        "reverse": "ATGACCAGCCCAAAGGAGAAG",
+        "forward_sites": 97,
+        "reverse_sites": 3,
+        "on_target_products": [
+          {
+            "accession": "NM_001002",
+            "gene": "RPLP0",
+            "title": "Homo sapiens ribosomal protein lateral stalk subunit P0 (RPLP0), transcript variant 1, mRNA",
+            "size": 119,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_053275",
+            "gene": "RPLP0",
+            "title": "Homo sapiens ribosomal protein lateral stalk subunit P0 (RPLP0), transcript variant 2, mRNA",
+            "size": 119,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [
+          {
+            "accession": "NR_002775",
+            "gene": "RPLP0P2",
+            "title": "Homo sapiens ribosomal protein lateral stalk subunit P0 pseudogene 2 (RPLP0P2), non-coding RNA",
+            "size": 119,
+            "mismatches": [
+              1,
+              1
+            ]
+          }
+        ],
+        "listing": {
+          "RPLP0.c2.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6345
+          },
+          "RPLP0.c2.R": {
+            "alignments": 200,
+            "max_listed_e": 31.6346
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "CAACCCTGAAGTGCTTGATATCAC",
+        "reverse": "TTGGGTAGCCAATCTGCAGAC",
+        "forward_sites": 3,
+        "reverse_sites": 2,
+        "on_target_products": [
+          {
+            "accession": "NM_001002",
+            "gene": "RPLP0",
+            "title": "Homo sapiens ribosomal protein lateral stalk subunit P0 (RPLP0), transcript variant 1, mRNA",
+            "size": 101,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_053275",
+            "gene": "RPLP0",
+            "title": "Homo sapiens ribosomal protein lateral stalk subunit P0 (RPLP0), transcript variant 2, mRNA",
+            "size": 101,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "RPLP0.c3.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6342
+          },
+          "RPLP0.c3.R": {
+            "alignments": 71,
+            "max_listed_e": 31.6346
+          }
+        }
+      }
+    ],
+    "HPRT1": [
+      {
+        "candidate": 1,
+        "forward": "CAGACTTTGCTTTCCTTGGTCAG",
+        "reverse": "CTGGCTTATATCCAACACTTCGTG",
+        "forward_sites": 1,
+        "reverse_sites": 1,
+        "on_target_products": [
+          {
+            "accession": "NM_000194",
+            "gene": "HPRT1",
+            "title": "Homo sapiens hypoxanthine phosphoribosyltransferase 1 (HPRT1), mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "HPRT1.c1.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6343
+          },
+          "HPRT1.c1.R": {
+            "alignments": 57,
+            "max_listed_e": 31.6342
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "GGAAAGGGTGTTTATTCCTCATGG",
+        "reverse": "AGAGGGCTACAATGTGATGGC",
+        "forward_sites": 1,
+        "reverse_sites": 1,
+        "on_target_products": [
+          {
+            "accession": "NM_000194",
+            "gene": "HPRT1",
+            "title": "Homo sapiens hypoxanthine phosphoribosyltransferase 1 (HPRT1), mRNA",
+            "size": 101,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "HPRT1.c2.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6342
+          },
+          "HPRT1.c2.R": {
+            "alignments": 119,
+            "max_listed_e": 31.6346
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "CCCTGGCGTCGTGATTAGTG",
+        "reverse": "ACACCCTTTCCAAATCCTCAGC",
+        "forward_sites": 1,
+        "reverse_sites": 1,
+        "on_target_products": [
+          {
+            "accession": "NM_000194",
+            "gene": "HPRT1",
+            "title": "Homo sapiens hypoxanthine phosphoribosyltransferase 1 (HPRT1), mRNA",
+            "size": 92,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "HPRT1.c3.F": {
+            "alignments": 10,
+            "max_listed_e": 31.6347
+          },
+          "HPRT1.c3.R": {
+            "alignments": 200,
+            "max_listed_e": 31.6345
+          }
+        }
+      }
+    ],
+    "TBP": [
+      {
+        "candidate": 1,
+        "forward": "ATGAGGATAAGAGAGCCACGAAC",
+        "reverse": "TCTGGACTGTTCTTCACTCTTGG",
+        "forward_sites": 2,
+        "reverse_sites": 2,
+        "on_target_products": [
+          {
+            "accession": "NM_003194",
+            "gene": "TBP",
+            "title": "Homo sapiens TATA-box binding protein (TBP), transcript variant 1, mRNA",
+            "size": 90,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001172085",
+            "gene": "TBP",
+            "title": "Homo sapiens TATA-box binding protein (TBP), transcript variant 2, mRNA",
+            "size": 90,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "TBP.c1.F": {
+            "alignments": 155,
+            "max_listed_e": 31.6343
+          },
+          "TBP.c1.R": {
+            "alignments": 200,
+            "max_listed_e": 31.6343
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "CCAGCTTCGGAGAGTTCTGG",
+        "reverse": "CGAAGTGCAATGGTCTTTAGGTC",
+        "forward_sites": 17,
+        "reverse_sites": 2,
+        "on_target_products": [
+          {
+            "accession": "NM_003194",
+            "gene": "TBP",
+            "title": "Homo sapiens TATA-box binding protein (TBP), transcript variant 1, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001172085",
+            "gene": "TBP",
+            "title": "Homo sapiens TATA-box binding protein (TBP), transcript variant 2, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "TBP.c2.F": {
+            "alignments": 113,
+            "max_listed_e": 31.6367
+          },
+          "TBP.c2.R": {
+            "alignments": 102,
+            "max_listed_e": 31.6367
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "GACCTAAAGACCATTGCACTTCG",
+        "reverse": "TTCGTGGCTCTCTTATCCTCATG",
+        "forward_sites": 2,
+        "reverse_sites": 2,
+        "on_target_products": [
+          {
+            "accession": "NM_003194",
+            "gene": "TBP",
+            "title": "Homo sapiens TATA-box binding protein (TBP), transcript variant 1, mRNA",
+            "size": 91,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001172085",
+            "gene": "TBP",
+            "title": "Homo sapiens TATA-box binding protein (TBP), transcript variant 2, mRNA",
+            "size": 91,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "TBP.c3.F": {
+            "alignments": 102,
+            "max_listed_e": 31.6367
+          },
+          "TBP.c3.R": {
+            "alignments": 171,
+            "max_listed_e": 31.6367
+          }
+        }
+      }
+    ],
+    "RPTOR": [
+      {
+        "candidate": 1,
+        "forward": "TTGGAGAGTCCTGCTGCAC",
+        "reverse": "TTCACGGTGGCCTTGTAGG",
+        "forward_sites": 4,
+        "reverse_sites": 11,
+        "on_target_products": [
+          {
+            "accession": "NM_001163034",
+            "gene": "RPTOR",
+            "title": "Homo sapiens regulatory associated protein of MTOR complex 1 (RPTOR), transcript variant 2, mRNA",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_020761",
+            "gene": "RPTOR",
+            "title": "Homo sapiens regulatory associated protein of MTOR complex 1 (RPTOR), transcript variant 1, mRNA",
+            "size": 99,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "RPTOR.c1.F": {
+            "alignments": 163,
+            "max_listed_e": 31.6363
+          },
+          "RPTOR.c1.R": {
+            "alignments": 128,
+            "max_listed_e": 31.6363
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "CTCCCGATGTGGTGAAGACC",
+        "reverse": "AATTTGCACCGATGGTTTCCAG",
+        "forward_sites": 2,
+        "reverse_sites": 2,
+        "on_target_products": [
+          {
+            "accession": "NM_001163034",
+            "gene": "RPTOR",
+            "title": "Homo sapiens regulatory associated protein of MTOR complex 1 (RPTOR), transcript variant 2, mRNA",
+            "size": 102,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_020761",
+            "gene": "RPTOR",
+            "title": "Homo sapiens regulatory associated protein of MTOR complex 1 (RPTOR), transcript variant 1, mRNA",
+            "size": 102,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "RPTOR.c2.F": {
+            "alignments": 102,
+            "max_listed_e": 31.6363
+          },
+          "RPTOR.c2.R": {
+            "alignments": 51,
+            "max_listed_e": 31.6362
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "TCGGTGCAAATTTACAGAAGCAG",
+        "reverse": "GTGCAGAGCTTCTTGACTTCATC",
+        "forward_sites": 2,
+        "reverse_sites": 2,
+        "on_target_products": [
+          {
+            "accession": "NM_001163034",
+            "gene": "RPTOR",
+            "title": "Homo sapiens regulatory associated protein of MTOR complex 1 (RPTOR), transcript variant 2, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_020761",
+            "gene": "RPTOR",
+            "title": "Homo sapiens regulatory associated protein of MTOR complex 1 (RPTOR), transcript variant 1, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "RPTOR.c3.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6362
+          },
+          "RPTOR.c3.R": {
+            "alignments": 200,
+            "max_listed_e": 31.6362
+          }
+        }
+      }
+    ],
+    "RICTOR": [
+      {
+        "candidate": 1,
+        "forward": "TGAGTTGTTAGTGACCCAGCTAC",
+        "reverse": "GAGCATGAAGATTGGCCTTGTC",
+        "forward_sites": 13,
+        "reverse_sites": 13,
+        "on_target_products": [
+          {
+            "accession": "XM_011514006",
+            "gene": "RICTOR",
+            "title": "PREDICTED: Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant X7, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438248",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 8, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001285440",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 3, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001285439",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 2, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438249",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 9, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438247",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 7, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438246",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 6, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_152756",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 1, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_047417068",
+            "gene": "RICTOR",
+            "title": "PREDICTED: Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant X4, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438049",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 5, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054352285",
+            "gene": "RICTOR",
+            "title": "PREDICTED: Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant X7, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438007",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 4, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054352282",
+            "gene": "RICTOR",
+            "title": "PREDICTED: Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant X4, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "RICTOR.c1.F": {
+            "alignments": 56,
+            "max_listed_e": 31.6363
+          },
+          "RICTOR.c1.R": {
+            "alignments": 190,
+            "max_listed_e": 31.6363
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "CCAAGCACTCTAAGTTTGAACTCG",
+        "reverse": "ACCGGTCATCCTCCAATATGAAC",
+        "forward_sites": 13,
+        "reverse_sites": 13,
+        "on_target_products": [
+          {
+            "accession": "XM_011514006",
+            "gene": "RICTOR",
+            "title": "PREDICTED: Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant X7, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438248",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 8, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001285440",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 3, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001285439",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 2, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438249",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 9, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438247",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 7, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438246",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 6, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_152756",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 1, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_047417068",
+            "gene": "RICTOR",
+            "title": "PREDICTED: Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant X4, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438049",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 5, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054352285",
+            "gene": "RICTOR",
+            "title": "PREDICTED: Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant X7, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438007",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 4, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054352282",
+            "gene": "RICTOR",
+            "title": "PREDICTED: Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant X4, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "RICTOR.c2.F": {
+            "alignments": 169,
+            "max_listed_e": 31.6363
+          },
+          "RICTOR.c2.R": {
+            "alignments": 111,
+            "max_listed_e": 31.6363
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "GACTCCAGTATTCTCCAGAAGGTG",
+        "reverse": "GTGTCCTCTCTACCTCGTTGC",
+        "forward_sites": 13,
+        "reverse_sites": 13,
+        "on_target_products": [
+          {
+            "accession": "XM_011514006",
+            "gene": "RICTOR",
+            "title": "PREDICTED: Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant X7, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438248",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 8, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001285440",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 3, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001285439",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 2, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438249",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 9, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438247",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 7, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438246",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 6, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_152756",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 1, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_047417068",
+            "gene": "RICTOR",
+            "title": "PREDICTED: Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant X4, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438049",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 5, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054352285",
+            "gene": "RICTOR",
+            "title": "PREDICTED: Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant X7, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001438007",
+            "gene": "RICTOR",
+            "title": "Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant 4, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054352282",
+            "gene": "RICTOR",
+            "title": "PREDICTED: Homo sapiens RPTOR independent companion of MTOR complex 2 (RICTOR), transcript variant X4, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "RICTOR.c3.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6363
+          },
+          "RICTOR.c3.R": {
+            "alignments": 102,
+            "max_listed_e": 31.6364
+          }
+        }
+      }
+    ],
+    "PRKAA1": [
+      {
+        "candidate": 1,
+        "forward": "CTTCGGCAAAGTGAAGGTTGG",
+        "reverse": "TACCACATCAAGGCTCCGAATC",
+        "forward_sites": 8,
+        "reverse_sites": 9,
+        "on_target_products": [
+          {
+            "accession": "NM_001355036",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 7, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_206907",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 2, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_006251",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 1, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001355034",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 5, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001355037",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 8, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001355035",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 6, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001355029",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 4, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "PRKAA1.c1.F": {
+            "alignments": 41,
+            "max_listed_e": 31.6365
+          },
+          "PRKAA1.c1.R": {
+            "alignments": 167,
+            "max_listed_e": 31.6365
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "AAGATCGGCCACTACATTCTGG",
+        "reverse": "TCACAGCTACTTTATGCCCAGTC",
+        "forward_sites": 8,
+        "reverse_sites": 9,
+        "on_target_products": [
+          {
+            "accession": "NM_001355036",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 7, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_206907",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 2, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001355028",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 3, mRNA",
+            "size": 406,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_006251",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 1, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001355034",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 5, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001355037",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 8, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001355035",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 6, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001355029",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 4, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "PRKAA1.c2.F": {
+            "alignments": 37,
+            "max_listed_e": 31.6365
+          },
+          "PRKAA1.c2.R": {
+            "alignments": 80,
+            "max_listed_e": 31.6365
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "TCTGTAAGAATGGAAGGCTGGATG",
+        "reverse": "TGGACCACCATATGCCTGTG",
+        "forward_sites": 5,
+        "reverse_sites": 9,
+        "on_target_products": [
+          {
+            "accession": "NM_001355036",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 7, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001355028",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 3, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_006251",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 1, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001355034",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 5, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001355035",
+            "gene": "PRKAA1",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 1 (PRKAA1), transcript variant 6, mRNA",
+            "size": 97,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "PRKAA1.c3.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6365
+          },
+          "PRKAA1.c3.R": {
+            "alignments": 22,
+            "max_listed_e": 31.6366
+          }
+        }
+      }
+    ],
+    "PRKAA2": [
+      {
+        "candidate": 1,
+        "forward": "ATGCACACATGAATGCCAAGATAG",
+        "reverse": "TGCATAATTTGGAGATCCGCAAC",
+        "forward_sites": 13,
+        "reverse_sites": 3,
+        "on_target_products": [
+          {
+            "accession": "XM_054337539",
+            "gene": "PRKAA2",
+            "title": "PREDICTED: Homo sapiens protein kinase AMP-activated catalytic subunit alpha 2 (PRKAA2), transcript variant X1, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_006252",
+            "gene": "PRKAA2",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 2 (PRKAA2), mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_017001693",
+            "gene": "PRKAA2",
+            "title": "PREDICTED: Homo sapiens protein kinase AMP-activated catalytic subunit alpha 2 (PRKAA2), transcript variant X1, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "PRKAA2.c1.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6354
+          },
+          "PRKAA2.c1.R": {
+            "alignments": 95,
+            "max_listed_e": 31.6355
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "AGTTGCGGATCTCCAAATTATGC",
+        "reverse": "GCATACAAGATAACACCACAGCTC",
+        "forward_sites": 3,
+        "reverse_sites": 3,
+        "on_target_products": [
+          {
+            "accession": "XM_054337539",
+            "gene": "PRKAA2",
+            "title": "PREDICTED: Homo sapiens protein kinase AMP-activated catalytic subunit alpha 2 (PRKAA2), transcript variant X1, mRNA",
+            "size": 101,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_006252",
+            "gene": "PRKAA2",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 2 (PRKAA2), mRNA",
+            "size": 101,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_017001693",
+            "gene": "PRKAA2",
+            "title": "PREDICTED: Homo sapiens protein kinase AMP-activated catalytic subunit alpha 2 (PRKAA2), transcript variant X1, mRNA",
+            "size": 101,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "PRKAA2.c2.F": {
+            "alignments": 46,
+            "max_listed_e": 31.6355
+          },
+          "PRKAA2.c2.R": {
+            "alignments": 200,
+            "max_listed_e": 31.6354
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "TCTGTAAGCATGGACGGGTTG",
+        "reverse": "GTCTCGATGAACAACCATATGCC",
+        "forward_sites": 3,
+        "reverse_sites": 3,
+        "on_target_products": [
+          {
+            "accession": "XM_054337539",
+            "gene": "PRKAA2",
+            "title": "PREDICTED: Homo sapiens protein kinase AMP-activated catalytic subunit alpha 2 (PRKAA2), transcript variant X1, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_006252",
+            "gene": "PRKAA2",
+            "title": "Homo sapiens protein kinase AMP-activated catalytic subunit alpha 2 (PRKAA2), mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_017001693",
+            "gene": "PRKAA2",
+            "title": "PREDICTED: Homo sapiens protein kinase AMP-activated catalytic subunit alpha 2 (PRKAA2), transcript variant X1, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "PRKAA2.c3.F": {
+            "alignments": 14,
+            "max_listed_e": 31.6356
+          },
+          "PRKAA2.c3.R": {
+            "alignments": 95,
+            "max_listed_e": 31.6355
+          }
+        }
+      }
+    ],
+    "TFEB-3UTR": [
+      {
+        "candidate": 1,
+        "forward": "CTTCAGGCTGCACTGTGTG",
+        "reverse": "CAGACAGGCACTAAGTCCAAAC",
+        "forward_sites": 18,
+        "reverse_sites": 10,
+        "on_target_products": [
+          {
+            "accession": "NM_001167827",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 2, mRNA",
+            "size": 85,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054356421",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X1, mRNA",
+            "size": 85,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271945",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 4, mRNA",
+            "size": 85,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_006715212",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X3, mRNA",
+            "size": 85,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_047419361",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X1, mRNA",
+            "size": 85,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271944",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 3, mRNA",
+            "size": 85,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_007162",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 1, mRNA",
+            "size": 85,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054356422",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X2, mRNA",
+            "size": 85,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271943",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 5, mRNA",
+            "size": 85,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_005249411",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X2, mRNA",
+            "size": 85,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "TFEB-3UTR.c1.F": {
+            "alignments": 148,
+            "max_listed_e": 31.6357
+          },
+          "TFEB-3UTR.c1.R": {
+            "alignments": 117,
+            "max_listed_e": 31.6355
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "CCTTCAGGCTGCACTGTGTG",
+        "reverse": "CCAGACAGGCACTAAGTCCAAAC",
+        "forward_sites": 16,
+        "reverse_sites": 10,
+        "on_target_products": [
+          {
+            "accession": "NM_001167827",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 2, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054356421",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X1, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271945",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 4, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_006715212",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X3, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_047419361",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X1, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271944",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 3, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_007162",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 1, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054356422",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X2, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271943",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 5, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_005249411",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X2, mRNA",
+            "size": 87,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "TFEB-3UTR.c2.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6357
+          },
+          "TFEB-3UTR.c2.R": {
+            "alignments": 117,
+            "max_listed_e": 31.6355
+          }
+        }
+      }
+    ],
+    "TFEB-CDS-shared": [
+      {
+        "candidate": 1,
+        "forward": "TCATTGACAACATTATGCGTCTGG",
+        "reverse": "ATTCAGGTGGCTGCTGGAC",
+        "forward_sites": 10,
+        "reverse_sites": 11,
+        "on_target_products": [
+          {
+            "accession": "NM_001167827",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 2, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054356421",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X1, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271945",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 4, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_006715212",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X3, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_047419361",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X1, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271944",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 3, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_007162",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 1, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054356422",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X2, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271943",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 5, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_005249411",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X2, mRNA",
+            "size": 98,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "TFEB-CDS-shared.c1.F": {
+            "alignments": 141,
+            "max_listed_e": 31.6354
+          },
+          "TFEB-CDS-shared.c1.R": {
+            "alignments": 200,
+            "max_listed_e": 31.6357
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "CGAGAGCTCACAGATGCTGAG",
+        "reverse": "CATTGATGTTGAACCTTCGTCTCC",
+        "forward_sites": 10,
+        "reverse_sites": 10,
+        "on_target_products": [
+          {
+            "accession": "NM_001167827",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 2, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054356421",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X1, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271945",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 4, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_006715212",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X3, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_047419361",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X1, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271944",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 3, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_007162",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 1, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054356422",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X2, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271943",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 5, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_005249411",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X2, mRNA",
+            "size": 100,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "TFEB-CDS-shared.c2.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6356
+          },
+          "TFEB-CDS-shared.c2.R": {
+            "alignments": 133,
+            "max_listed_e": 31.6354
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "GATGACCAACAAGCAGCTCTG",
+        "reverse": "GCTCAGCCATGTTCATGCC",
+        "forward_sites": 10,
+        "reverse_sites": 16,
+        "on_target_products": [
+          {
+            "accession": "NM_001167827",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 2, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054356421",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X1, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271945",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 4, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_006715212",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X3, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_047419361",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X1, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271944",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 3, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_007162",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 1, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_054356422",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X2, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "NM_001271943",
+            "gene": "TFEB",
+            "title": "Homo sapiens transcription factor EB (TFEB), transcript variant 5, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          },
+          {
+            "accession": "XM_005249411",
+            "gene": "TFEB",
+            "title": "PREDICTED: Homo sapiens transcription factor EB (TFEB), transcript variant X2, mRNA",
+            "size": 104,
+            "mismatches": [
+              0,
+              0
+            ]
+          }
+        ],
+        "off_target_products": [],
+        "listing": {
+          "TFEB-CDS-shared.c3.F": {
+            "alignments": 200,
+            "max_listed_e": 31.6356
+          },
+          "TFEB-CDS-shared.c3.R": {
+            "alignments": 114,
+            "max_listed_e": 31.6357
+          }
+        }
+      }
+    ],
+    "TFEB-junction": [
+      {
+        "candidate": 1,
+        "forward": "GCTACCGGACTCAGATCTCG",
+        "reverse": "AATGCATGACAGCCTGTTGC",
+        "forward_sites": 0,
+        "reverse_sites": 10,
+        "on_target_products": [],
+        "off_target_products": [],
+        "listing": {
+          "TFEB-junction.c1.F": {
+            "alignments": 45,
+            "max_listed_e": 31.6357
+          },
+          "TFEB-junction.c1.R": {
+            "alignments": 82,
+            "max_listed_e": 31.6357
+          }
+        }
+      },
+      {
+        "candidate": 2,
+        "forward": "CGCTACCGGACTCAGATCTC",
+        "reverse": "TAATGCATGACAGCCTGTTGC",
+        "forward_sites": 0,
+        "reverse_sites": 10,
+        "on_target_products": [],
+        "off_target_products": [],
+        "listing": {
+          "TFEB-junction.c2.F": {
+            "alignments": 45,
+            "max_listed_e": 31.6357
+          },
+          "TFEB-junction.c2.R": {
+            "alignments": 83,
+            "max_listed_e": 31.6356
+          }
+        }
+      },
+      {
+        "candidate": 3,
+        "forward": "TAGCGCTACCGGACTCAGATC",
+        "reverse": "GTAATGCATGACAGCCTGTTGC",
+        "forward_sites": 0,
+        "reverse_sites": 10,
+        "on_target_products": [],
+        "off_target_products": [],
+        "listing": {
+          "TFEB-junction.c3.F": {
+            "alignments": 24,
+            "max_listed_e": 31.6356
+          },
+          "TFEB-junction.c3.R": {
+            "alignments": 83,
+            "max_listed_e": 31.6355
+          }
+        }
+      }
+    ]
+  }
+}

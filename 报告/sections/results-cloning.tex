@@ -1,31 +1,27 @@
-% Part B: accepted computational design and explicitly predicted experiments.
-\subsection{Computed Construct and Experimental Predictions}
-The in-silico \ConstructName{} (\ConstructBp{} bp; Figure~\ref{fig:plasmid}) encodes a \FusionAa{}-residue TFEB--EGFP fusion: \TFEBAa{} TFEB residues, the seven-residue \LinkerPeptide{} junction, and \EGFPAa{} EGFP residues. The native TFEB stop is absent, and EGFP supplies the final TAA. The calculated unmodified average mass is \FusionMassKDa{} kDa.
+\subsection{Predicted Construct and Cloning Outcomes}
+\ConstructName{} (\ConstructBp{} bp; Figure~\ref{fig:plasmid}) encodes a \FusionAa{}-residue TFEB--EGFP fusion: \TFEBAa{} TFEB residues, the seven-residue \LinkerPeptide{} linker and \EGFPAa{} EGFP residues, with a calculated unmodified mass of \FusionMassKDa{} kDa. The TFEB stop is absent and EGFP supplies the final TAA. Cloning PCR gives a \PCRBp{}-bp product; HindIII/BamHI digestion yields a \InsertBp{}-nt insert and a \BackboneBp{}-nt backbone, and the vector loses a \RemovedMCSBp{}-nt MCS piece (Table~\ref{tab:screening}, Figure~\ref{fig:bands}).
 
-The reconstruction and an independent standard-library audit agreed on sequence, reading frame, junctions, terminal stop and fragment geometry. The audit rejected four software challenges: reversed TFEB, a one-base frameshift, restored native TFEB stop, and an internal HindIII site.
+\begin{table}[htbp]
+\centering\small
+\caption{Predicted screening products in bp. R and S are alternative outcomes: reversed insert and retained TFEB stop; ``none'' means no specific product.}
+\label{tab:screening}
+\begin{tabularx}{\columnwidth}{@{}L{2.5cm}YYY@{}}
+\toprule
+Sample & Flanking PCR (S-F1/S-R1) & Orientation PCR (S-F2/S-R1) & HindIII/\allowbreak BamHI digest \\
+\midrule
+Intended construct (C) & 2,605 & 2,093 & 4,695 + 1,439 \\
+Empty vector (E) & 1,204 & none & 4,695 + 38 \\
+Reverse TFEB (R) & 2,605 & none & 4,695 + 1,439 \\
+Retained TFEB stop (S) & 2,608 & 2,096 & 4,695 + 1,442 \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
-\begin{figure}[htbp]
+Flanking PCR separates insert-bearing clones from empty vector. Flanking PCR and digestion do not separate the reversed insert (R) from the intended construct, and the three-base retained-stop difference (S) is below gel resolution, so acceptance rests on sequencing across positions 602--2799 (Figure~\ref{fig:workflow}).
+
+\begin{figure}[!t]
 \centering
-\includegraphics[width=\textwidth]{images/B/fusion-cassettes.pdf}
-\caption{Aligned fusion-protein schematics for WT and three designed mutants. TFEB occupies residues 1--476, the GDPPVAT linker 477--483 and EGFP 484--722; rectangles are proportional to their encoded lengths. Red marks identify S-to-A substitutions. The accepted WT plasmid is \ConstructName{} (\ConstructBp{} bp). The full sequence has HindIII and BamHI recognition starts at 622 and 2061; the first reference-strand bases after cleavage are 623 and 2062. Protein schematics omit regulatory DNA.}
-\label{fig:plasmid}
-\end{figure}
-
-Cloning PCR predicts a \PCRBp{} bp product. HindIII/BamHI digestion yields a \InsertBp{} nt insert and \BackboneBp{} nt backbone by the cut-to-cut single-strand convention. Their pydna duplex spans are 1,443 and 4,699 bp, including four-base overhangs; gel sizes use the nominal single-strand lengths. Because the empty vector loses a \RemovedMCSBp{} nt MCS segment, the final length is shorter than the intact vector length plus the undigested amplicon.
-
-\input{sections/screening-results}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.92\textwidth,height=0.77\textheight,keepaspectratio]{images/B/cloning-workflow-imagegen-v3.pdf}
-\caption{Proposed cloning workflow. Ordered-template identity is checked before PCR; a no-template control, vector-only ligation, no-DNA transformation and a separate competence control accompany the reactions. Backbone and insert are purified after separate digests. Flanking and orientation PCR plus diagnostic digestion screen gross identity. Final acceptance requires unambiguous, concordant bidirectional sequence across the target and both junctions; failed candidates are resequenced or replaced. Measured DNA concentrations set the actual reaction inputs.}
-\label{fig:workflow}
-\end{figure}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.86\textwidth]{images/B/predicted-bands.pdf}
-\caption{Predicted DNA-band positions, drawn as a schematic of the expected gel. M: NEB N3232 ladder; PCR: tailed insert amplicon; I: digested insert; NTC: no-template control; E: empty vector; C: intended construct; R: hypothetical reverse-TFEB model; S: hypothetical retained-stop model. The 500/517 bp marker pair co-migrates~\cite{MethodM16}. Panels B and C use the flanking and orientation primer pairs defined in the screening table. The 7, 11 and 38 nt fragments fall below the displayed range. The three-base difference between C and S falls below the resolution of the 1\% gel. The empty NTC schematic indicates that no specific product is predicted. Uncut circular DNA mobility and band intensity are not drawn.}
+\includegraphics[width=\columnwidth]{images/B/predicted-bands.pdf}
+\caption{Predicted DNA bands (schematic gel). M: NEB N3232 ladder; PCR: tailed insert amplicon; I: digested insert; NTC: no-template control; E: empty vector; C: intended construct; R: reversed insert; S: retained stop. The 500/517 bp ladder pair co-migrates. Panels B and C use the flanking and orientation primer pairs of Table~\ref{tab:sanger}; the 7, 11 and 38 nt fragments run below the displayed range, and C and S differ by 3 bp.}
 \label{fig:bands}
 \end{figure}
-\FloatBarrier

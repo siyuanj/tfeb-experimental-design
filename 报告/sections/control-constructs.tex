@@ -1,28 +1,51 @@
-% Derived sequences are saved separately from the accepted WT design.
-\subsection{Sequence-Defined Control and Mutant Constructs}\label{sec:control-constructs}
-Five plasmid conditions are defined: parental pEGFP-N1 expressing EGFP only, the accepted WT TFEB--EGFP reporter, and three derived reporters carrying S211A, S142A or S142A/S211A (Figures~\ref{fig:control-plasmids} and \ref{fig:mutant-plasmids}). Amino-acid positions refer to human NP\_009093.1. The fusion constructs share the same 6,134-bp plasmid architecture, the GDPPVAT junction and C-terminal EGFP, and encode 722 residues. The single mutants and their combination are compared with WT under each treatment, which separates site-specific from combined contributions~\cite{Vega2017,Napolitano2018}.
+\section{Control and Research Constructs by Mutagenesis}\label{sec:si-constructs}
+The core study uses five plasmids: parental pEGFP-N1 (EGFP only), the WT TFEB--EGFP reporter, and three reporters carrying S211A, S142A or S142A/S211A (Figures~\ref{fig:control-plasmids} and \ref{fig:mutant-plasmids}); residues are numbered on NP\_009093.1. All fusions share the 6,134-bp backbone and GDPPVAT junction and encode 722 residues. Comparing single and double mutants with WT under each treatment separates site-specific from combined contributions~\cite{Vega2017,Napolitano2018}.
 
 \begin{table}[htbp]
 \centering\small
-\caption{Designed codon changes; plasmid coordinates are 1-based inclusive.}
+\caption{Codon changes; plasmid coordinates are 1-based inclusive.}
 \begin{tabularx}{\textwidth}{l l l Y}
 \toprule Variant & Codon change & Plasmid nucleotides & Comparison enabled \\
 \midrule
-S142A & AGC $\rightarrow$ GCC & 1054--1056 & Recovery with or without the S142 phospho-acceptor \\
+S142A & AGC $\rightarrow$ GCC & 1054--1056 & Recovery without the S142 phospho-acceptor \\
 S211A & TCC $\rightarrow$ GCC & 1261--1263 & S211-dependent distribution and 14-3-3 association \\
 S142A/S211A & Both changes & Both intervals & Combined perturbation versus each single mutant \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-Each mutant is generated from a sequence-defined synthetic donor that carries the same cloning flanks as the WT amplicon, followed by the HindIII/BamHI workflow above. The donor FASTA files are in the design record. The WT cloning primers anneal outside the mutated codons and amplify each donor, so no mutagenesis primers are needed. Each batch includes a no-template PCR, a digested-vector-only ligation and the positive transformation control. Sanger reads cover the full fusion region and both junctions in both directions, with the target codons read explicitly. Two independently recovered, sequence-correct bacterial clones per genotype confirm the key contrasts and detect clone- or preparation-specific effects; clone identity is randomized across experimental days. Bacterial clones serve as technical confirmation, and independent culture days remain the biological replicates.
+All derived plasmids are made from the sequence-accepted WT fusion with the Q5 Site-Directed Mutagenesis Kit (NEB E0554): non-overlapping back-to-back primers amplify the whole plasmid, and one kinase--ligase--DpnI (KLD) step phosphorylates, circularizes and removes the template~\cite{MethodM21}. The forward primer carries the new bases near its 5$'$ end and the reverse primer ends at the preceding base (Table~\ref{tab:sdm-primers}). One reverse primer serves both cluster substitutions, and the two deletion pairs turn any EGFP fusion into its untagged or linker-only form, so the 3A and 3T untagged and 3A linker-only plasmids need no further primers (Table~\ref{tab:sdm-reactions}). Maps of the tagged and untagged extension plasmids are in Figures~\ref{fig:research-tagged} and \ref{fig:research-untagged}.
 
-The derived sequences keep the WT reading frame and the unique HindIII/BamHI cleavage geometry. Their digest and colony-PCR patterns therefore match WT, and full-length bidirectional sequencing identifies each mutant. Each construct passes three gates in order: sequence acceptance, intact full-length expression (anti-GFP and anti-TFEB blots), then phenotype. Alanine removes the serine phospho-acceptor and also alters local interactions; the RNAi and phospho-specificity modules address kinase identity. Phosphomimetic S-to-D/E variants are omitted because they do not reliably reproduce the phosphorylated state.
+\begin{table}[htbp]
+\centering\small
+\caption{Mutagenesis primers, 5$'$ to 3$'$. A bar separates the 5$'$ part (edited bases and, in substitution primers, matching flank) from the annealing segment, to which $T_m$ and GC refer (Q5 conditions as for the cloning primers).}\label{tab:sdm-primers}
+\begin{tabular}{@{}L{0.17\linewidth}L{0.50\linewidth}rrr@{}}
+\toprule Primer & Sequence & nt & $T_m$ ($^{\circ}$C) & GC (\%)\\\midrule
+\input{sections/gen-sdm-primers}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Mutagenesis reactions. Lengths are plasmid sizes in bp.}\label{tab:sdm-reactions}
+\begin{tabular}{@{}lL{0.17\linewidth}L{0.19\linewidth}L{0.17\linewidth}L{0.19\linewidth}r@{}}
+\toprule Reaction & Template & Forward & Reverse & Product & bp\\\midrule
+\input{sections/gen-sdm-reactions}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Each primer anneals once on its template, and the circularized product of every pair equals the designed sequence. The 5$'$ parts of TFEB-3A-F and TFEB-S142A-F form hairpins ($T_m$ 71 and 62\,$^{\circ}$C) that leave the five 3$'$-terminal bases free; if a product is weak, the annealing gradient is extended down to 55\,$^{\circ}$C.
+
+Each 25\,$\mu$L reaction contains 12.5\,$\mu$L Q5 Hot Start $2\times$ Master Mix, 0.5\,$\mu$M of each primer and 1--25\,ng template: $98\,^{\circ}$C 30 s; 25 cycles of $98\,^{\circ}$C 10 s, $65\,^{\circ}$C (gradient $62/65/68\,^{\circ}$C for each new pair) 20 s, $72\,^{\circ}$C 3 min; $72\,^{\circ}$C 2 min. One microliter of product is mixed with 5\,$\mu$L $2\times$ KLD buffer, 1\,$\mu$L KLD enzyme mix and 3\,$\mu$L water for 5 min at room temperature, and 5\,$\mu$L is transformed into NEB 5-alpha cells on LB-kanamycin~\cite{MethodM21}. A no-primer KLD control reports template carryover and pUC19 reports competence. If a reaction fails twice, synthetic donors (\texttt{donor-*.fasta} in the design record) and the HindIII/BamHI route above are the alternative.
+
+Colony PCR with S-F1/S-R1 identifies the shortened plasmids (1,867 bp untagged, 1,888 bp linker-only, against 2,605 bp for the fusion; S-F2/S-R1 gives 1,355, 1,376 and 2,093 bp); point mutants give the WT pattern and are identified by sequencing. Reads with S-F1--S-F4 and S-R1, S-R3--S-R5 cover the TFEB ORF, the edited codons and the new stop junction of the shortened plasmids (S-F5 and S-R2 bind inside EGFP). Clones used in confirmatory experiments are sequenced across the whole plasmid; two independent sequence-correct clones per construct, randomized across days, serve as technical confirmation. Each construct passes three gates in order: sequence, intact full-length expression (anti-GFP and anti-TFEB blots), then phenotype. Alanine removes the phospho-acceptor but also changes local interactions, so the RNAi and phospho-specificity modules address kinase identity; phosphomimetic S-to-D/E variants are not used because they do not reliably reproduce the phosphorylated state.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{images/B/control-plasmids.pdf}
-\caption{SnapGene Viewer maps of (A) the 4,733-bp EGFP-only control and (B) the 6,134-bp WT TFEB--EGFP reporter. Selected features keep their sequence coordinates and use a consistent NPG palette. The linker and minor regulatory annotations are omitted at this scale; complete GenBank records accompany the design.}
+\caption{SnapGene Viewer maps of (A) the 4,733-bp EGFP-only control and (B) the 6,134-bp WT TFEB--EGFP reporter. The S211A, S142A and S142A/S211A maps have the same architecture (GenBank files in the design record).}
 \label{fig:control-plasmids}
 \end{figure}
 
@@ -31,5 +54,17 @@ The derived sequences keep the WT reading frame and the unique HindIII/BamHI cle
 \includegraphics[width=0.98\textwidth,height=0.74\textheight,keepaspectratio]{images/B/mutant-plasmids.pdf}
 \caption{SnapGene Viewer maps of (A) S211A, (B) S142A and (C) S142A/S211A. Red marks identify the substituted codons; residue numbering refers to NP\_009093.1. Every plasmid is 6,134 bp and encodes 722 residues; EGFP, backbone and linker sequences are identical to WT.}
 \label{fig:mutant-plasmids}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{images/B/research-tagged-plasmids.pdf}
+\caption{Additional tagged constructs rendered by SnapGene Viewer. (A) TFEB-3A--EGFP; (B) TFEB-3T--EGFP. Both are 6,134 bp. The red feature marks the S466/S467/S469 cluster; its span includes unchanged intervening sequence. CMV is blue, TFEB teal, EGFP cyan, selection purple and replication origins brown.}
+\label{fig:research-tagged}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{images/B/research-untagged-plasmids.pdf}
+\caption{Matched untagged constructs rendered by SnapGene Viewer: (A) WT, (B) 3A and (C) 3T. Each is 5,396 bp and encodes a 476-residue TFEB protein followed by its native stop codon. Removing the linker and EGFP preserves the remainder of the parental backbone while changing downstream coordinates and the restriction pattern. Feature colors match the tagged maps. Full annotations and independent sequence checks accompany the design files.}
+\label{fig:research-untagged}
 \end{figure}
 \FloatBarrier

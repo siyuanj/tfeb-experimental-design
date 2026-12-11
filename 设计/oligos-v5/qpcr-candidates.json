@@ -1,0 +1,2774 @@
+{
+  "created_utc": "2026-12-05T11:08:44.475321+00:00",
+  "assays": {
+    "MCOLN1": {
+      "symbol": "MCOLN1",
+      "accession": "NM_020533.3",
+      "mrna_nt": 2084,
+      "n_forward": 606,
+      "n_reverse": 541,
+      "n_pairs": 2031,
+      "rejected": {
+        "no_junction": 2312,
+        "thermo": 33,
+        "tm_diff": 3991,
+        "genomic_short": 3619,
+        "bad_anchor": 4061
+      },
+      "candidates": [
+        {
+          "forward": {
+            "seq": "ATCCGATGGTGGTTACTGACTG",
+            "strand": "+",
+            "start": 680,
+            "end": 702,
+            "length": 22,
+            "tm": 59.83,
+            "gc": 50.0,
+            "hairpin_tm": null,
+            "homodimer_dg": -2.75,
+            "homodimer_end_dg": -0.91
+          },
+          "reverse": {
+            "seq": "TGGAGCTGCTTTCCAAGAGG",
+            "strand": "-",
+            "start": 756,
+            "end": 776,
+            "length": 20,
+            "tm": 59.96,
+            "gc": 55.0,
+            "hairpin_tm": 41.61,
+            "homodimer_dg": -5.37,
+            "homodimer_end_dg": -1.65
+          },
+          "amplicon_bp": 96,
+          "amplicon": "ATCCGATGGTGGTTACTGACTGCATCCAGGTGGATCCCCCCGAGCGGCCCCCTCCGCCCCCCAGCGACGATCTCACCCTCTTGGAAAGCAGCTCCA",
+          "heterodimer_dg": -2.5,
+          "cross_end_dg": -1.47,
+          "score": 0.04,
+          "forward_junction": [
+            18,
+            4
+          ],
+          "reverse_junction": null,
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 4,
+          "r_exon": 5
+        },
+        {
+          "forward": {
+            "seq": "ACGCTCAAATTCCACAAGCTG",
+            "strand": "+",
+            "start": 790,
+            "end": 811,
+            "length": 21,
+            "tm": 59.73,
+            "gc": 47.6,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.3,
+            "homodimer_end_dg": -1.01
+          },
+          "reverse": {
+            "seq": "TAGCAGTCCGGGATCTCATTATTG",
+            "strand": "-",
+            "start": 864,
+            "end": 888,
+            "length": 24,
+            "tm": 60.02,
+            "gc": 45.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -5.32,
+            "homodimer_end_dg": -0.92
+          },
+          "amplicon_bp": 98,
+          "amplicon": "ACGCTCAAATTCCACAAGCTGGTCAATGTCACCATCCACTTCCGGCTGAAGACCATTAACCTCCAGAGCCTCATCAATAATGAGATCCCGGACTGCTA",
+          "heterodimer_dg": -3.64,
+          "cross_end_dg": -2.22,
+          "score": 0.18,
+          "forward_junction": [
+            17,
+            4
+          ],
+          "reverse_junction": null,
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 5,
+          "r_exon": 6
+        },
+        {
+          "forward": {
+            "seq": "GCGACAAGTTTCGAGCCAAG",
+            "strand": "+",
+            "start": 284,
+            "end": 304,
+            "length": 20,
+            "tm": 60.11,
+            "gc": 55.0,
+            "hairpin_tm": 41.78,
+            "homodimer_dg": -2.8,
+            "homodimer_end_dg": 0.4
+          },
+          "reverse": {
+            "seq": "ACTGAGCCCAAACAGGATGAG",
+            "strand": "-",
+            "start": 364,
+            "end": 385,
+            "length": 21,
+            "tm": 60.0,
+            "gc": 52.4,
+            "hairpin_tm": 39.69,
+            "homodimer_dg": -3.68,
+            "homodimer_end_dg": -1.53
+          },
+          "amplicon_bp": 101,
+          "amplicon": "GCGACAAGTTTCGAGCCAAGGGCCGCAAGCCCTGCAAGCTGATGCTGCAAGTGGTCAAGATCCTGGTGGTCACGGTGCAGCTCATCCTGTTTGGGCTCAGT",
+          "heterodimer_dg": -2.51,
+          "cross_end_dg": -0.65,
+          "score": 0.27,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 1373,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 2,
+          "r_exon": 3
+        }
+      ]
+    },
+    "LAMP1": {
+      "symbol": "LAMP1",
+      "accession": "NM_005561.4",
+      "mrna_nt": 2701,
+      "n_forward": 582,
+      "n_reverse": 625,
+      "n_pairs": 1258,
+      "rejected": {
+        "no_junction": 4764,
+        "thermo": 158,
+        "tm_diff": 2913,
+        "genomic_short": 436,
+        "bad_anchor": 1925
+      },
+      "candidates": [
+        {
+          "forward": {
+            "seq": "CAGGTCCACATGAACAACGTG",
+            "strand": "+",
+            "start": 673,
+            "end": 694,
+            "length": 21,
+            "tm": 59.74,
+            "gc": 52.4,
+            "hairpin_tm": 40.93,
+            "homodimer_dg": -4.98,
+            "homodimer_end_dg": -2.14
+          },
+          "reverse": {
+            "seq": "TGTTCACAGCGTGTCTCTCC",
+            "strand": "-",
+            "start": 754,
+            "end": 774,
+            "length": 20,
+            "tm": 59.97,
+            "gc": 55.0,
+            "hairpin_tm": 34.79,
+            "homodimer_dg": -2.89,
+            "homodimer_end_dg": 0.52
+          },
+          "amplicon_bp": 101,
+          "amplicon": "CAGGTCCACATGAACAACGTGACCGTAACGCTCCATGATGCCACCATCCAGGCGTACCTTTCCAACAGCAGCTTCAGCCGGGGAGAGACACGCTGTGAACA",
+          "heterodimer_dg": -4.36,
+          "cross_end_dg": -2.24,
+          "score": 0.07,
+          "forward_junction": null,
+          "reverse_junction": [
+            16,
+            4
+          ],
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 4,
+          "r_exon": 5
+        },
+        {
+          "forward": {
+            "seq": "ATGCGAGCTCCAAAGAAATCAAG",
+            "strand": "+",
+            "start": 584,
+            "end": 607,
+            "length": 23,
+            "tm": 59.87,
+            "gc": 43.5,
+            "hairpin_tm": null,
+            "homodimer_dg": -5.66,
+            "homodimer_end_dg": -1.1
+          },
+          "reverse": {
+            "seq": "CACGTTGTTCATGTGGACCTG",
+            "strand": "-",
+            "start": 673,
+            "end": 694,
+            "length": 21,
+            "tm": 59.74,
+            "gc": 52.4,
+            "hairpin_tm": 38.6,
+            "homodimer_dg": -3.13,
+            "homodimer_end_dg": -0.47
+          },
+          "amplicon_bp": 110,
+          "amplicon": "ATGCGAGCTCCAAAGAAATCAAGACTGTGGAATCTATAACTGACATCAGGGCAGATATAGATAAAAAATACAGATGTGTTAGTGGCACCCAGGTCCACATGAACAACGTG",
+          "heterodimer_dg": -2.19,
+          "cross_end_dg": -0.15,
+          "score": 0.52,
+          "forward_junction": [
+            15,
+            8
+          ],
+          "reverse_junction": null,
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 3,
+          "r_exon": 4
+        },
+        {
+          "forward": {
+            "seq": "CATAATGGCCAACTTCTCTGCTG",
+            "strand": "+",
+            "start": 318,
+            "end": 341,
+            "length": 23,
+            "tm": 59.93,
+            "gc": 47.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -7.09,
+            "homodimer_end_dg": -1.1
+          },
+          "reverse": {
+            "seq": "TCTGATGGCAGGTCAAAGGTC",
+            "strand": "-",
+            "start": 384,
+            "end": 405,
+            "length": 21,
+            "tm": 60.0,
+            "gc": 52.4,
+            "hairpin_tm": 42.53,
+            "homodimer_dg": -3.57,
+            "homodimer_end_dg": -0.36
+          },
+          "amplicon_bp": 87,
+          "amplicon": "CATAATGGCCAACTTCTCTGCTGCCTTCTCAGTGAACTACGACACCAAGAGTGGCCCTAAGAACATGACCTTTGACCTGCCATCAGA",
+          "heterodimer_dg": -4.88,
+          "cross_end_dg": -2.31,
+          "score": 0.79,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 3123,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 2,
+          "r_exon": 3
+        }
+      ]
+    },
+    "CTSD": {
+      "symbol": "CTSD",
+      "accession": "NM_001909.5",
+      "mrna_nt": 2055,
+      "n_forward": 417,
+      "n_reverse": 417,
+      "n_pairs": 975,
+      "rejected": {
+        "no_junction": 1762,
+        "thermo": 44,
+        "tm_diff": 1488,
+        "genomic_short": 1093,
+        "bad_anchor": 787
+      },
+      "candidates": [
+        {
+          "forward": {
+            "seq": "TGGACATCGCTTGCTGGATC",
+            "strand": "+",
+            "start": 405,
+            "end": 425,
+            "length": 20,
+            "tm": 60.46,
+            "gc": 55.0,
+            "hairpin_tm": null,
+            "homodimer_dg": -2.39,
+            "homodimer_end_dg": -1.95
+          },
+          "reverse": {
+            "seq": "CCCGAGCCATAGTGGATGTC",
+            "strand": "-",
+            "start": 482,
+            "end": 502,
+            "length": 20,
+            "tm": 59.97,
+            "gc": 60.0,
+            "hairpin_tm": 35.51,
+            "homodimer_dg": -3.64,
+            "homodimer_end_dg": -0.31
+          },
+          "amplicon_bp": 97,
+          "amplicon": "TGGACATCGCTTGCTGGATCCACCACAAGTACAACAGCGACAAGTCCAGCACCTACGTGAAGAATGGTACCTCGTTTGACATCCACTATGGCTCGGG",
+          "heterodimer_dg": -3.81,
+          "cross_end_dg": -3.81,
+          "score": 0.63,
+          "forward_junction": [
+            15,
+            5
+          ],
+          "reverse_junction": null,
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 3,
+          "r_exon": 4
+        },
+        {
+          "forward": {
+            "seq": "TTCCCGAGGTGCTCAAGAAC",
+            "strand": "+",
+            "start": 267,
+            "end": 287,
+            "length": 20,
+            "tm": 59.97,
+            "gc": 55.0,
+            "hairpin_tm": null,
+            "homodimer_dg": -2.75,
+            "homodimer_end_dg": -0.73
+          },
+          "reverse": {
+            "seq": "AGACGACTGTGAAGCACTGG",
+            "strand": "-",
+            "start": 334,
+            "end": 354,
+            "length": 20,
+            "tm": 59.97,
+            "gc": 55.0,
+            "hairpin_tm": 37.57,
+            "homodimer_dg": -2.97,
+            "homodimer_end_dg": -0.51
+          },
+          "amplicon_bp": 87,
+          "amplicon": "TTCCCGAGGTGCTCAAGAACTACATGGACGCCCAGTACTACGGGGAGATTGGCATCGGGACGCCCCCCCAGTGCTTCACAGTCGTCT",
+          "heterodimer_dg": -5.17,
+          "cross_end_dg": -3.63,
+          "score": 0.71,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 1756,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 2,
+          "r_exon": 3
+        },
+        {
+          "forward": {
+            "seq": "TGGAGGACCTGATTGCCAAAG",
+            "strand": "+",
+            "start": 195,
+            "end": 216,
+            "length": 21,
+            "tm": 60.27,
+            "gc": 52.4,
+            "hairpin_tm": 37.04,
+            "homodimer_dg": -5.01,
+            "homodimer_end_dg": 0.74
+          },
+          "reverse": {
+            "seq": "CGTAGTACTGGGCGTCCATG",
+            "strand": "-",
+            "start": 289,
+            "end": 309,
+            "length": 20,
+            "tm": 60.25,
+            "gc": 60.0,
+            "hairpin_tm": 43.11,
+            "homodimer_dg": -6.92,
+            "homodimer_end_dg": -4.71
+          },
+          "amplicon_bp": 114,
+          "amplicon": "TGGAGGACCTGATTGCCAAAGGCCCCGTCTCAAAGTACTCCCAGGCGGTGCCAGCCGTGACCGAGGGGCCCATTCCCGAGGTGCTCAAGAACTACATGGACGCCCAGTACTACG",
+          "heterodimer_dg": -6.13,
+          "cross_end_dg": -3.23,
+          "score": 0.74,
+          "forward_junction": null,
+          "reverse_junction": [
+            13,
+            7
+          ],
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 2,
+          "r_exon": 3
+        }
+      ]
+    },
+    "SQSTM1": {
+      "symbol": "SQSTM1",
+      "accession": "NM_003900.5",
+      "mrna_nt": 2840,
+      "n_forward": 684,
+      "n_reverse": 678,
+      "n_pairs": 736,
+      "rejected": {
+        "no_junction": 8527,
+        "thermo": 29,
+        "tm_diff": 3071,
+        "genomic_short": 1177,
+        "bad_anchor": 451
+      },
+      "candidates": [
+        {
+          "forward": {
+            "seq": "CTTCTGGTCCATCGGAGGATC",
+            "strand": "+",
+            "start": 705,
+            "end": 726,
+            "length": 21,
+            "tm": 59.66,
+            "gc": 57.1,
+            "hairpin_tm": 40.42,
+            "homodimer_dg": -3.34,
+            "homodimer_end_dg": -2.13
+          },
+          "reverse": {
+            "seq": "CGATATCAACTTCAATGCCCAGAG",
+            "strand": "-",
+            "start": 780,
+            "end": 804,
+            "length": 24,
+            "tm": 59.79,
+            "gc": 45.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -4.15,
+            "homodimer_end_dg": -0.61
+          },
+          "amplicon_bp": 99,
+          "amplicon": "CTTCTGGTCCATCGGAGGATCCGAGTGTGAATTTCCTGAAGAACGTTGGGGAGAGTGTGGCAGCTGCCCTTAGCCCTCTGGGCATTGAAGTTGATATCG",
+          "heterodimer_dg": -3.95,
+          "cross_end_dg": -1.01,
+          "score": 0.23,
+          "forward_junction": null,
+          "reverse_junction": [
+            18,
+            6
+          ],
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 5,
+          "r_exon": 6
+        },
+        {
+          "forward": {
+            "seq": "AGCTGCCTTGTACCCACATC",
+            "strand": "+",
+            "start": 1168,
+            "end": 1188,
+            "length": 20,
+            "tm": 60.04,
+            "gc": 55.0,
+            "hairpin_tm": 33.76,
+            "homodimer_dg": -3.88,
+            "homodimer_end_dg": 1.26
+          },
+          "reverse": {
+            "seq": "AGCCGCCTTCATCAGAGAAG",
+            "strand": "-",
+            "start": 1246,
+            "end": 1266,
+            "length": 20,
+            "tm": 59.82,
+            "gc": 55.0,
+            "hairpin_tm": 43.6,
+            "homodimer_dg": -2.9,
+            "homodimer_end_dg": -2.9
+          },
+          "amplicon_bp": 98,
+          "amplicon": "AGCTGCCTTGTACCCACATCTCCCGCCAGAGGCTGACCCGCGGCTGATTGAGTCCCTCTCCCAGATGCTGTCCATGGGCTTCTCTGATGAAGGCGGCT",
+          "heterodimer_dg": -2.7,
+          "cross_end_dg": -1.44,
+          "score": 0.54,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 2751,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 7,
+          "r_exon": 8
+        },
+        {
+          "forward": {
+            "seq": "AAGCCGGGTGGGAATGTTG",
+            "strand": "+",
+            "start": 914,
+            "end": 933,
+            "length": 19,
+            "tm": 60.61,
+            "gc": 57.9,
+            "hairpin_tm": 38.47,
+            "homodimer_dg": -6.41,
+            "homodimer_end_dg": 0.75
+          },
+          "reverse": {
+            "seq": "CGACTCCATCTGTTCCTCAGG",
+            "strand": "-",
+            "start": 995,
+            "end": 1016,
+            "length": 21,
+            "tm": 59.86,
+            "gc": 57.1,
+            "hairpin_tm": 43.76,
+            "homodimer_dg": -2.44,
+            "homodimer_end_dg": -2.44
+          },
+          "amplicon_bp": 102,
+          "amplicon": "AAGCCGGGTGGGAATGTTGAGGGCGCCACGCAGTCTCTGGCGGAGCAGATGAGGAAGATCGCCTTGGAGTCCGAGGGGCGCCCTGAGGAACAGATGGAGTCG",
+          "heterodimer_dg": -3.01,
+          "cross_end_dg": -1.33,
+          "score": 1.1,
+          "forward_junction": null,
+          "reverse_junction": [
+            15,
+            6
+          ],
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 6,
+          "r_exon": 7
+        }
+      ]
+    },
+    "TFE3": {
+      "symbol": "TFE3",
+      "accession": "NM_006521.6",
+      "mrna_nt": 3291,
+      "n_forward": 728,
+      "n_reverse": 717,
+      "n_pairs": 2188,
+      "rejected": {
+        "no_junction": 6100,
+        "thermo": 132,
+        "tm_diff": 3443,
+        "genomic_short": 930,
+        "bad_anchor": 1483
+      },
+      "candidates": [
+        {
+          "forward": {
+            "seq": "AGGTGCTCAAGGTGCAGAC",
+            "strand": "+",
+            "start": 654,
+            "end": 673,
+            "length": 19,
+            "tm": 59.93,
+            "gc": 57.9,
+            "hairpin_tm": 41.41,
+            "homodimer_dg": -3.34,
+            "homodimer_end_dg": -1.36
+          },
+          "reverse": {
+            "seq": "CGAGTGTGGTGGACAGGTAC",
+            "strand": "-",
+            "start": 733,
+            "end": 753,
+            "length": 20,
+            "tm": 60.04,
+            "gc": 60.0,
+            "hairpin_tm": 34.28,
+            "homodimer_dg": -1.95,
+            "homodimer_end_dg": -1.95
+          },
+          "amplicon_bp": 99,
+          "amplicon": "AGGTGCTCAAGGTGCAGACCCATCTGGAGAACCCAACGCGCTACCACCTGCAGCAGGCGCGCCGGCAGCAGGTGAAACAGTACCTGTCCACCACACTCG",
+          "heterodimer_dg": -2.63,
+          "cross_end_dg": -1.78,
+          "score": -0.23,
+          "forward_junction": [
+            11,
+            8
+          ],
+          "reverse_junction": null,
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 3,
+          "r_exon": 4
+        },
+        {
+          "forward": {
+            "seq": "GCTGCCCAACATCAAACGG",
+            "strand": "+",
+            "start": 1105,
+            "end": 1124,
+            "length": 19,
+            "tm": 60.08,
+            "gc": 57.9,
+            "hairpin_tm": null,
+            "homodimer_dg": -2.69,
+            "homodimer_end_dg": -1.24
+          },
+          "reverse": {
+            "seq": "CTGCGACGCTCAATTAGGTTG",
+            "strand": "-",
+            "start": 1183,
+            "end": 1204,
+            "length": 21,
+            "tm": 59.94,
+            "gc": 52.4,
+            "hairpin_tm": 39.25,
+            "homodimer_dg": -7.85,
+            "homodimer_end_dg": -1.24
+          },
+          "amplicon_bp": 99,
+          "amplicon": "GCTGCCCAACATCAAACGGGAGATCTCTGAGACCGAGGCAAAGGCCCTTTTGAAGGAACGGCAGAAGAAAGACAATCACAACCTAATTGAGCGTCGCAG",
+          "heterodimer_dg": -3.13,
+          "cross_end_dg": -3.13,
+          "score": -0.17,
+          "forward_junction": null,
+          "reverse_junction": [
+            13,
+            8
+          ],
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 2,
+          "in_cds": true,
+          "f_exon": 6,
+          "r_exon": 8
+        },
+        {
+          "forward": {
+            "seq": "TCCTGCCATCTCTGTGGTTG",
+            "strand": "+",
+            "start": 577,
+            "end": 597,
+            "length": 20,
+            "tm": 59.67,
+            "gc": 55.0,
+            "hairpin_tm": 41.47,
+            "homodimer_dg": -2.53,
+            "homodimer_end_dg": 0.12
+          },
+          "reverse": {
+            "seq": "ATGGGTCTGCACCTTGAGC",
+            "strand": "-",
+            "start": 658,
+            "end": 677,
+            "length": 19,
+            "tm": 60.0,
+            "gc": 57.9,
+            "hairpin_tm": 43.22,
+            "homodimer_dg": -2.44,
+            "homodimer_end_dg": -1.71
+          },
+          "amplicon_bp": 100,
+          "amplicon": "TCCTGCCATCTCTGTGGTTGGCGTCTCTGCTGGGGGCCACACATTGAGCCGTCCACCCCCTGCTCAGGTGCCCAGGGAGGTGCTCAAGGTGCAGACCCAT",
+          "heterodimer_dg": -2.7,
+          "cross_end_dg": -1.58,
+          "score": 0.16,
+          "forward_junction": null,
+          "reverse_junction": [
+            12,
+            7
+          ],
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 3,
+          "r_exon": 4
+        }
+      ]
+    },
+    "RPLP0": {
+      "symbol": "RPLP0",
+      "accession": "NM_001002.4",
+      "mrna_nt": 1105,
+      "n_forward": 317,
+      "n_reverse": 356,
+      "n_pairs": 1186,
+      "rejected": {
+        "no_junction": 2073,
+        "thermo": 6,
+        "tm_diff": 1622,
+        "genomic_short": 857,
+        "bad_anchor": 833
+      },
+      "candidates": [
+        {
+          "forward": {
+            "seq": "AAGGCTGTGGTGCTGATGG",
+            "strand": "+",
+            "start": 224,
+            "end": 243,
+            "length": 19,
+            "tm": 60.3,
+            "gc": 57.9,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.27,
+            "homodimer_end_dg": 0.14
+          },
+          "reverse": {
+            "seq": "TATGAGGCAGCAGTTTCTCCAG",
+            "strand": "-",
+            "start": 299,
+            "end": 321,
+            "length": 22,
+            "tm": 60.09,
+            "gc": 50.0,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.68,
+            "homodimer_end_dg": 0.03
+          },
+          "amplicon_bp": 97,
+          "amplicon": "AAGGCTGTGGTGCTGATGGGCAAGAACACCATGATGCGCAAGGCCATCCGAGGGCACCTGGAAAACAACCCAGCTCTGGAGAAACTGCTGCCTCATA",
+          "heterodimer_dg": -5.68,
+          "cross_end_dg": -3.81,
+          "score": 0.25,
+          "forward_junction": null,
+          "reverse_junction": [
+            14,
+            8
+          ],
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 3,
+          "r_exon": 4
+        },
+        {
+          "forward": {
+            "seq": "GGCACCATTGAAATCCTGAGTG",
+            "strand": "+",
+            "start": 524,
+            "end": 546,
+            "length": 22,
+            "tm": 59.83,
+            "gc": 50.0,
+            "hairpin_tm": null,
+            "homodimer_dg": -2.66,
+            "homodimer_end_dg": -2.19
+          },
+          "reverse": {
+            "seq": "ATGACCAGCCCAAAGGAGAAG",
+            "strand": "-",
+            "start": 622,
+            "end": 643,
+            "length": 21,
+            "tm": 59.99,
+            "gc": 52.4,
+            "hairpin_tm": 33.47,
+            "homodimer_dg": -2.92,
+            "homodimer_end_dg": 0.07
+          },
+          "amplicon_bp": 119,
+          "amplicon": "GGCACCATTGAAATCCTGAGTGATGTGCAGCTGATCAAGACTGGAGACAAAGTGGGAGCCAGCGAAGCCACGCTGCTGAACATGCTCAACATCTCCCCCTTCTCCTTTGGGCTGGTCAT",
+          "heterodimer_dg": -3.7,
+          "cross_end_dg": -0.84,
+          "score": 0.79,
+          "forward_junction": [
+            18,
+            4
+          ],
+          "reverse_junction": null,
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 5,
+          "r_exon": 6
+        },
+        {
+          "forward": {
+            "seq": "CAACCCTGAAGTGCTTGATATCAC",
+            "strand": "+",
+            "start": 673,
+            "end": 697,
+            "length": 24,
+            "tm": 59.9,
+            "gc": 45.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -5.1,
+            "homodimer_end_dg": -2.24
+          },
+          "reverse": {
+            "seq": "TTGGGTAGCCAATCTGCAGAC",
+            "strand": "-",
+            "start": 753,
+            "end": 774,
+            "length": 21,
+            "tm": 60.34,
+            "gc": 52.4,
+            "hairpin_tm": null,
+            "homodimer_dg": -7.76,
+            "homodimer_end_dg": -4.64
+          },
+          "amplicon_bp": 101,
+          "amplicon": "CAACCCTGAAGTGCTTGATATCACAGAGGAAACTCTGCATTCTCGCTTCCTGGAGGGTGTCCGCAATGTTGCCAGTGTCTGTCTGCAGATTGGCTACCCAA",
+          "heterodimer_dg": -4.18,
+          "cross_end_dg": -0.9,
+          "score": 0.93,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 1192,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 6,
+          "r_exon": 7
+        }
+      ]
+    },
+    "HPRT1": {
+      "symbol": "HPRT1",
+      "accession": "NM_000194.3",
+      "mrna_nt": 1395,
+      "n_forward": 195,
+      "n_reverse": 134,
+      "n_pairs": 360,
+      "rejected": {
+        "no_junction": 752,
+        "thermo": 9,
+        "tm_diff": 554,
+        "genomic_short": 2,
+        "bad_anchor": 301
+      },
+      "candidates": [
+        {
+          "forward": {
+            "seq": "CAGACTTTGCTTTCCTTGGTCAG",
+            "strand": "+",
+            "start": 576,
+            "end": 599,
+            "length": 23,
+            "tm": 60.0,
+            "gc": 47.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -2.83,
+            "homodimer_end_dg": -0.44
+          },
+          "reverse": {
+            "seq": "CTGGCTTATATCCAACACTTCGTG",
+            "strand": "-",
+            "start": 652,
+            "end": 676,
+            "length": 24,
+            "tm": 59.73,
+            "gc": 45.8,
+            "hairpin_tm": 39.75,
+            "homodimer_dg": -2.38,
+            "homodimer_end_dg": -2.38
+          },
+          "amplicon_bp": 100,
+          "amplicon": "CAGACTTTGCTTTCCTTGGTCAGGCAGTATAATCCAAAGATGGTCAAGGTCGCAAGCTTGCTGGTGAAAAGGACCCCACGAAGTGTTGGATATAAGCCAG",
+          "heterodimer_dg": -2.61,
+          "cross_end_dg": -1.74,
+          "score": 0.54,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 4899,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 6,
+          "r_exon": 7
+        },
+        {
+          "forward": {
+            "seq": "GGAAAGGGTGTTTATTCCTCATGG",
+            "strand": "+",
+            "start": 242,
+            "end": 266,
+            "length": 24,
+            "tm": 59.6,
+            "gc": 45.8,
+            "hairpin_tm": 38.61,
+            "homodimer_dg": -3.3,
+            "homodimer_end_dg": -1.44
+          },
+          "reverse": {
+            "seq": "AGAGGGCTACAATGTGATGGC",
+            "strand": "-",
+            "start": 322,
+            "end": 343,
+            "length": 21,
+            "tm": 60.13,
+            "gc": 52.4,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.72,
+            "homodimer_end_dg": -2.21
+          },
+          "amplicon_bp": 101,
+          "amplicon": "GGAAAGGGTGTTTATTCCTCATGGACTAATTATGGACAGGACTGAACGTCTTGCTCGAGATGTGATGAAGGAGATGGGAGGCCATCACATTGTAGCCCTCT",
+          "heterodimer_dg": -4.27,
+          "cross_end_dg": -0.89,
+          "score": 1.11,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 1816,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 2,
+          "r_exon": 3
+        },
+        {
+          "forward": {
+            "seq": "CCCTGGCGTCGTGATTAGTG",
+            "strand": "+",
+            "start": 161,
+            "end": 181,
+            "length": 20,
+            "tm": 60.81,
+            "gc": 60.0,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.12,
+            "homodimer_end_dg": 0.31
+          },
+          "reverse": {
+            "seq": "ACACCCTTTCCAAATCCTCAGC",
+            "strand": "-",
+            "start": 231,
+            "end": 253,
+            "length": 22,
+            "tm": 60.82,
+            "gc": 50.0,
+            "hairpin_tm": null,
+            "homodimer_dg": -1.26,
+            "homodimer_end_dg": -1.26
+          },
+          "amplicon_bp": 92,
+          "amplicon": "CCCTGGCGTCGTGATTAGTGATGATGAACCAGGTTATGACCTTGATTTATTTTGCATACCTAATCATTATGCTGAGGATTTGGAAAGGGTGT",
+          "heterodimer_dg": -3.03,
+          "cross_end_dg": -2.43,
+          "score": 1.54,
+          "forward_junction": [
+            13,
+            7
+          ],
+          "reverse_junction": null,
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 1,
+          "r_exon": 2
+        }
+      ]
+    },
+    "TBP": {
+      "symbol": "TBP",
+      "accession": "NM_003194.5",
+      "mrna_nt": 1857,
+      "n_forward": 408,
+      "n_reverse": 454,
+      "n_pairs": 1709,
+      "rejected": {
+        "no_junction": 4368,
+        "thermo": 48,
+        "tm_diff": 2162,
+        "genomic_short": 20,
+        "bad_anchor": 598
+      },
+      "candidates": [
+        {
+          "forward": {
+            "seq": "ATGAGGATAAGAGAGCCACGAAC",
+            "strand": "+",
+            "start": 846,
+            "end": 869,
+            "length": 23,
+            "tm": 59.93,
+            "gc": 47.8,
+            "hairpin_tm": 35.33,
+            "homodimer_dg": -3.76,
+            "homodimer_end_dg": -0.54
+          },
+          "reverse": {
+            "seq": "TCTGGACTGTTCTTCACTCTTGG",
+            "strand": "-",
+            "start": 913,
+            "end": 936,
+            "length": 23,
+            "tm": 59.93,
+            "gc": 47.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -1.6,
+            "homodimer_end_dg": -0.1
+          },
+          "amplicon_bp": 90,
+          "amplicon": "ATGAGGATAAGAGAGCCACGAACCACGGCACTGATTTTCAGTTCTGGGAAAATGGTGTGCACAGGAGCCAAGAGTGAAGAACAGTCCAGA",
+          "heterodimer_dg": -5.12,
+          "cross_end_dg": -2.94,
+          "score": 0.14,
+          "forward_junction": null,
+          "reverse_junction": [
+            16,
+            7
+          ],
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 5,
+          "r_exon": 6
+        },
+        {
+          "forward": {
+            "seq": "CCAGCTTCGGAGAGTTCTGG",
+            "strand": "+",
+            "start": 702,
+            "end": 722,
+            "length": 20,
+            "tm": 60.11,
+            "gc": 60.0,
+            "hairpin_tm": 40.55,
+            "homodimer_dg": -4.2,
+            "homodimer_end_dg": -3.1
+          },
+          "reverse": {
+            "seq": "CGAAGTGCAATGGTCTTTAGGTC",
+            "strand": "-",
+            "start": 777,
+            "end": 800,
+            "length": 23,
+            "tm": 59.87,
+            "gc": 47.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.52,
+            "homodimer_end_dg": 0.5
+          },
+          "amplicon_bp": 98,
+          "amplicon": "CCAGCTTCGGAGAGTTCTGGGATTGTACCGCAGCTGCAAAATATTGTATCCACAGTGAATCTTGGTTGTAAACTTGACCTAAAGACCATTGCACTTCG",
+          "heterodimer_dg": -4.51,
+          "cross_end_dg": -0.13,
+          "score": 0.58,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 2409,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 3,
+          "r_exon": 4
+        },
+        {
+          "forward": {
+            "seq": "GACCTAAAGACCATTGCACTTCG",
+            "strand": "+",
+            "start": 777,
+            "end": 800,
+            "length": 23,
+            "tm": 59.87,
+            "gc": 47.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.19,
+            "homodimer_end_dg": -1.23
+          },
+          "reverse": {
+            "seq": "TTCGTGGCTCTCTTATCCTCATG",
+            "strand": "-",
+            "start": 845,
+            "end": 868,
+            "length": 23,
+            "tm": 59.93,
+            "gc": 47.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -2.44,
+            "homodimer_end_dg": -2.44
+          },
+          "amplicon_bp": 91,
+          "amplicon": "GACCTAAAGACCATTGCACTTCGTGCCCGAAACGCCGAATATAATCCCAAGCGGTTTGCTGCGGTAATCATGAGGATAAGAGAGCCACGAA",
+          "heterodimer_dg": -2.6,
+          "cross_end_dg": -1.57,
+          "score": 0.71,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 2376,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 4,
+          "r_exon": 5
+        }
+      ]
+    },
+    "RPTOR": {
+      "symbol": "RPTOR",
+      "accession": "NM_020761.3",
+      "mrna_nt": 6838,
+      "n_forward": 1459,
+      "n_reverse": 1463,
+      "n_pairs": 7570,
+      "rejected": {
+        "no_junction": 7483,
+        "thermo": 321,
+        "tm_diff": 6692,
+        "genomic_short": 1636,
+        "bad_anchor": 3993
+      },
+      "candidates": [
+        {
+          "forward": {
+            "seq": "TTGGAGAGTCCTGCTGCAC",
+            "strand": "+",
+            "start": 3224,
+            "end": 3243,
+            "length": 19,
+            "tm": 59.63,
+            "gc": 57.9,
+            "hairpin_tm": 37.46,
+            "homodimer_dg": -4.46,
+            "homodimer_end_dg": -1.76
+          },
+          "reverse": {
+            "seq": "TTCACGGTGGCCTTGTAGG",
+            "strand": "-",
+            "start": 3304,
+            "end": 3323,
+            "length": 19,
+            "tm": 59.63,
+            "gc": 57.9,
+            "hairpin_tm": 38.8,
+            "homodimer_dg": -5.23,
+            "homodimer_end_dg": -2.45
+          },
+          "amplicon_bp": 99,
+          "amplicon": "TTGGAGAGTCCTGCTGCACCTGGCTGCTGACCCCTATCCAGAGGTCTCGGACGTGGCCATGAAAGTACTCAACAGCATCGCCTACAAGGCCACCGTGAA",
+          "heterodimer_dg": -2.47,
+          "cross_end_dg": -2.47,
+          "score": 0.29,
+          "forward_junction": null,
+          "reverse_junction": [
+            11,
+            8
+          ],
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 21,
+          "r_exon": 22
+        },
+        {
+          "forward": {
+            "seq": "CTCCCGATGTGGTGAAGACC",
+            "strand": "+",
+            "start": 1006,
+            "end": 1026,
+            "length": 20,
+            "tm": 60.11,
+            "gc": 60.0,
+            "hairpin_tm": 43.48,
+            "homodimer_dg": -2.75,
+            "homodimer_end_dg": -2.55
+          },
+          "reverse": {
+            "seq": "AATTTGCACCGATGGTTTCCAG",
+            "strand": "-",
+            "start": 1086,
+            "end": 1108,
+            "length": 22,
+            "tm": 60.03,
+            "gc": 45.5,
+            "hairpin_tm": 36.75,
+            "homodimer_dg": -3.19,
+            "homodimer_end_dg": 1.02
+          },
+          "amplicon_bp": 102,
+          "amplicon": "CTCCCGATGTGGTGAAGACCACGCCCTGTGCACGCTTGGAATGCTGGATCGATCCTCTGTCGATGGGTCCTCAGAAAGCTCTGGAAACCATCGGTGCAAATT",
+          "heterodimer_dg": -4.4,
+          "cross_end_dg": -2.02,
+          "score": 0.32,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 18036,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 2,
+          "r_exon": 3
+        },
+        {
+          "forward": {
+            "seq": "TCGGTGCAAATTTACAGAAGCAG",
+            "strand": "+",
+            "start": 1096,
+            "end": 1119,
+            "length": 23,
+            "tm": 60.06,
+            "gc": 43.5,
+            "hairpin_tm": 32.03,
+            "homodimer_dg": -3.52,
+            "homodimer_end_dg": 1.2
+          },
+          "reverse": {
+            "seq": "GTGCAGAGCTTCTTGACTTCATC",
+            "strand": "-",
+            "start": 1173,
+            "end": 1196,
+            "length": 23,
+            "tm": 59.88,
+            "gc": 47.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.34,
+            "homodimer_end_dg": -0.32
+          },
+          "amplicon_bp": 100,
+          "amplicon": "TCGGTGCAAATTTACAGAAGCAGTACGAGAACTGGCAGCCAAGGGCCCGGTACAAGCAGAGCCTTGACCCAACTGTGGATGAAGTCAAGAAGCTCTGCAC",
+          "heterodimer_dg": -5.78,
+          "cross_end_dg": -2.72,
+          "score": 0.36,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 64130,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 3,
+          "r_exon": 4
+        }
+      ]
+    },
+    "RICTOR": {
+      "symbol": "RICTOR",
+      "accession": "NM_152756.5",
+      "mrna_nt": 9533,
+      "n_forward": 1637,
+      "n_reverse": 1717,
+      "n_pairs": 4310,
+      "rejected": {
+        "no_junction": 8619,
+        "thermo": 129,
+        "tm_diff": 6359,
+        "genomic_short": 3762,
+        "bad_anchor": 4137
+      },
+      "candidates": [
+        {
+          "forward": {
+            "seq": "TGAGTTGTTAGTGACCCAGCTAC",
+            "strand": "+",
+            "start": 2277,
+            "end": 2300,
+            "length": 23,
+            "tm": 59.99,
+            "gc": 47.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.04,
+            "homodimer_end_dg": -0.85
+          },
+          "reverse": {
+            "seq": "GAGCATGAAGATTGGCCTTGTC",
+            "strand": "-",
+            "start": 2359,
+            "end": 2381,
+            "length": 22,
+            "tm": 59.9,
+            "gc": 50.0,
+            "hairpin_tm": null,
+            "homodimer_dg": -5.64,
+            "homodimer_end_dg": -3.11
+          },
+          "amplicon_bp": 104,
+          "amplicon": "TGAGTTGTTAGTGACCCAGCTACATGATAAAAACAAAACGATTTCCTCTGAAGCTCTTGATATCCTCGATGAAGCATGTGAAGACAAGGCCAATCTTCATGCTC",
+          "heterodimer_dg": -3.0,
+          "cross_end_dg": -1.93,
+          "score": -0.1,
+          "forward_junction": null,
+          "reverse_junction": [
+            16,
+            6
+          ],
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 23,
+          "r_exon": 24
+        },
+        {
+          "forward": {
+            "seq": "CCAAGCACTCTAAGTTTGAACTCG",
+            "strand": "+",
+            "start": 3076,
+            "end": 3100,
+            "length": 24,
+            "tm": 60.08,
+            "gc": 45.8,
+            "hairpin_tm": 38.57,
+            "homodimer_dg": -2.56,
+            "homodimer_end_dg": -0.14
+          },
+          "reverse": {
+            "seq": "ACCGGTCATCCTCCAATATGAAC",
+            "strand": "-",
+            "start": 3153,
+            "end": 3176,
+            "length": 23,
+            "tm": 60.18,
+            "gc": 47.8,
+            "hairpin_tm": 36.63,
+            "homodimer_dg": -5.61,
+            "homodimer_end_dg": -2.4
+          },
+          "amplicon_bp": 100,
+          "amplicon": "CCAAGCACTCTAAGTTTGAACTCGGAGTCAACCAGCTCTAGACATAATAGTGAAAGTGAATCTGTGCCATCGAGTATGTTCATATTGGAGGATGACCGGT",
+          "heterodimer_dg": -1.75,
+          "cross_end_dg": -1.53,
+          "score": 0.36,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 1575,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 30,
+          "r_exon": 31
+        },
+        {
+          "forward": {
+            "seq": "GACTCCAGTATTCTCCAGAAGGTG",
+            "strand": "+",
+            "start": 358,
+            "end": 382,
+            "length": 24,
+            "tm": 60.14,
+            "gc": 50.0,
+            "hairpin_tm": 37.48,
+            "homodimer_dg": -1.86,
+            "homodimer_end_dg": 0.02
+          },
+          "reverse": {
+            "seq": "GTGTCCTCTCTACCTCGTTGC",
+            "strand": "-",
+            "start": 434,
+            "end": 455,
+            "length": 21,
+            "tm": 60.14,
+            "gc": 57.1,
+            "hairpin_tm": null,
+            "homodimer_dg": -1.9,
+            "homodimer_end_dg": -1.3
+          },
+          "amplicon_bp": 97,
+          "amplicon": "GACTCCAGTATTCTCCAGAAGGTGCTAAAATTGAAAGTGGACTATTTAATAGCTAGGTGCATTGACATACAACAGAGCAACGAGGTAGAGAGGACAC",
+          "heterodimer_dg": -3.57,
+          "cross_end_dg": -0.32,
+          "score": 0.43,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 5749,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 5,
+          "r_exon": 6
+        }
+      ]
+    },
+    "PRKAA1": {
+      "symbol": "PRKAA1",
+      "accession": "NM_006251.6",
+      "mrna_nt": 5254,
+      "n_forward": 569,
+      "n_reverse": 600,
+      "n_pairs": 1708,
+      "rejected": {
+        "no_junction": 4109,
+        "thermo": 33,
+        "tm_diff": 1858,
+        "genomic_short": 8,
+        "bad_anchor": 766
+      },
+      "candidates": [
+        {
+          "forward": {
+            "seq": "CTTCGGCAAAGTGAAGGTTGG",
+            "strand": "+",
+            "start": 295,
+            "end": 316,
+            "length": 21,
+            "tm": 60.0,
+            "gc": 52.4,
+            "hairpin_tm": 38.31,
+            "homodimer_dg": -2.66,
+            "homodimer_end_dg": -0.09
+          },
+          "reverse": {
+            "seq": "TACCACATCAAGGCTCCGAATC",
+            "strand": "-",
+            "start": 370,
+            "end": 392,
+            "length": 22,
+            "tm": 60.16,
+            "gc": 50.0,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.12,
+            "homodimer_end_dg": -0.09
+          },
+          "amplicon_bp": 97,
+          "amplicon": "CTTCGGCAAAGTGAAGGTTGGCAAACATGAATTGACTGGGCATAAAGTAGCTGTGAAGATACTCAATCGACAGAAGATTCGGAGCCTTGATGTGGTA",
+          "heterodimer_dg": -3.41,
+          "cross_end_dg": -2.04,
+          "score": -0.03,
+          "forward_junction": [
+            17,
+            4
+          ],
+          "reverse_junction": null,
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 1,
+          "r_exon": 2
+        },
+        {
+          "forward": {
+            "seq": "AAGATCGGCCACTACATTCTGG",
+            "strand": "+",
+            "start": 251,
+            "end": 273,
+            "length": 22,
+            "tm": 60.16,
+            "gc": 50.0,
+            "hairpin_tm": null,
+            "homodimer_dg": -5.48,
+            "homodimer_end_dg": -1.6
+          },
+          "reverse": {
+            "seq": "TCACAGCTACTTTATGCCCAGTC",
+            "strand": "-",
+            "start": 328,
+            "end": 351,
+            "length": 23,
+            "tm": 60.37,
+            "gc": 47.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.04,
+            "homodimer_end_dg": 0.41
+          },
+          "amplicon_bp": 100,
+          "amplicon": "AAGATCGGCCACTACATTCTGGGTGACACGCTGGGGGTCGGCACCTTCGGCAAAGTGAAGGTTGGCAAACATGAATTGACTGGGCATAAAGTAGCTGTGA",
+          "heterodimer_dg": -3.44,
+          "cross_end_dg": -3.44,
+          "score": 0.74,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 20576,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 1,
+          "r_exon": 2
+        },
+        {
+          "forward": {
+            "seq": "TCTGTAAGAATGGAAGGCTGGATG",
+            "strand": "+",
+            "start": 531,
+            "end": 555,
+            "length": 24,
+            "tm": 60.38,
+            "gc": 45.8,
+            "hairpin_tm": 42.31,
+            "homodimer_dg": -3.27,
+            "homodimer_end_dg": 0.04
+          },
+          "reverse": {
+            "seq": "TGGACCACCATATGCCTGTG",
+            "strand": "-",
+            "start": 608,
+            "end": 628,
+            "length": 20,
+            "tm": 59.74,
+            "gc": 55.0,
+            "hairpin_tm": 41.77,
+            "homodimer_dg": -3.58,
+            "homodimer_end_dg": -2.61
+          },
+          "amplicon_bp": 97,
+          "amplicon": "TCTGTAAGAATGGAAGGCTGGATGAAAAAGAAAGTCGGCGTCTGTTCCAACAGATCCTTTCTGGTGTGGATTATTGTCACAGGCATATGGTGGTCCA",
+          "heterodimer_dg": -4.7,
+          "cross_end_dg": -2.61,
+          "score": 0.93,
+          "forward_junction": [
+            17,
+            7
+          ],
+          "reverse_junction": null,
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 3,
+          "r_exon": 4
+        }
+      ]
+    },
+    "PRKAA2": {
+      "symbol": "PRKAA2",
+      "accession": "NM_006252.4",
+      "mrna_nt": 9355,
+      "n_forward": 1375,
+      "n_reverse": 1365,
+      "n_pairs": 3438,
+      "rejected": {
+        "no_junction": 13694,
+        "thermo": 51,
+        "tm_diff": 5706,
+        "genomic_short": 54,
+        "bad_anchor": 1868
+      },
+      "candidates": [
+        {
+          "forward": {
+            "seq": "ATGCACACATGAATGCCAAGATAG",
+            "strand": "+",
+            "start": 516,
+            "end": 540,
+            "length": 24,
+            "tm": 59.96,
+            "gc": 41.7,
+            "hairpin_tm": 41.33,
+            "homodimer_dg": -5.29,
+            "homodimer_end_dg": -0.41
+          },
+          "reverse": {
+            "seq": "TGCATAATTTGGAGATCCGCAAC",
+            "strand": "-",
+            "start": 591,
+            "end": 614,
+            "length": 23,
+            "tm": 59.93,
+            "gc": 43.5,
+            "hairpin_tm": 39.43,
+            "homodimer_dg": -2.72,
+            "homodimer_end_dg": -0.52
+          },
+          "amplicon_bp": 98,
+          "amplicon": "ATGCACACATGAATGCCAAGATAGCCGATTTCGGATTATCTAATATGATGTCAGATGGTGAATTTCTGAGAACTAGTTGCGGATCTCCAAATTATGCA",
+          "heterodimer_dg": -3.56,
+          "cross_end_dg": -0.54,
+          "score": 0.24,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 1360,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 4,
+          "r_exon": 5
+        },
+        {
+          "forward": {
+            "seq": "AGTTGCGGATCTCCAAATTATGC",
+            "strand": "+",
+            "start": 590,
+            "end": 613,
+            "length": 23,
+            "tm": 59.68,
+            "gc": 43.5,
+            "hairpin_tm": 35.14,
+            "homodimer_dg": -3.05,
+            "homodimer_end_dg": -0.21
+          },
+          "reverse": {
+            "seq": "GCATACAAGATAACACCACAGCTC",
+            "strand": "-",
+            "start": 667,
+            "end": 691,
+            "length": 24,
+            "tm": 59.97,
+            "gc": 45.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -2.69,
+            "homodimer_end_dg": -0.02
+          },
+          "amplicon_bp": 101,
+          "amplicon": "AGTTGCGGATCTCCAAATTATGCAGCACCTGAAGTCATCTCAGGCAGATTGTATGCAGGTCCTGAAGTTGATATCTGGAGCTGTGGTGTTATCTTGTATGC",
+          "heterodimer_dg": -2.68,
+          "cross_end_dg": -2.68,
+          "score": 0.69,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "spans_junction": false,
+          "genomic_product_bp": 2183,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 5,
+          "r_exon": 6
+        },
+        {
+          "forward": {
+            "seq": "TCTGTAAGCATGGACGGGTTG",
+            "strand": "+",
+            "start": 387,
+            "end": 408,
+            "length": 21,
+            "tm": 60.34,
+            "gc": 52.4,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.57,
+            "homodimer_end_dg": -0.37
+          },
+          "reverse": {
+            "seq": "GTCTCGATGAACAACCATATGCC",
+            "strand": "-",
+            "start": 468,
+            "end": 491,
+            "length": 23,
+            "tm": 59.75,
+            "gc": 47.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.58,
+            "homodimer_end_dg": -0.03
+          },
+          "amplicon_bp": 104,
+          "amplicon": "TCTGTAAGCATGGACGGGTTGAAGAGATGGAAGCCAGGCGGCTCTTTCAGCAGATTCTGTCTGCTGTGGATTACTGTCATAGGCATATGGTTGTTCATCGAGAC",
+          "heterodimer_dg": -4.67,
+          "cross_end_dg": -4.67,
+          "score": 0.88,
+          "forward_junction": [
+            17,
+            4
+          ],
+          "reverse_junction": null,
+          "spans_junction": true,
+          "genomic_product_bp": null,
+          "junctions_in_amplicon": 1,
+          "in_cds": true,
+          "f_exon": 3,
+          "r_exon": 4
+        }
+      ]
+    },
+    "TFEB-3UTR": {
+      "symbol": "TFEB-3UTR",
+      "accession": "NM_007162.3",
+      "n_pairs": 12,
+      "candidates": [
+        {
+          "forward": {
+            "seq": "CTTCAGGCTGCACTGTGTG",
+            "strand": "+",
+            "start": 1807,
+            "end": 1826,
+            "length": 19,
+            "tm": 59.05,
+            "gc": 57.9,
+            "hairpin_tm": 39.48,
+            "homodimer_dg": -6.12,
+            "homodimer_end_dg": -2.94
+          },
+          "reverse": {
+            "seq": "CAGACAGGCACTAAGTCCAAAC",
+            "strand": "-",
+            "start": 1870,
+            "end": 1892,
+            "length": 22,
+            "tm": 59.19,
+            "gc": 50.0,
+            "hairpin_tm": 36.02,
+            "homodimer_dg": -1.31,
+            "homodimer_end_dg": -0.35
+          },
+          "amplicon_bp": 85,
+          "amplicon": "CTTCAGGCTGCACTGTGTGTGAAGTAGCCACCTGCCCTGCCTCCCTCCTCCCCGTTGGCCCCTGTTTGGACTTAGTGCCTGTCTG",
+          "heterodimer_dg": -4.73,
+          "cross_end_dg": -3.17,
+          "score": 2.65,
+          "region": "3' UTR of NM_007162.3 (single exon)",
+          "genomic_product_bp": null,
+          "spans_junction": false,
+          "insilico_panel": {
+            "NM_007162.3": [
+              {
+                "start_1based": 1808,
+                "end": 1892,
+                "bp": 85
+              }
+            ],
+            "NM_001167827.3": [
+              {
+                "start_1based": 1606,
+                "end": 1690,
+                "bp": 85
+              }
+            ],
+            "NM_001271944.2": [
+              {
+                "start_1based": 1787,
+                "end": 1871,
+                "bp": 85
+              }
+            ],
+            "NM_001271945.2": [
+              {
+                "start_1based": 1617,
+                "end": 1701,
+                "bp": 85
+              }
+            ],
+            "NM_001271943.2": [
+              {
+                "start_1based": 1532,
+                "end": 1616,
+                "bp": 85
+              }
+            ],
+            "设计/construct.gb": [],
+            "设计/controls-v2/pEGFP-N1-annotated.gb": [],
+            "设计/controls-v2/TFEB-WT-EGFP.gb": [],
+            "设计/controls-v2/TFEB-S142A-EGFP.gb": [],
+            "设计/controls-v2/TFEB-S211A-EGFP.gb": [],
+            "设计/controls-v2/TFEB-S142A-S211A-EGFP.gb": [],
+            "设计/research-v3/TFEB-3A-EGFP.gb": [],
+            "设计/research-v3/TFEB-3T-EGFP.gb": [],
+            "设计/research-v3/TFEB-WT-untagged.gb": [],
+            "设计/research-v3/TFEB-3A-untagged.gb": [],
+            "设计/research-v3/TFEB-3T-untagged.gb": [],
+            "设计/linker-v4/TFEB-WT-linker.gb": [],
+            "设计/linker-v4/TFEB-3A-linker.gb": []
+          }
+        },
+        {
+          "forward": {
+            "seq": "CCTTCAGGCTGCACTGTGTG",
+            "strand": "+",
+            "start": 1806,
+            "end": 1826,
+            "length": 20,
+            "tm": 61.51,
+            "gc": 60.0,
+            "hairpin_tm": 39.48,
+            "homodimer_dg": -6.12,
+            "homodimer_end_dg": -2.94
+          },
+          "reverse": {
+            "seq": "CCAGACAGGCACTAAGTCCAAAC",
+            "strand": "-",
+            "start": 1870,
+            "end": 1893,
+            "length": 23,
+            "tm": 61.36,
+            "gc": 52.2,
+            "hairpin_tm": 36.02,
+            "homodimer_dg": -1.31,
+            "homodimer_end_dg": -0.35
+          },
+          "amplicon_bp": 87,
+          "amplicon": "CCTTCAGGCTGCACTGTGTGTGAAGTAGCCACCTGCCCTGCCTCCCTCCTCCCCGTTGGCCCCTGTTTGGACTTAGTGCCTGTCTGG",
+          "heterodimer_dg": -5.22,
+          "cross_end_dg": -3.66,
+          "score": 3.67,
+          "region": "3' UTR of NM_007162.3 (single exon)",
+          "genomic_product_bp": null,
+          "spans_junction": false,
+          "insilico_panel": {
+            "NM_007162.3": [
+              {
+                "start_1based": 1807,
+                "end": 1893,
+                "bp": 87
+              }
+            ],
+            "NM_001167827.3": [
+              {
+                "start_1based": 1605,
+                "end": 1691,
+                "bp": 87
+              }
+            ],
+            "NM_001271944.2": [
+              {
+                "start_1based": 1786,
+                "end": 1872,
+                "bp": 87
+              }
+            ],
+            "NM_001271945.2": [
+              {
+                "start_1based": 1616,
+                "end": 1702,
+                "bp": 87
+              }
+            ],
+            "NM_001271943.2": [
+              {
+                "start_1based": 1531,
+                "end": 1617,
+                "bp": 87
+              }
+            ],
+            "设计/construct.gb": [],
+            "设计/controls-v2/pEGFP-N1-annotated.gb": [],
+            "设计/controls-v2/TFEB-WT-EGFP.gb": [],
+            "设计/controls-v2/TFEB-S142A-EGFP.gb": [],
+            "设计/controls-v2/TFEB-S211A-EGFP.gb": [],
+            "设计/controls-v2/TFEB-S142A-S211A-EGFP.gb": [],
+            "设计/research-v3/TFEB-3A-EGFP.gb": [],
+            "设计/research-v3/TFEB-3T-EGFP.gb": [],
+            "设计/research-v3/TFEB-WT-untagged.gb": [],
+            "设计/research-v3/TFEB-3A-untagged.gb": [],
+            "设计/research-v3/TFEB-3T-untagged.gb": [],
+            "设计/linker-v4/TFEB-WT-linker.gb": [],
+            "设计/linker-v4/TFEB-3A-linker.gb": []
+          }
+        }
+      ]
+    },
+    "TFEB-CDS-shared": {
+      "symbol": "TFEB-CDS-shared",
+      "accession": "NM_007162.3",
+      "n_pairs": 646,
+      "candidates": [
+        {
+          "forward": {
+            "seq": "TCATTGACAACATTATGCGTCTGG",
+            "strand": "+",
+            "start": 780,
+            "end": 804,
+            "length": 24,
+            "tm": 59.91,
+            "gc": 41.7,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.51,
+            "homodimer_end_dg": -0.23
+          },
+          "reverse": {
+            "seq": "ATTCAGGTGGCTGCTGGAC",
+            "strand": "-",
+            "start": 859,
+            "end": 878,
+            "length": 19,
+            "tm": 60.0,
+            "gc": 57.9,
+            "hairpin_tm": null,
+            "homodimer_dg": -4.21,
+            "homodimer_end_dg": -1.57
+          },
+          "amplicon_bp": 98,
+          "amplicon": "TCATTGACAACATTATGCGTCTGGACGATGTCCTTGGCTACATCAATCCTGAAATGCAGATGCCCAACACGCTACCCCTGTCCAGCAGCCACCTGAAT",
+          "heterodimer_dg": -2.58,
+          "cross_end_dg": -1.76,
+          "score": 0.28,
+          "region": "TFEB CDS (shared with every construct)",
+          "genomic_product_bp": 1800,
+          "spans_junction": false,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "insilico_panel": {
+            "NM_007162.3": [
+              {
+                "start_1based": 781,
+                "end": 878,
+                "bp": 98
+              }
+            ],
+            "NM_001167827.3": [
+              {
+                "start_1based": 579,
+                "end": 676,
+                "bp": 98
+              }
+            ],
+            "NM_001271944.2": [
+              {
+                "start_1based": 760,
+                "end": 857,
+                "bp": 98
+              }
+            ],
+            "NM_001271945.2": [
+              {
+                "start_1based": 590,
+                "end": 687,
+                "bp": 98
+              }
+            ],
+            "NM_001271943.2": [
+              {
+                "start_1based": 505,
+                "end": 602,
+                "bp": 98
+              }
+            ],
+            "设计/construct.gb": [
+              {
+                "start_1based": 1109,
+                "end": 1206,
+                "bp": 98
+              }
+            ],
+            "设计/controls-v2/pEGFP-N1-annotated.gb": [],
+            "设计/controls-v2/TFEB-WT-EGFP.gb": [
+              {
+                "start_1based": 1109,
+                "end": 1206,
+                "bp": 98
+              }
+            ],
+            "设计/controls-v2/TFEB-S142A-EGFP.gb": [
+              {
+                "start_1based": 1109,
+                "end": 1206,
+                "bp": 98
+              }
+            ],
+            "设计/controls-v2/TFEB-S211A-EGFP.gb": [
+              {
+                "start_1based": 1109,
+                "end": 1206,
+                "bp": 98
+              }
+            ],
+            "设计/controls-v2/TFEB-S142A-S211A-EGFP.gb": [
+              {
+                "start_1based": 1109,
+                "end": 1206,
+                "bp": 98
+              }
+            ],
+            "设计/research-v3/TFEB-3A-EGFP.gb": [
+              {
+                "start_1based": 1109,
+                "end": 1206,
+                "bp": 98
+              }
+            ],
+            "设计/research-v3/TFEB-3T-EGFP.gb": [
+              {
+                "start_1based": 1109,
+                "end": 1206,
+                "bp": 98
+              }
+            ],
+            "设计/research-v3/TFEB-WT-untagged.gb": [
+              {
+                "start_1based": 1109,
+                "end": 1206,
+                "bp": 98
+              }
+            ],
+            "设计/research-v3/TFEB-3A-untagged.gb": [
+              {
+                "start_1based": 1109,
+                "end": 1206,
+                "bp": 98
+              }
+            ],
+            "设计/research-v3/TFEB-3T-untagged.gb": [
+              {
+                "start_1based": 1109,
+                "end": 1206,
+                "bp": 98
+              }
+            ],
+            "设计/linker-v4/TFEB-WT-linker.gb": [
+              {
+                "start_1based": 1109,
+                "end": 1206,
+                "bp": 98
+              }
+            ],
+            "设计/linker-v4/TFEB-3A-linker.gb": [
+              {
+                "start_1based": 1109,
+                "end": 1206,
+                "bp": 98
+              }
+            ]
+          },
+          "variants_detected_same_size": [
+            "NM_001167827.3",
+            "NM_001271943.2",
+            "NM_001271944.2",
+            "NM_001271945.2",
+            "NM_007162.3"
+          ]
+        },
+        {
+          "forward": {
+            "seq": "CGAGAGCTCACAGATGCTGAG",
+            "strand": "+",
+            "start": 959,
+            "end": 980,
+            "length": 21,
+            "tm": 60.53,
+            "gc": 57.1,
+            "hairpin_tm": 39.91,
+            "homodimer_dg": -7.2,
+            "homodimer_end_dg": -0.97
+          },
+          "reverse": {
+            "seq": "CATTGATGTTGAACCTTCGTCTCC",
+            "strand": "-",
+            "start": 1035,
+            "end": 1059,
+            "length": 24,
+            "tm": 60.14,
+            "gc": 45.8,
+            "hairpin_tm": null,
+            "homodimer_dg": -2.82,
+            "homodimer_end_dg": -0.03
+          },
+          "amplicon_bp": 100,
+          "amplicon": "CGAGAGCTCACAGATGCTGAGAGCAGGGCCCTGGCCAAGGAGCGGCAGAAGAAAGACAATCACAACTTAATTGAAAGGAGACGAAGGTTCAACATCAATG",
+          "heterodimer_dg": -2.33,
+          "cross_end_dg": -1.76,
+          "score": 0.56,
+          "region": "TFEB CDS (shared with every construct)",
+          "genomic_product_bp": null,
+          "spans_junction": true,
+          "forward_junction": [
+            13,
+            8
+          ],
+          "reverse_junction": null,
+          "insilico_panel": {
+            "NM_007162.3": [
+              {
+                "start_1based": 960,
+                "end": 1059,
+                "bp": 100
+              }
+            ],
+            "NM_001167827.3": [
+              {
+                "start_1based": 758,
+                "end": 857,
+                "bp": 100
+              }
+            ],
+            "NM_001271944.2": [
+              {
+                "start_1based": 939,
+                "end": 1038,
+                "bp": 100
+              }
+            ],
+            "NM_001271945.2": [
+              {
+                "start_1based": 769,
+                "end": 868,
+                "bp": 100
+              }
+            ],
+            "NM_001271943.2": [
+              {
+                "start_1based": 684,
+                "end": 783,
+                "bp": 100
+              }
+            ],
+            "设计/construct.gb": [
+              {
+                "start_1based": 1288,
+                "end": 1387,
+                "bp": 100
+              }
+            ],
+            "设计/controls-v2/pEGFP-N1-annotated.gb": [],
+            "设计/controls-v2/TFEB-WT-EGFP.gb": [
+              {
+                "start_1based": 1288,
+                "end": 1387,
+                "bp": 100
+              }
+            ],
+            "设计/controls-v2/TFEB-S142A-EGFP.gb": [
+              {
+                "start_1based": 1288,
+                "end": 1387,
+                "bp": 100
+              }
+            ],
+            "设计/controls-v2/TFEB-S211A-EGFP.gb": [
+              {
+                "start_1based": 1288,
+                "end": 1387,
+                "bp": 100
+              }
+            ],
+            "设计/controls-v2/TFEB-S142A-S211A-EGFP.gb": [
+              {
+                "start_1based": 1288,
+                "end": 1387,
+                "bp": 100
+              }
+            ],
+            "设计/research-v3/TFEB-3A-EGFP.gb": [
+              {
+                "start_1based": 1288,
+                "end": 1387,
+                "bp": 100
+              }
+            ],
+            "设计/research-v3/TFEB-3T-EGFP.gb": [
+              {
+                "start_1based": 1288,
+                "end": 1387,
+                "bp": 100
+              }
+            ],
+            "设计/research-v3/TFEB-WT-untagged.gb": [
+              {
+                "start_1based": 1288,
+                "end": 1387,
+                "bp": 100
+              }
+            ],
+            "设计/research-v3/TFEB-3A-untagged.gb": [
+              {
+                "start_1based": 1288,
+                "end": 1387,
+                "bp": 100
+              }
+            ],
+            "设计/research-v3/TFEB-3T-untagged.gb": [
+              {
+                "start_1based": 1288,
+                "end": 1387,
+                "bp": 100
+              }
+            ],
+            "设计/linker-v4/TFEB-WT-linker.gb": [
+              {
+                "start_1based": 1288,
+                "end": 1387,
+                "bp": 100
+              }
+            ],
+            "设计/linker-v4/TFEB-3A-linker.gb": [
+              {
+                "start_1based": 1288,
+                "end": 1387,
+                "bp": 100
+              }
+            ]
+          },
+          "variants_detected_same_size": [
+            "NM_001167827.3",
+            "NM_001271943.2",
+            "NM_001271944.2",
+            "NM_001271945.2",
+            "NM_007162.3"
+          ]
+        },
+        {
+          "forward": {
+            "seq": "GATGACCAACAAGCAGCTCTG",
+            "strand": "+",
+            "start": 1219,
+            "end": 1240,
+            "length": 21,
+            "tm": 59.53,
+            "gc": 52.4,
+            "hairpin_tm": null,
+            "homodimer_dg": -4.17,
+            "homodimer_end_dg": -2.76
+          },
+          "reverse": {
+            "seq": "GCTCAGCCATGTTCATGCC",
+            "strand": "-",
+            "start": 1304,
+            "end": 1323,
+            "length": 19,
+            "tm": 59.56,
+            "gc": 57.9,
+            "hairpin_tm": null,
+            "homodimer_dg": -3.55,
+            "homodimer_end_dg": -1.6
+          },
+          "amplicon_bp": 104,
+          "amplicon": "GATGACCAACAAGCAGCTCTGGCTCCGTATCCAGGAGCTGGAGATGCAGGCTCGAGTGCACGGCCTCCCTACCACCTCCCCGTCCGGCATGAACATGGCTGAGC",
+          "heterodimer_dg": -2.38,
+          "cross_end_dg": -1.7,
+          "score": 1.14,
+          "region": "TFEB CDS (shared with every construct)",
+          "genomic_product_bp": 1115,
+          "spans_junction": false,
+          "forward_junction": null,
+          "reverse_junction": null,
+          "insilico_panel": {
+            "NM_007162.3": [
+              {
+                "start_1based": 1220,
+                "end": 1323,
+                "bp": 104
+              }
+            ],
+            "NM_001167827.3": [
+              {
+                "start_1based": 1018,
+                "end": 1121,
+                "bp": 104
+              }
+            ],
+            "NM_001271944.2": [
+              {
+                "start_1based": 1199,
+                "end": 1302,
+                "bp": 104
+              }
+            ],
+            "NM_001271945.2": [
+              {
+                "start_1based": 1029,
+                "end": 1132,
+                "bp": 104
+              }
+            ],
+            "NM_001271943.2": [
+              {
+                "start_1based": 944,
+                "end": 1047,
+                "bp": 104
+              }
+            ],
+            "设计/construct.gb": [
+              {
+                "start_1based": 1548,
+                "end": 1651,
+                "bp": 104
+              }
+            ],
+            "设计/controls-v2/pEGFP-N1-annotated.gb": [],
+            "设计/controls-v2/TFEB-WT-EGFP.gb": [
+              {
+                "start_1based": 1548,
+                "end": 1651,
+                "bp": 104
+              }
+            ],
+            "设计/controls-v2/TFEB-S142A-EGFP.gb": [
+              {
+                "start_1based": 1548,
+                "end": 1651,
+                "bp": 104
+              }
+            ],
+            "设计/controls-v2/TFEB-S211A-EGFP.gb": [
+              {
+                "start_1based": 1548,
+                "end": 1651,
+                "bp": 104
+              }
+            ],
+            "设计/controls-v2/TFEB-S142A-S211A-EGFP.gb": [
+              {
+                "start_1based": 1548,
+                "end": 1651,
+                "bp": 104
+              }
+            ],
+            "设计/research-v3/TFEB-3A-EGFP.gb": [
+              {
+                "start_1based": 1548,
+                "end": 1651,
+                "bp": 104
+              }
+            ],
+            "设计/research-v3/TFEB-3T-EGFP.gb": [
+              {
+                "start_1based": 1548,
+                "end": 1651,
+                "bp": 104
+              }
+            ],
+            "设计/research-v3/TFEB-WT-untagged.gb": [
+              {
+                "start_1based": 1548,
+                "end": 1651,
+                "bp": 104
+              }
+            ],
+            "设计/research-v3/TFEB-3A-untagged.gb": [
+              {
+                "start_1based": 1548,
+                "end": 1651,
+                "bp": 104
+              }
+            ],
+            "设计/research-v3/TFEB-3T-untagged.gb": [
+              {
+                "start_1based": 1548,
+                "end": 1651,
+                "bp": 104
+              }
+            ],
+            "设计/linker-v4/TFEB-WT-linker.gb": [
+              {
+                "start_1based": 1548,
+                "end": 1651,
+                "bp": 104
+              }
+            ],
+            "设计/linker-v4/TFEB-3A-linker.gb": [
+              {
+                "start_1based": 1548,
+                "end": 1651,
+                "bp": 104
+              }
+            ]
+          },
+          "variants_detected_same_size": [
+            "NM_001167827.3",
+            "NM_001271943.2",
+            "NM_001271944.2",
+            "NM_001271945.2",
+            "NM_007162.3"
+          ]
+        }
+      ]
+    },
+    "TFEB-junction": {
+      "symbol": "TFEB-junction",
+      "accession": "设计/construct.gb",
+      "n_pairs": 25,
+      "candidates": [
+        {
+          "forward": {
+            "seq": "GCTACCGGACTCAGATCTCG",
+            "strand": "+",
+            "start": 596,
+            "end": 616,
+            "length": 20,
+            "tm": 59.41,
+            "gc": 60.0,
+            "hairpin_tm": null,
+            "homodimer_dg": -7.01,
+            "homodimer_end_dg": -2.2
+          },
+          "reverse": {
+            "seq": "AATGCATGACAGCCTGTTGC",
+            "strand": "-",
+            "start": 707,
+            "end": 727,
+            "length": 20,
+            "tm": 59.75,
+            "gc": 50.0,
+            "hairpin_tm": 35.34,
+            "homodimer_dg": -4.65,
+            "homodimer_end_dg": -4.65
+          },
+          "amplicon_bp": 131,
+          "amplicon": "GCTACCGGACTCAGATCTCGAGCTCAAGCTTACCATGGCGTCACGCATAGGGTTGCGCATGCAGCTCATGCGGGAGCAGGCGCAGCAGGAGGAGCAGCGGGAGCGCATGCAGCAACAGGCTGTCATGCATT",
+          "heterodimer_dg": -2.61,
+          "cross_end_dg": -2.61,
+          "score": 2.73,
+          "region": "CMV/MCS vector side to TFEB CDS 5' end",
+          "genomic_product_bp": null,
+          "spans_junction": true,
+          "insilico_panel": {
+            "NM_007162.3": [],
+            "NM_001167827.3": [],
+            "NM_001271944.2": [],
+            "NM_001271945.2": [],
+            "NM_001271943.2": [],
+            "设计/construct.gb": [
+              {
+                "start_1based": 597,
+                "end": 727,
+                "bp": 131
+              }
+            ],
+            "设计/controls-v2/pEGFP-N1-annotated.gb": [],
+            "设计/controls-v2/TFEB-WT-EGFP.gb": [
+              {
+                "start_1based": 597,
+                "end": 727,
+                "bp": 131
+              }
+            ],
+            "设计/controls-v2/TFEB-S142A-EGFP.gb": [
+              {
+                "start_1based": 597,
+                "end": 727,
+                "bp": 131
+              }
+            ],
+            "设计/controls-v2/TFEB-S211A-EGFP.gb": [
+              {
+                "start_1based": 597,
+                "end": 727,
+                "bp": 131
+              }
+            ],
+            "设计/controls-v2/TFEB-S142A-S211A-EGFP.gb": [
+              {
+                "start_1based": 597,
+                "end": 727,
+                "bp": 131
+              }
+            ],
+            "设计/research-v3/TFEB-3A-EGFP.gb": [
+              {
+                "start_1based": 597,
+                "end": 727,
+                "bp": 131
+              }
+            ],
+            "设计/research-v3/TFEB-3T-EGFP.gb": [
+              {
+                "start_1based": 597,
+                "end": 727,
+                "bp": 131
+              }
+            ],
+            "设计/research-v3/TFEB-WT-untagged.gb": [
+              {
+                "start_1based": 597,
+                "end": 727,
+                "bp": 131
+              }
+            ],
+            "设计/research-v3/TFEB-3A-untagged.gb": [
+              {
+                "start_1based": 597,
+                "end": 727,
+                "bp": 131
+              }
+            ],
+            "设计/research-v3/TFEB-3T-untagged.gb": [
+              {
+                "start_1based": 597,
+                "end": 727,
+                "bp": 131
+              }
+            ],
+            "设计/linker-v4/TFEB-WT-linker.gb": [
+              {
+                "start_1based": 597,
+                "end": 727,
+                "bp": 131
+              }
+            ],
+            "设计/linker-v4/TFEB-3A-linker.gb": [
+              {
+                "start_1based": 597,
+                "end": 727,
+                "bp": 131
+              }
+            ]
+          }
+        },
+        {
+          "forward": {
+            "seq": "CGCTACCGGACTCAGATCTC",
+            "strand": "+",
+            "start": 595,
+            "end": 615,
+            "length": 20,
+            "tm": 59.41,
+            "gc": 60.0,
+            "hairpin_tm": null,
+            "homodimer_dg": -7.01,
+            "homodimer_end_dg": -0.4
+          },
+          "reverse": {
+            "seq": "TAATGCATGACAGCCTGTTGC",
+            "strand": "-",
+            "start": 707,
+            "end": 728,
+            "length": 21,
+            "tm": 59.53,
+            "gc": 47.6,
+            "hairpin_tm": 35.34,
+            "homodimer_dg": -4.65,
+            "homodimer_end_dg": -4.65
+          },
+          "amplicon_bp": 133,
+          "amplicon": "CGCTACCGGACTCAGATCTCGAGCTCAAGCTTACCATGGCGTCACGCATAGGGTTGCGCATGCAGCTCATGCGGGAGCAGGCGCAGCAGGAGGAGCAGCGGGAGCGCATGCAGCAACAGGCTGTCATGCATTA",
+          "heterodimer_dg": -2.92,
+          "cross_end_dg": -2.92,
+          "score": 2.83,
+          "region": "CMV/MCS vector side to TFEB CDS 5' end",
+          "genomic_product_bp": null,
+          "spans_junction": true,
+          "insilico_panel": {
+            "NM_007162.3": [],
+            "NM_001167827.3": [],
+            "NM_001271944.2": [],
+            "NM_001271945.2": [],
+            "NM_001271943.2": [],
+            "设计/construct.gb": [
+              {
+                "start_1based": 596,
+                "end": 728,
+                "bp": 133
+              }
+            ],
+            "设计/controls-v2/pEGFP-N1-annotated.gb": [],
+            "设计/controls-v2/TFEB-WT-EGFP.gb": [
+              {
+                "start_1based": 596,
+                "end": 728,
+                "bp": 133
+              }
+            ],
+            "设计/controls-v2/TFEB-S142A-EGFP.gb": [
+              {
+                "start_1based": 596,
+                "end": 728,
+                "bp": 133
+              }
+            ],
+            "设计/controls-v2/TFEB-S211A-EGFP.gb": [
+              {
+                "start_1based": 596,
+                "end": 728,
+                "bp": 133
+              }
+            ],
+            "设计/controls-v2/TFEB-S142A-S211A-EGFP.gb": [
+              {
+                "start_1based": 596,
+                "end": 728,
+                "bp": 133
+              }
+            ],
+            "设计/research-v3/TFEB-3A-EGFP.gb": [
+              {
+                "start_1based": 596,
+                "end": 728,
+                "bp": 133
+              }
+            ],
+            "设计/research-v3/TFEB-3T-EGFP.gb": [
+              {
+                "start_1based": 596,
+                "end": 728,
+                "bp": 133
+              }
+            ],
+            "设计/research-v3/TFEB-WT-untagged.gb": [
+              {
+                "start_1based": 596,
+                "end": 728,
+                "bp": 133
+              }
+            ],
+            "设计/research-v3/TFEB-3A-untagged.gb": [
+              {
+                "start_1based": 596,
+                "end": 728,
+                "bp": 133
+              }
+            ],
+            "设计/research-v3/TFEB-3T-untagged.gb": [
+              {
+                "start_1based": 596,
+                "end": 728,
+                "bp": 133
+              }
+            ],
+            "设计/linker-v4/TFEB-WT-linker.gb": [
+              {
+                "start_1based": 596,
+                "end": 728,
+                "bp": 133
+              }
+            ],
+            "设计/linker-v4/TFEB-3A-linker.gb": [
+              {
+                "start_1based": 596,
+                "end": 728,
+                "bp": 133
+              }
+            ]
+          }
+        },
+        {
+          "forward": {
+            "seq": "TAGCGCTACCGGACTCAGATC",
+            "strand": "+",
+            "start": 592,
+            "end": 613,
+            "length": 21,
+            "tm": 61.15,
+            "gc": 57.1,
+            "hairpin_tm": 34.32,
+            "homodimer_dg": -6.86,
+            "homodimer_end_dg": -2.11
+          },
+          "reverse": {
+            "seq": "GTAATGCATGACAGCCTGTTGC",
+            "strand": "-",
+            "start": 707,
+            "end": 729,
+            "length": 22,
+            "tm": 60.73,
+            "gc": 50.0,
+            "hairpin_tm": 35.34,
+            "homodimer_dg": -4.65,
+            "homodimer_end_dg": -4.65
+          },
+          "amplicon_bp": 137,
+          "amplicon": "TAGCGCTACCGGACTCAGATCTCGAGCTCAAGCTTACCATGGCGTCACGCATAGGGTTGCGCATGCAGCTCATGCGGGAGCAGGCGCAGCAGGAGGAGCAGCGGGAGCGCATGCAGCAACAGGCTGTCATGCATTAC",
+          "heterodimer_dg": -2.92,
+          "cross_end_dg": -2.92,
+          "score": 4.15,
+          "region": "CMV/MCS vector side to TFEB CDS 5' end",
+          "genomic_product_bp": null,
+          "spans_junction": true,
+          "insilico_panel": {
+            "NM_007162.3": [],
+            "NM_001167827.3": [],
+            "NM_001271944.2": [],
+            "NM_001271945.2": [],
+            "NM_001271943.2": [],
+            "设计/construct.gb": [
+              {
+                "start_1based": 593,
+                "end": 729,
+                "bp": 137
+              }
+            ],
+            "设计/controls-v2/pEGFP-N1-annotated.gb": [],
+            "设计/controls-v2/TFEB-WT-EGFP.gb": [
+              {
+                "start_1based": 593,
+                "end": 729,
+                "bp": 137
+              }
+            ],
+            "设计/controls-v2/TFEB-S142A-EGFP.gb": [
+              {
+                "start_1based": 593,
+                "end": 729,
+                "bp": 137
+              }
+            ],
+            "设计/controls-v2/TFEB-S211A-EGFP.gb": [
+              {
+                "start_1based": 593,
+                "end": 729,
+                "bp": 137
+              }
+            ],
+            "设计/controls-v2/TFEB-S142A-S211A-EGFP.gb": [
+              {
+                "start_1based": 593,
+                "end": 729,
+                "bp": 137
+              }
+            ],
+            "设计/research-v3/TFEB-3A-EGFP.gb": [
+              {
+                "start_1based": 593,
+                "end": 729,
+                "bp": 137
+              }
+            ],
+            "设计/research-v3/TFEB-3T-EGFP.gb": [
+              {
+                "start_1based": 593,
+                "end": 729,
+                "bp": 137
+              }
+            ],
+            "设计/research-v3/TFEB-WT-untagged.gb": [
+              {
+                "start_1based": 593,
+                "end": 729,
+                "bp": 137
+              }
+            ],
+            "设计/research-v3/TFEB-3A-untagged.gb": [
+              {
+                "start_1based": 593,
+                "end": 729,
+                "bp": 137
+              }
+            ],
+            "设计/research-v3/TFEB-3T-untagged.gb": [
+              {
+                "start_1based": 593,
+                "end": 729,
+                "bp": 137
+              }
+            ],
+            "设计/linker-v4/TFEB-WT-linker.gb": [
+              {
+                "start_1based": 593,
+                "end": 729,
+                "bp": 137
+              }
+            ],
+            "设计/linker-v4/TFEB-3A-linker.gb": [
+              {
+                "start_1based": 593,
+                "end": 729,
+                "bp": 137
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "parameters": {
+    "length": [
+      18,
+      24
+    ],
+    "tm": [
+      58.0,
+      62.0
+    ],
+    "gc": [
+      40.0,
+      60.0
+    ],
+    "amplicon": [
+      70,
+      150
+    ],
+    "pair_tm_diff": 2.0,
+    "hairpin_tm_max": 45.0,
+    "dimer_dg_min": -8.0,
+    "end_dg_min": -5.0,
+    "junction_anchor": [
+      7,
+      4,
+      8
+    ],
+    "min_genomic_product": 1000,
+    "salt": {
+      "mv_conc": 50.0,
+      "dv_conc": 1.5,
+      "dntp_conc": 0.6,
+      "dna_conc": 50.0
+    },
+    "sirna_window_start": 2001,
+    "primer3_py": "2.4.0"
+  }
+}

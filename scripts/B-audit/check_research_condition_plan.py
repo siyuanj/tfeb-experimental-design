@@ -95,6 +95,23 @@ def main():
     assert counts['primary'] + r06['added_conditions_per_day'] == r06['conditions_per_day'] == 51
     assert r06['conditions_per_day'] * n * wells == r06['minimum_wells_per_assay_endpoint'] == 612
     checks['R06_added_conditions_and_wells_and_C_equals_A_M_minus_A_T'] = True
+    # R07 (CLEAR reporter) and R08 (HEK293 reduced factorial): enumerate the arms written in the text.
+    tex = (ROOT / source_paths[2]).read_text()
+    wt_reporter = {('KD', g, a, s) for g, a, s in product(['WT', '3A', '3T'], architectures, stimuli)}
+    wt_reporter |= {('KD', 'none', 'nonexpressing_carrier', s) for s in stimuli}
+    wt_reporter |= {('KD', 'none', 'EGFP_only', s) for s in stimuli}
+    mutant_reporter = {('KD', g, a, s) for g, a, s in product(['WT', '3A'], architectures, stimuli)}
+    mutant_reporter |= {('KD', 'none', 'nonexpressing_carrier', s) for s in stimuli}
+    assert (len(wt_reporter), len(mutant_reporter)) == (24, 15)
+    r07_conditions = len(wt_reporter) + len(mutant_reporter)
+    assert r07_conditions == 39 and r07_conditions * n * wells == 468
+    assert r'$39\times6\times2=468$' in tex
+    r08 = {('KD', g, a, s) for g, a, s in product(['WT', '3A'], architectures, stimuli)}
+    r08 |= {('KD', 'none', 'nonexpressing_carrier', s) for s in stimuli}
+    r08 |= {('mock', 'none', 'none', s) for s in stimuli}
+    assert len(r08) == 18 and len(r08) * n * wells == 216
+    assert r'$18\times6\times2=216$' in tex
+    checks['R07_39_conditions_468_wells_and_R08_18_conditions_216_wells'] = True
     for p, h in inputs.items():
         assert sha(ROOT / p) == h, p
     result = {'status': 'passed', 'checked_at': datetime.now(ZoneInfo('America/New_York')).isoformat(),

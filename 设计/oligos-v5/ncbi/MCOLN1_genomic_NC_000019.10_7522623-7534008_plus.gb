@@ -1,0 +1,577 @@
+LOCUS       NC_000019              11386 bp    DNA     linear   CON 12-NOV-2026
+DEFINITION  Homo sapiens chromosome 19, GRCh38.p14 Primary Assembly.
+ACCESSION   NC_000019 REGION: 7522623..7534008
+VERSION     NC_000019.10
+DBLINK      BioProject: PRJNA168
+            Assembly: GCF_000001405.40
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 11386)
+  AUTHORS   Gregory,S.G., Barlow,K.F., McLay,K.E., Kaul,R., Swarbreck,D.,
+            Dunham,A., Scott,C.E., Howe,K.L., Woodfine,K., Spencer,C.C.,
+            Jones,M.C., Gillson,C., Searle,S., Zhou,Y., Kokocinski,F.,
+            McDonald,L., Evans,R., Phillips,K., Atkinson,A., Cooper,R.,
+            Jones,C., Hall,R.E., Andrews,T.D., Lloyd,C., Ainscough,R.,
+            Almeida,J.P., Ambrose,K.D., Anderson,F., Andrew,R.W., Ashwell,R.I.,
+            Aubin,K., Babbage,A.K., Bagguley,C.L., Bailey,J., Beasley,H.,
+            Bethel,G., Bird,C.P., Bray-Allen,S., Brown,J.Y., Brown,A.J.,
+            Buckley,D., Burton,J., Bye,J., Carder,C., Chapman,J.C., Clark,S.Y.,
+            Clarke,G., Clee,C., Cobley,V., Collier,R.E., Corby,N.,
+            Coville,G.J., Davies,J., Deadman,R., Dunn,M., Earthrowl,M.,
+            Ellington,A.G., Errington,H., Frankish,A., Frankland,J., French,L.,
+            Garner,P., Garnett,J., Gay,L., Ghori,M.R., Gibson,R., Gilby,L.M.,
+            Gillett,W., Glithero,R.J., Grafham,D.V., Griffiths,C.,
+            Griffiths-Jones,S., Grocock,R., Hammond,S., Harrison,E.S., Hart,E.,
+            Haugen,E., Heath,P.D., Holmes,S., Holt,K., Howden,P.J., Hunt,A.R.,
+            Hunt,S.E., Hunter,G., Isherwood,J., James,R., Johnson,C.,
+            Johnson,D., Joy,A., Kay,M., Kershaw,J.K., Kibukawa,M.,
+            Kimberley,A.M., King,A., Knights,A.J., Lad,H., Laird,G., Lawlor,S.,
+            Leongamornlert,D.A., Lloyd,D.M., Loveland,J., Lovell,J., Lush,M.J.,
+            Lyne,R., Martin,S., Mashreghi-Mohammadi,M., Matthews,L.,
+            Matthews,N.S., McLaren,S., Milne,S., Mistry,S., Moore,M.J.,
+            Nickerson,T., O'Dell,C.N., Oliver,K., Palmeiri,A., Palmer,S.A.,
+            Parker,A., Patel,D., Pearce,A.V., Peck,A.I., Pelan,S., Phelps,K.,
+            Phillimore,B.J., Plumb,R., Rajan,J., Raymond,C., Rouse,G.,
+            Saenphimmachak,C., Sehra,H.K., Sheridan,E., Shownkeen,R., Sims,S.,
+            Skuce,C.D., Smith,M., Steward,C., Subramanian,S., Sycamore,N.,
+            Tracey,A., Tromans,A., Van Helmond,Z., Wall,M., Wallis,J.M.,
+            White,S., Whitehead,S.L., Wilkinson,J.E., Willey,D.L., Williams,H.,
+            Wilming,L., Wray,P.W., Wu,Z., Coulson,A., Vaudin,M., Sulston,J.E.,
+            Durbin,R., Hubbard,T., Wooster,R., Dunham,I., Carter,N.P.,
+            McVean,G., Ross,M.T., Harrow,J., Olson,M.V., Beck,S., Rogers,J.,
+            Bentley,D.R., Banerjee,R., Bryant,S.P., Burford,D.C., Burrill,W.D.,
+            Clegg,S.M., Dhami,P., Dovey,O., Faulkner,L.M., Gribble,S.M.,
+            Langford,C.F., Pandian,R.D., Porter,K.M. and Prigmore,E.
+  TITLE     The DNA sequence and biological annotation of human chromosome 1
+  JOURNAL   Nature 441 (7091), 315-321 (2006)
+   PUBMED   16710414
+  REMARK    Erratum:[Nature. 2006 Oct 26;443(7114):1013. Banerjee, R [added];
+            Bryant, SP [added]; Burford, DC [added]; Burrill, WDH [added];
+            Clegg, SM [added]; Dhami, P [added]; Dovey, O [added]; Faulkner, LM
+            [added]; Gribble, SM [added]; Langford, CF [added]; Pandian, RD
+            [added]; Porter, KM [added]; Prigmore, E [added]]
+REFERENCE   2  (bases 1 to 11386)
+  CONSRTM   International Human Genome Sequencing Consortium
+  TITLE     Finishing the euchromatic sequence of the human genome
+  JOURNAL   Nature 431 (7011), 931-945 (2004)
+   PUBMED   15496913
+REFERENCE   3  (bases 1 to 11386)
+  AUTHORS   Grimwood,J., Gordon,L.A., Olsen,A., Terry,A., Schmutz,J.,
+            Lamerdin,J., Hellsten,U., Goodstein,D., Couronne,O.,
+            Tran-Gyamfi,M., Aerts,A., Altherr,M., Ashworth,L., Bajorek,E.,
+            Black,S., Branscomb,E., Caenepeel,S., Carrano,A., Caoile,C.,
+            Chan,Y.M., Christensen,M., Cleland,C.A., Copeland,A., Dalin,E.,
+            Dehal,P., Denys,M., Detter,J.C., Escobar,J., Flowers,D.,
+            Fotopulos,D., Garcia,C., Georgescu,A.M., Glavina,T., Gomez,M.,
+            Gonzales,E., Groza,M., Hammon,N., Hawkins,T., Haydu,L., Ho,I.,
+            Huang,W., Israni,S., Jett,J., Kadner,K., Kimball,H., Kobayashi,A.,
+            Larionov,V., Leem,S.H., Lopez,F., Lou,Y., Lowry,S., Malfatti,S.,
+            Martinez,D., McCready,P., Medina,C., Morgan,J., Nelson,K.,
+            Nolan,M., Ovcharenko,I., Pitluck,S., Pollard,M., Popkie,A.P.,
+            Predki,P., Quan,G., Ramirez,L., Rash,S., Retterer,J., Rodriguez,A.,
+            Rogers,S., Salamov,A., Salazar,A., She,X., Smith,D., Slezak,T.,
+            Solovyev,V., Thayer,N., Tice,H., Tsai,M., Ustaszewska,A., Vo,N.,
+            Wagner,M., Wheeler,J., Wu,K., Xie,G., Yang,J., Dubchak,I.,
+            Furey,T.S., DeJong,P., Dickson,M., Gordon,D., Eichler,E.E.,
+            Pennacchio,L.A., Richardson,P., Stubbs,L., Rokhsar,D.S.,
+            Myers,R.M., Rubin,E.M. and Lucas,S.M.
+  TITLE     The DNA sequence and biology of human chromosome 19
+  JOURNAL   Nature 428 (6982), 529-535 (2004)
+   PUBMED   15057824
+REFERENCE   4  (bases 1 to 11386)
+  AUTHORS   Lander,E.S., Linton,L.M., Birren,B., Nusbaum,C., Zody,M.C.,
+            Baldwin,J., Devon,K., Dewar,K., Doyle,M., FitzHugh,W., Funke,R.,
+            Gage,D., Harris,K., Heaford,A., Howland,J., Kann,L., Lehoczky,J.,
+            LeVine,R., McEwan,P., McKernan,K., Meldrim,J., Mesirov,J.P.,
+            Miranda,C., Morris,W., Naylor,J., Raymond,C., Rosetti,M.,
+            Santos,R., Sheridan,A., Sougnez,C., Stange-Thomann,N.,
+            Stojanovic,N., Subramanian,A., Wyman,D., Rogers,J., Sulston,J.,
+            Ainscough,R., Beck,S., Bentley,D., Burton,J., Clee,C., Carter,N.,
+            Coulson,A., Deadman,R., Deloukas,P., Dunham,A., Dunham,I.,
+            Durbin,R., French,L., Grafham,D., Gregory,S., Hubbard,T.,
+            Humphray,S., Hunt,A., Jones,M., Lloyd,C., McMurray,A., Matthews,L.,
+            Mercer,S., Milne,S., Mullikin,J.C., Mungall,A., Plumb,R., Ross,M.,
+            Shownkeen,R., Sims,S., Waterston,R.H., Wilson,R.K., Hillier,L.W.,
+            McPherson,J.D., Marra,M.A., Mardis,E.R., Fulton,L.A.,
+            Chinwalla,A.T., Pepin,K.H., Gish,W.R., Chissoe,S.L., Wendl,M.C.,
+            Delehaunty,K.D., Miner,T.L., Delehaunty,A., Kramer,J.B., Cook,L.L.,
+            Fulton,R.S., Johnson,D.L., Minx,P.J., Clifton,S.W., Hawkins,T.,
+            Branscomb,E., Predki,P., Richardson,P., Wenning,S., Slezak,T.,
+            Doggett,N., Cheng,J.F., Olsen,A., Lucas,S., Elkin,C.,
+            Uberbacher,E., Frazier,M., Gibbs,R.A., Muzny,D.M., Scherer,S.E.,
+            Bouck,J.B., Sodergren,E.J., Worley,K.C., Rives,C.M., Gorrell,J.H.,
+            Metzker,M.L., Naylor,S.L., Kucherlapati,R.S., Nelson,D.L.,
+            Weinstock,G.M., Sakaki,Y., Fujiyama,A., Hattori,M., Yada,T.,
+            Toyoda,A., Itoh,T., Kawagoe,C., Watanabe,H., Totoki,Y., Taylor,T.,
+            Weissenbach,J., Heilig,R., Saurin,W., Artiguenave,F., Brottier,P.,
+            Bruls,T., Pelletier,E., Robert,C., Wincker,P., Smith,D.R.,
+            Doucette-Stamm,L., Rubenfield,M., Weinstock,K., Lee,H.M.,
+            Dubois,J., Rosenthal,A., Platzer,M., Nyakatura,G., Taudien,S.,
+            Rump,A., Yang,H., Yu,J., Wang,J., Huang,G., Gu,J., Hood,L.,
+            Rowen,L., Madan,A., Qin,S., Davis,R.W., Federspiel,N.A.,
+            Abola,A.P., Proctor,M.J., Myers,R.M., Schmutz,J., Dickson,M.,
+            Grimwood,J., Cox,D.R., Olson,M.V., Kaul,R., Raymond,C., Shimizu,N.,
+            Kawasaki,K., Minoshima,S., Evans,G.A., Athanasiou,M., Schultz,R.,
+            Roe,B.A., Chen,F., Pan,H., Ramser,J., Lehrach,H., Reinhardt,R.,
+            McCombie,W.R., de la Bastide,M., Dedhia,N., Blocker,H.,
+            Hornischer,K., Nordsiek,G., Agarwala,R., Aravind,L., Bailey,J.A.,
+            Bateman,A., Batzoglou,S., Birney,E., Bork,P., Brown,D.G.,
+            Burge,C.B., Cerutti,L., Chen,H.C., Church,D., Clamp,M.,
+            Copley,R.R., Doerks,T., Eddy,S.R., Eichler,E.E., Furey,T.S.,
+            Galagan,J., Gilbert,J.G., Harmon,C., Hayashizaki,Y., Haussler,D.,
+            Hermjakob,H., Hokamp,K., Jang,W., Johnson,L.S., Jones,T.A.,
+            Kasif,S., Kaspryzk,A., Kennedy,S., Kent,W.J., Kitts,P.,
+            Koonin,E.V., Korf,I., Kulp,D., Lancet,D., Lowe,T.M., McLysaght,A.,
+            Mikkelsen,T., Moran,J.V., Mulder,N., Pollara,V.J., Ponting,C.P.,
+            Schuler,G., Schultz,J., Slater,G., Smit,A.F., Stupka,E.,
+            Szustakowski,J., Thierry-Mieg,D., Thierry-Mieg,J., Wagner,L.,
+            Wallis,J., Wheeler,R., Williams,A., Wolf,Y.I., Wolfe,K.H.,
+            Yang,S.P., Yeh,R.F., Collins,F., Guyer,M.S., Peterson,J.,
+            Felsenfeld,A., Wetterstrand,K.A., Patrinos,A., Morgan,M.J., de
+            Jong,P., Catanese,J.J., Osoegawa,K., Shizuya,H., Choi,S. and
+            Chen,Y.J.
+  CONSRTM   International Human Genome Sequencing Consortium
+  TITLE     Initial sequencing and analysis of the human genome
+  JOURNAL   Nature 409 (6822), 860-921 (2001)
+   PUBMED   11237011
+  REMARK    Erratum:[Nature 2001 Aug 2;412(6846):565]
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CM000681.2.
+            
+            On Feb 3, 2014 this sequence version replaced NC_000019.9.
+            Assembly Name: GRCh38.p14 Primary Assembly
+            The DNA sequence is composed of genomic sequence, primarily
+            finished clones that were sequenced as part of the Human Genome
+            Project. PCR products and WGS shotgun sequence have been added
+            where necessary to fill gaps or correct errors. All such additions
+            are manually curated by GRC staff. For more information see:
+            https://genomereference.org.
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI RefSeq
+            Annotation Status           :: Updated annotation
+            Annotation Name             :: GCF_000001405.40-RS_2026_11
+            Annotation Pipeline         :: NCBI Eukaryotic Genome Annotation
+                                           Pipeline (EGAP)
+            Annotation Software Version :: 10.6
+            Annotation Method           :: Best-placed RefSeq; Gnomon;
+                                           RefSeqFE; cmsearch; tRNAscan-SE
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            Annotation Date             :: 11/07/2026
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..11386
+                     /organism="Homo sapiens"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:9606"
+                     /chromosome="19"
+     gene            complement(<1..2342)
+                     /gene="LOC105372261"
+                     /note="uncharacterized LOC105372261; Derived by automated
+                     computational analysis using gene prediction method:
+                     Gnomon."
+                     /db_xref="GeneID:105372261"
+     ncRNA           complement(join(<220..540,1728..2342))
+                     /ncRNA_class="lncRNA"
+                     /gene="LOC105372261"
+                     /product="uncharacterized LOC105372261, transcript variant
+                     X2"
+                     /experiment="COORDINATES: polyA evidence [ECO:0006239]"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Gnomon. Supporting evidence
+                     includes similarity to: 100% coverage of the annotated
+                     genomic feature by RNAseq alignments, including 1 sample
+                     with support for all annotated introns"
+                     /transcript_id="XR_936294.3"
+                     /db_xref="GeneID:105372261"
+     ncRNA           complement(join(<220..540,1728..2342))
+                     /ncRNA_class="lncRNA"
+                     /gene="LOC105372261"
+                     /product="uncharacterized LOC105372261, transcript variant
+                     X1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Gnomon. Supporting evidence
+                     includes similarity to: 100% coverage of the annotated
+                     genomic feature by RNAseq alignments, including 4 samples
+                     with support for all annotated introns"
+                     /transcript_id="XR_936293.3"
+                     /db_xref="GeneID:105372261"
+     gene            2..>11386
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="mucolipin TRP cation channel 1; Derived by
+                     automated computational analysis using gene prediction
+                     method: BestRefSeq."
+                     /db_xref="GeneID:57192"
+                     /db_xref="HGNC:HGNC:13356"
+                     /db_xref="MIM:605248"
+     mRNA            join(2..159,2339..2544,3817..3984,4139..4304,4898..5006,
+                     5242..5338,5536..5635,5975..6081,6199..6348,6479..6580,
+                     6968..7090,7664..7879,10901..11031,11137..>11386)
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /product="mucolipin TRP cation channel 1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: BestRefSeq."
+                     /transcript_id="NM_020533.3"
+                     /db_xref="Ensembl:ENST00000264079.11"
+                     /db_xref="GeneID:57192"
+                     /db_xref="HGNC:HGNC:13356"
+                     /db_xref="MIM:605248"
+     misc_feature    36..165
+                     /standard_name="ATAC-STARR-seq lymphoblastoid silent
+                     region 9986"
+                     /note="Region: biological region; Derived by automated
+                     computational analysis using gene prediction method:
+                     RefSeqFE."
+                     /db_xref="GeneID:130063376"
+     regulatory      36..165
+                     /regulatory_class="silencer"
+                     /experiment="EXISTENCE:reporter gene assay evidence
+                     [ECO:0000049][PMID:35858748]"
+                     /note="silent region_9986; Derived by automated
+                     computational analysis using gene prediction method:
+                     RefSeqFE."
+                     /function="represses an Ori minimal core promoter by
+                     ATAC-STARR-seq in GM12878 lymphoblastoid cells
+                     {active_cell/tissue: GM12878}"
+                     /db_xref="GeneID:130063376"
+     CDS             join(129..159,2339..2544,3817..3984,4139..4304,4898..5006,
+                     5242..5338,5536..5635,5975..6081,6199..6348,6479..6580,
+                     6968..7090,7664..7879,10901..11031,11137..11173)
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: BestRefSeq."
+                     /codon_start=1
+                     /product="mucolipin-1"
+                     /protein_id="NP_065394.1"
+                     /db_xref="CCDS:CCDS12180.1"
+                     /db_xref="Ensembl:ENSP00000264079.5"
+                     /db_xref="GeneID:57192"
+                     /db_xref="HGNC:HGNC:13356"
+                     /db_xref="MIM:605248"
+                     /translation="MTAPAGPRGSETERLLTPNPGYGTQAGPSPAPPTPPEEEDLRRR
+                     LKYFFMSPCDKFRAKGRKPCKLMLQVVKILVVTVQLILFGLSNQLAVTFREENTIAFR
+                     HLFLLGYSDGADDTFAAYTREQLYQAIFHAVDQYLALPDVSLGRYAYVRGGGDPWTNG
+                     SGLALCQRYYHRGHVDPANDTFDIDPMVVTDCIQVDPPERPPPPPSDDLTLLESSSSY
+                     KNLTLKFHKLVNVTIHFRLKTINLQSLINNEIPDCYTFSVLITFDNKAHSGRIPISLE
+                     TQAHIQECKHPSVFQHGDNSFRLLFDVVVILTCSLSFLLCARSLLRGFLLQNEFVGFM
+                     WRQRGRVISLWERLEFVNGWYILLVTSDVLTISGTIMKIGIEAKNLASYDVCSILLGT
+                     STLLVWVGVIRYLTFFHNYNILIATLRVALPSVMRFCCCVAVIYLGYCFCGWIVLGPY
+                     HVKFRSLSMVSECLFSLINGDDMFVTFAAMQAQQGRSSLVWLFSQLYLYSFISLFIYM
+                     VLSLFIALITGAYDTIKHPGGAGAEESELQAYIAQCQDSPTSGKFRRGSGSACSLLCC
+                     CGRDPSEEHSLLVN"
+     misc_feature    join(129..159,2339..2421)
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     Region: Disordered. /evidence=ECO:0000256|SAM:MobiDB-lite"
+     misc_feature    156..158
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q99J21; propagated from
+                     UniProtKB/Swiss-Prot (Q9GZU1.1); phosphorylation site"
+     misc_feature    join(159,2339..2355)
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     Region: Dileucine motif, mediates targeting to lysosomes.
+                     /evidence=ECO:0000269|PubMed:16497227"
+     misc_feature    2431..2493
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     Region: Interaction with phosphoinositides.
+                     /evidence=ECO:0000269|PubMed:22733759"
+     misc_feature    join(2503..2544,3817..3837)
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     transmembrane region"
+     misc_feature    3898..3942
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     Region: Extracellular/lumenal pore loop.
+                     /evidence=ECO:0000305|PubMed:28112729"
+     misc_feature    5249..5251
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:19159218; propagated from
+                     UniProtKB/Swiss-Prot (Q9GZU1.1); glycosylation site"
+     misc_feature    5992..6060
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     transmembrane region"
+     misc_feature    6265..6327
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     transmembrane region"
+     misc_feature    6491..6559
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     transmembrane region"
+     misc_feature    7013..7075
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     transmembrane region"
+     misc_feature    7709..7726
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     Region: Selectivity filter.
+                     /evidence=ECO:0000305|PubMed:29019983"
+     misc_feature    7778..7843
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     transmembrane region"
+     misc_feature    10994..10996
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="Phosphoserine, by PAK.
+                     /evidence=ECO:0000269|PubMed:17988215; propagated from
+                     UniProtKB/Swiss-Prot (Q9GZU1.1); phosphorylation site"
+     misc_feature    11000..11002
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="Phosphoserine, by PAK.
+                     /evidence=ECO:0000269|PubMed:17988215; propagated from
+                     UniProtKB/Swiss-Prot (Q9GZU1.1); phosphorylation site"
+     misc_feature    11018..11026
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     Region: Required for palmitoylation and association with
+                     membranes. /evidence=ECO:0000269|PubMed:16497227"
+     misc_feature    11147..11164
+                     /gene="MCOLN1"
+                     /gene_synonym="LECD; MG-2; ML1; ML4; MLIV; MST080;
+                     MSTP080; TRP-ML1; TRPM-L1; TRPML1"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZU1.1);
+                     Region: Dileucine internalization motif, mediates AP2
+                     complex-dependent internalization.
+                     /evidence=ECO:0000269|PubMed:16497227"
+ORIGIN      
+        1 cacagatcag ctgatgccgg agggtttgaa gccgcgccgc gagggagcga ggtcgcagtg
+       61 acagcggcgg gcgatcggac ccaggctgcc ccgccgtacc cgcctgcgtc ccgcgctccc
+      121 gccccagcat gacagccccg gcgggtccgc gcggctcagg tgagggcgcg ggcggcaccg
+      181 tggggccccg aactcaggcg ggcgggctgt gtctcccacc tggggcggcg gagctcctag
+      241 tctctttttt tctaagctcc agcgctgact tttcacggtg gagaaaaggg cagacggctc
+      301 ctagaacttg ggcggcgggt gggcaccagc ctctccaatt cttcctcctg aacccaggct
+      361 ctgctgggtt cccaaactca ggcagggatc gcgccgggcc gccagcttct ccctctgggg
+      421 cggcgaggtt cctgggattc ccactgggag cctaggttcc gattgctcaa cttcgtctgg
+      481 aactcagaca gcgggcacca gcttctccaa cccgcacgtg agactcccag gcttcccctc
+      541 ctgattccag gggacaaatg ctcagcttcc ctaagctcaa gcctggagag ctggagggat
+      601 tgcccccagg cgattaactc agttttagct ttccaaaccg ctggaagcgc agccttctta
+      661 aattcgggct tctagccaat tctgatgcca cccctcctcg gggaggctgg aggaagaccc
+      721 cttgtgttag cttccccttc tggagctagc tggggacccc tacctgatag atgtcccggt
+      781 gtcccagcta gtagggtctg gggtgggtta gctgtaatct cagctctgta agcgggccct
+      841 gccctctggc tttgtcgtaa acagccacag cagcatctca ttgcaaaggg aggggccggg
+      901 aacttgtccc tctctgcaag ggaggttctg acagtgcaca catttatcct gactgctttg
+      961 ctaggcagga ggccaggccc tagaaagcag cacggggcca ggccctagaa agcacatccc
+     1021 catgggggtg tgacagggac agttttgggc tactgtgact ggttttgact ccagcagttg
+     1081 ctgaaagctt agatctaacc attaggctgg aaaaaaataa acagtgatta gaacagcttg
+     1141 tgtttgctga agaggtcttt atctgctgtg tctcactgaa ttctcagagc agcttcagga
+     1201 tctcaacctc aaggctcagg gagagggtgg actttttttt tttttaataa actttttttt
+     1261 gttgcccagg ctgtagtgca gtggcataat cctagctcat tgtaacatcg aactcctggg
+     1321 ctcaagtgat cctcccaact cagcctcccg ggtagatggg gtcccagcta ctaactacgg
+     1381 gcatgagccg tcacacctga ctatttaaaa aaaatgtttt ttttttgtag acagggaggt
+     1441 ctcgctgtat tacctaggct ggatcctccc accttggcct cccaaagccg ttgggataac
+     1501 aggcatgagc cactgagccc agccaagggg tcgccttttt aaaatttcca ctcttcagat
+     1561 gaggagatgg aggctcaggg aggtacctgg agtcaaccta ctgtaaagtg gcaggtctgg
+     1621 gatttgatgc tagggctgca tgatttctag gagctggtgc ttttcaggga gataaaatga
+     1681 gtctttagcg aatgtgttcc attattatta cttatgttgt caattacctc ttctccaggt
+     1741 ccttggcttc tgagagtgtc agctgatggg ccaggttata atgaacccag aggtcatctt
+     1801 ttgggtattt gtccagacaa acctagaata caggctgagt tctatgctca tgtctggaag
+     1861 ctggagttgg gataagccca gcaggcttga acgcccagtg aaaagccagt gggagcagtt
+     1921 cattctctcc ccactgatca ataacgggaa cattgatgaa atgttctgac attcaccatg
+     1981 gaccagcccc tgtgatcaat gcttcataag catccagtcc ttagcgttcc catgagacat
+     2041 attattgccc catttcgcag atgaggaaac tgaggctcag agagctggtg agcaggaggg
+     2101 gcaggaatca gcccaggccc tgtacctccc aaacccaaac tcataacctc tgagcaggac
+     2161 gggtgcatag atacctacaa tgtcacaggt tttctggttt tctttagacc tctcagagct
+     2221 cttccttggc aggagcatgg ggacatgaag atagggcgtg tgctgccttc ctggttggag
+     2281 aaaggggaaa aggggagttg cccaggcctc accccagtgc cctctcctat tcccacagag
+     2341 accgagcggc ttctgacccc caaccccggg tatgggaccc aggcggggcc ttcaccggcc
+     2401 cctccgacac ccccagaaga ggaagacctt cgccgtcgtc tcaaatactt tttcatgagt
+     2461 ccctgcgaca agtttcgagc caagggccgc aagccctgca agctgatgct gcaagtggtc
+     2521 aagatcctgg tggtcacggt gcaggtgagg ccagccaagc aggggcccca gctgaaggcc
+     2581 acctgtggct gctgtgctcc ttgaagagag tcttaaagca gcactttgga aggccgaggc
+     2641 cggtggatcg cttgaggctg ggagttcaag accagtctgg ccagcatggt gaaaccccat
+     2701 ctctactaaa aatacaaaaa aattagccgt gcgtggtggc gggtgcctgt aatcccagct
+     2761 acttggcagg ctgaggcagg agaatcgctt gaattgggag gcggaggttg ccgtgagctg
+     2821 aaatcatgcc actgcactcc agcctgggca acagagcaag actgtctcaa aaaaaaaaag
+     2881 aagccgactc tgaggctcag agaggttagg agacttgccc aaagtcacac agcaatagaa
+     2941 cattgggagc tgggatttga acccaggcag tctgacacca tgttgaccca atggctgcac
+     3001 agatagttct ccctccccca tgccagaccc tgtgctgggc tctgggaacc ccaagatgaa
+     3061 tcagacccag ccactgccct aagtgcttac ttcatgtttt gggctgactt tagcatgtca
+     3121 ccatgcctct aattttccct ctgaaaaggg acccaattgt ccaggcatgg tggctcatgc
+     3181 ctgtaatgcc agcactttgg gaggctgagt tgggtggatc atttgaggcc aggagtttga
+     3241 gaccagcctg gccaacattg caaaaccccg tctctactaa aaatacaaaa attagctggg
+     3301 tttggtggca ggtacctgta actcagctac tcaggaggct gagacaggag aattgcttga
+     3361 acccaggggg tggaggttgt agtgagctga gatcatacca tggcactcca acttgggcaa
+     3421 cagagtgaga ctctgtctca aaaaagaaaa gaaaagggac ccagtcatgg tacttaccct
+     3481 gaaagtttgg gtttaacaca gaatcggaca tccagtaaac atttaatgaa cgttagtccc
+     3541 tgcagtgaga tagatgagtc cccaccctgt gttgtacggg ggaggacaca gtggtgggcg
+     3601 tggcatggag cttatgccag gaggtggggt gaaattaatc aaagcaaaga aatgcacaag
+     3661 tgaaatccgt gtttgtggcc caagttagca gggccctgcc ccaccccagt ggacatctgc
+     3721 agggccctcc ctgtcctctt ccagggcctg tgccctgagg gagatacacc ccaaccccca
+     3781 tcctagccat gccaacctct actaccctct ccccagctca tcctgtttgg gctcagtaat
+     3841 cagctggctg tgacattccg ggaagagaac accatcgcct tccgacacct cttcctgctg
+     3901 ggctactcgg acggagcgga tgacaccttc gcagcctaca cgcgggagca gctgtaccag
+     3961 gccatcttcc atgctgtgga ccaggtgctg gtgggcgggc aggtgctggt gggcaggcag
+     4021 gtgcaggtgg gcgggcaggt gcagttgggc gggcaggtgc tggtgggcgg gcaggtgcag
+     4081 gtgggtgggc tgcagagagc gggccggact cacaggccct ccccttctct gcccacagta
+     4141 cctggcgttg cctgacgtgt cactgggccg gtatgcgtat gtccgtggtg ggggtgaccc
+     4201 ttggaccaat ggctcagggc ttgctctctg ccagcggtac taccaccgag gccacgtgga
+     4261 cccggccaac gacacatttg acattgatcc gatggtggtt actggtgagt gggcaggacg
+     4321 aggcttcact gttgggagcc tgagctgctg ggattaaaat caacagctgt ggctgggcac
+     4381 ggtggctcac gcctataata ccagcacttt gggaggctga ggaggaagga ttgcttgagg
+     4441 ccagaagttt gagaccagcc tgggccacgt aggaagacct tgtctctacg cacaaacaaa
+     4501 ttagctgggc gtggtggcgt gcccctgtgg tcccagctac tcaggaggct gaggcaggag
+     4561 gatcgcttga gtccgggagg ttgaggctgc agtaagctat gaccacgctg ctgcactcca
+     4621 ccctgggtga cagagtgaga ccctgtctca aaaaaaaaaa aaaaaaaaaa aaacaagtat
+     4681 gcttagtgtg agtgtgactc ttgccacgta gaaagcacca gatgttatat tttaatatgg
+     4741 ctcattcagt aaaacatccg caggcccaga gagtgccagg cctgtaggaa tgacccaacc
+     4801 ctggggaagc acagggaaga aggccactgg ggactctggg gagaccagcc tggcctcccc
+     4861 ggccccctga ggcccttccc tgactccctg tccttagact gcatccaggt ggatcccccc
+     4921 gagcggcccc ctccgccccc cagcgacgat ctcaccctct tggaaagcag ctccagttac
+     4981 aagaacctca cgctcaaatt ccacaagtac tgcctgctca ctcgaggggg gcccagggtg
+     5041 ggggaggcag cacactaggc actctcaccc cagcaactac ttccctaagg tggggacagg
+     5101 gcccccccgc ccgcgctggt gcctgctggg tgagcacttc ccctgccagc tgcagagtca
+     5161 gcacgtggca ggggacgctg gcacttgggg ccggaaggga cccgaagacg cccctgaccc
+     5221 tcacccgagc ctcctgccta ggctggtcaa tgtcaccatc cacttccggc tgaagaccat
+     5281 taacctccag agcctcatca ataatgagat cccggactgc tataccttca gcgtcctggt
+     5341 gaggcccccc gggaacccac agggctcctg agttccaggg cagggacctg gtcagggagt
+     5401 gtcttgggag cactggccaa gggcaagcgt gcgggtgatg agggagggag cccggggtct
+     5461 gtcaggccac ctgtcatgtg gaccttgggg cttggggctg ccaaggttta ctctgccccc
+     5521 aactggcccc cacagatcac gtttgacaac aaagcacaca gtgggcggat ccccatcagc
+     5581 ctggagaccc aggcccacat ccaggagtgt aagcacccca gtgtcttcca gcacggtgag
+     5641 cccctgagcc ccagaccagc actgaccagg ggccctggcc tgtcctggga ttccccaagc
+     5701 cccagatcag cgctgcctgg gggccgtgac ctccccagga atccgctgag cctcagatca
+     5761 gcacagacca gggaccccgt cctgtgctga gatcccccaa gccccagacc agcactgacc
+     5821 ggggttcttg actcacccca agcaagccct gagcccactg accaaccaaa accagccgtg
+     5881 cagcccccta ggtctccagc ctggcctggc accaatgcta gcctcccaag gctccatgcc
+     5941 atccttggcc ctacccgctc tgccctcccc gcaggagaca acagcttccg gctcctgttt
+     6001 gacgtggtgg tcatcctcac ctgctccctg tccttcctcc tctgcgcccg ctcactcctt
+     6061 cgaggcttcc tgctgcagaa cgtgaggctt ctgcgtcatg tgtgctggtg tcctccccgc
+     6121 ctggccctgg ggcgataaaa gccagggctt tgagggtcct gtgcctggtc aggccctcac
+     6181 cccgcctgcc ttctgcagga gtttgtgggg ttcatgtggc ggcagcgggg acgggtcatc
+     6241 agcctgtggg agcggctgga atttgtcaat ggctggtaca tcctgctcgt caccagcgat
+     6301 gtgctcacca tctcgggcac catcatgaag atcggcatcg aggccaaggt gcgtcctgcc
+     6361 aacaccctgg gccccaggtc ccatccctgc tgtcagtgcc tatccggggc catatcctcc
+     6421 cccaggcccc ccaaaggaag ggctgggcca gataggttga cgcagctccc acccgcagaa
+     6481 cttggcgagc tacgacgtct gcagcatcct cctgggcacc tcgacgctgc tggtgtgggt
+     6541 gggcgtgatc cgctacctga ccttcttcca caactacaat gtgagttttg cacatgcagc
+     6601 tgggccttcc acatggttac tccacaccct ccaaataaat ccctacacac gcagccctca
+     6661 ccagccccgg ccaatggccc cttgcaagcc tcctcctcct acctgcccac accagatata
+     6721 tctgtcactg cacctgcgcg gggccccggg agcctgctcc tttgtgccca cccagctgag
+     6781 tctagccgtg cgttgccctc ggaccccctc agacgtggcc acgccccctc taggcaccca
+     6841 ctggctccca tgaccacacc ggctgtgccc tcggcaaggc cccgcccctc ccacccccat
+     6901 ctgggtgccc acagctgacc tgagttgtgg ccacaccctc aacgaggctc cctctgcccc
+     6961 aacccagatc ctcatcgcca cactgcgggt ggccctgccc agcgtcatgc gcttctgctg
+     7021 ctgcgtggct gtcatctacc tgggctactg cttctgtggc tggatcgtgc tggggcccta
+     7081 tcatgtgaag gtacatctaa cccctgatgt ccctgacatt gaccctgtga ccttgtcatt
+     7141 gacactgtga cccccagatg accccttggt gactgctggg agtctgtcca ctgtcccctg
+     7201 tggtccttgg tgaccctgac actgaccctg tgccattatt gttgtcacag ttgttgatga
+     7261 ccctatttcg acctgaatta ctcccctcct gctctatcta cccagaccct aggtcggccc
+     7321 tgtggccctg tcattgaccc gtggtcccgg ccattcacat gggaccccag cctgggacct
+     7381 ggccattcac atagtgaccc cagcctggga cccggccatt cacgtgggac cccagcctgg
+     7441 gtcccggcca ttcacgtggg accccagcct gggacccggc cattcacagg ggccctagcc
+     7501 tggaacccga ccattcacat ggtgaccgca gcccgggacc cggccattca tgtggggccc
+     7561 cagccaccag ctcctagcca tttgcatggg accccagcct gaccccagcc cccggttcct
+     7621 ggccatgcct tggctccctc tgaccccgcc gcccctctgg cagttccgct cactctccat
+     7681 ggtgtctgag tgcctgttct cgctcatcaa tggggacgac atgtttgtga cgttcgccgc
+     7741 catgcaggcg cagcagggcc gcagcagcct ggtgtggctc ttctcccagc tctaccttta
+     7801 ctccttcatc agcctcttca tctacatggt gctcagcctc ttcatcgcgc tcatcaccgg
+     7861 cgcctacgac accatcaagg tcagccgcat gcacccagcc ctgagctcgg gctctgggtg
+     7921 ccctggagtc tgccatgagg gggtcttggg gacaccgcag ggtgaacaga gaagacccag
+     7981 gagagaatat gggagactct atgaaaccaa aaagagggtg gttcagaact ggggggcgca
+     8041 gggggatgtc aaggtgggct tgggccagga gggggcctga gtcagtcttt gccaacaggg
+     8101 caaccgagtc atagagttta tttatttatt tgtttatttg agacggagtc ttgctctgtc
+     8161 acccagggtg gagtgcagtg gtgcgatctt gactcactgc aacctccacc tcccgggttc
+     8221 aagcaattct gtctcagcct cctgagtagc tgggactaca ggcacacgcc accacgtcca
+     8281 gctaattttt gtatttttag tagagatggc atttcaccgc attggtcagg ctggtctcaa
+     8341 actcctggcc tcaggagatc tactgccttg gcctcccaaa gtgttgggat tacaggcgtg
+     8401 agccaccacg cccggcctat tttattttat tattaaagta ttgttcttta ttttattaga
+     8461 gacaagggtc tcactgtgtt acccaggctg gtttcaaact cctgaggtca agtgatcctc
+     8521 ccactttggc ctcccaaagt gctgggatta caggcgtaag ccaccacacc cagcctatta
+     8581 ttattatttt ttttttgaaa tggaatctta ccctgtggcc caggctggag tgcaatggca
+     8641 tgatctcggc tcactgcaac ctccaccttc tgagttgaag cgatccttgt gcctcagcct
+     8701 cctgagtagc tgggattact tgcacgtgcc accacacctg gctaattttt gtatttttac
+     8761 tagagatggg gtttcaccac gttggccagg ctggtctcga actcctgacc tcaggtgatc
+     8821 cacctgcctt ggcctcccaa ggtgctggga tttcaggcat gagccactga acccagctaa
+     8881 gtcatacagt ttcaatgacc ttgtcattga ccctgggacg ttgccattaa catggtgatc
+     8941 ctcagctggc cccattccta tggcggacct ctaaaaaccc aaccctgacc ccagccccca
+     9001 gccatgcccc cgactccctc tgaccctgcc caaggttagc ttctttattt atttattttt
+     9061 tttgagacgg agtctcgctg tgtcacccag gctggagtgc agtggtgcaa tctcggctca
+     9121 ctgcaacctc tgcctcccgg gttcaagcga ttctcctgcc tcagcctact gagtagctgg
+     9181 gattataggc acacgccacc atgcctggct aatttttgta tttttagtag agatggggtt
+     9241 tcaccatgtt gaccaggctg gtctcaaact cctgaccttg tgatccgccc acctcaggct
+     9301 cccaaagtgc tgggattacg ggcgtgagcc actgtgcccg gcccaggtta gcttctgagc
+     9361 agtaaaactg ggctcaaccc agggctgtct gattccagaa gccgtgctcc taacccctct
+     9421 gtcctcagtt tagtagggtg gctgggaaca gtggtttccc tgcaagctgc aagggtcagg
+     9481 ggacagagca ggatgcggaa gtggcaggta gataggattc tttcagcaga tatatctaag
+     9541 ggccaagatc tgtgctgggt tctgggcatg gaggaaaatc aggtgtgcat gatccgtcca
+     9601 aggcctgtgg gcaaggatgg cacaggaaca gacatcccat gaccaatgac ctacttgtaa
+     9661 caggtatgaa ggaagagtgg aaggttgcag agggacccct gctttagatt ggtatgacag
+     9721 gagatccagg agagcttcta gaatgttcta tccatcacta gtctctagcc ctatgcagct
+     9781 atttaaattt tgattttaat tccggctggg cacggtgact cacgcctgta atcccagccc
+     9841 tttgggaggc cgaggggggg tgggggtgga tcacctgagg ttaggagttc gagaccagcc
+     9901 tggccaacat ggcaaaaccc catctctact aaaaatacaa aaaattagcg gacgtggtgg
+     9961 caggcacctg taatcccagc tactccggag gctgaggcag tagaattgct tgaacctggg
+    10021 acgtagaggt tgcagtgagc cgagatcaag ccactgcact ccaacgtggg cgagagaccg
+    10081 agactctgct tcaaagacaa aacaacaatt ttttaaaaat tttaattcaa atgaagtaca
+    10141 attgcaaatt tagcctctga cttgcaccat cctgtatcca gtgctcaaaa gccagtgtgg
+    10201 ctggtggctg ccatattgga cagcatagat attgaatact tccatcgcct ctagactgaa
+    10261 gagatgggag cccaggggca gtgcaccgag gggaaggaat agctaaagca aaggtctagt
+    10321 agcctgaaaa aacttggaga aaagatggcc cctccatgag gccgagtgag aggaaggaag
+    10381 ccttggctgg gaccctgcca catccaatgt caccggcaga tgggtacacc cccttttccc
+    10441 catgcatgga ttcagctgtc ccacagacac attgactcag gcccttggaa ctacttcctg
+    10501 tcttgcctta gcacgtagac atcacacaca tgcatccact caggtgggca gtctcaggcc
+    10561 ctgctcccac tgctgtgctc agcgtgcatc cagctcactc aatagatggt ttctgagcat
+    10621 cgaggtcatg tcagccctgg ctctaggtct gtaggtgctg gacctacagc agaaggcaaa
+    10681 gacacagact ggcaaagaca cagcttgtat ccaggttcag gggtcaggga aggtccctct
+    10741 gtgcaagcaa actgtggaac aacgggtgga gcaggcccag caagtgcaaa ggcccggagg
+    10801 tgggaagcga tgcagatatg gctggagggg agggcggact tcaagggcct tggaggttgg
+    10861 gagccacttt caggctgagc ctcccggctt ctctccccag catcccggcg gcgcaggcgc
+    10921 agaggagagc gagctgcagg cctacatcgc acagtgccag gacagcccca cctccggcaa
+    10981 gttccgccgc gggagcggct cggcctgcag ccttctctgc tgctgcggaa ggttcgagtc
+    11041 ccgggtctgg cacattcaga ttggaggtta gggaatgggg aaaggggagc gagccagaga
+    11101 aaactgacgc ccctcttccc tgcttccttc ctccagggac ccctcggagg agcattcgct
+    11161 gctggtgaat tgattcgacc tgactgccgt tggaccgtag gccctggact gcagagaccc
+    11221 ccgcccccga ccccgcttat ttatttgtag ggtttgcttt taaggatcgg ctccctgtcg
+    11281 cgcccgagga gggcctggac ctttcgtgtc ggacccttgg gggcggggag actgggtggg
+    11341 gagggtgttg aataaaaggg aaaataaatg tgtcgttttc attttt
+//
+

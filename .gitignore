@@ -22,3 +22,5 @@ docs/备份/
 __pycache__/
 tools/
 .sglock/
+报告/submission.tex
+报告/submission.pdf
