@@ -1,23 +1,38 @@
-% Expected outcomes and falsification criteria; no experimental results.
-\subsection{Localization, Mechanism and Function: Decision Matrix}
-The following are directional expectations and decision rules for each module. The sequence-verified construct is the entry gate for every cell assay.
+\subsection{Predicted Cell Outcomes and Decision Rules}
+The sequence-verified construct is the entry gate for every cell assay. WT TFEB--EGFP is expected to be mainly cytoplasmic in fed and vehicle-treated HeLa cells, to become mainly nuclear within 60 min of amino-acid withdrawal or Torin1 (day-level N/C increase of at least $\log_2 1.5$), and to return toward fed values after refeeding~\cite{Settembre2012,RoczniakFerguson2012}. Torin1 should raise \textit{MCOLN1}, \textit{LAMP1} and \textit{CTSD} in a TFEB-dependent manner, so that TFEB siRNAs reduce the induction and WT rescue restores at least half of the loss. Table~\ref{tab:decision} gives the expected pattern for each module and the check that follows an alternative result.
 
-\small
-\begin{longtable}{L{0.20\textwidth}L{0.34\textwidth}L{0.38\textwidth}}
-\caption{How outcomes would support, limit or challenge the proposed explanation.}\\
-\toprule Test & Supporting pattern & Alternative result and next check \\
-\midrule\endfirsthead
-\toprule Test & Supporting pattern & Alternative result and next check \\
-\midrule\endhead
-\bottomrule\endfoot
-WT response & Higher N/C after amino-acid withdrawal or Torin1; lower N/C after refeeding than continued starvation & No change: inspect treatment engagement, viability, protein integrity and segmentation before concluding the reporter is unresponsive. \\
-Endogenous agreement & Endogenous IF and clean fractionation show the same directional response as the reporter & Reporter-only response: test abundance dependence and label effects; restrict the finding to the reporter. \\
-S211 contribution & S211A changes baseline distribution and reduces 14-3-3 association relative to matched WT & S211A still responds to Torin1: compatible with multisite regulation. Verify expression and exact sequence if unchanged. \\
-S142 / combined sites & S142A changes recovery relative to WT; double mutant differs from relevant single mutants & No additional double-mutant effect: check dynamic-range ceilings against the leptomycin B arm and starting N/C; redundancy requires a separate test. \\
-mTOR-complex involvement & Independent RPTOR siRNAs reproduce the response with target/pathway engagement; competent RICTOR perturbation differs & Both perturbations act, or RICTOR depletion fails: the attribution is shared between complexes. Resolve cross-talk, toxicity and RNAi specificity. \\
-TFEB-dependent output & Both TFEB siRNAs reduce target-gene responses; WT restores them at controlled expression & Failure of rescue: verify transgene abundance/resistance; residual induction: assess incomplete depletion and TFE3/parallel pathways. \\
-Turnover & Stimulus increases the paired inhibitor-dependent LC3-II increment; loss/rescue alters the TFEB-linked component & High LC3-II without additional inhibitor accumulation points to blocked clearance. Check blockade efficacy, viability and an orthogonal assay. \\
-\end{longtable}
-\normalsize
+\begin{table*}[!t]\centering\small
+\caption{Expected pattern and alternative result for each module.}\label{tab:decision}
+\begin{tabular}{L{0.17\textwidth}L{0.35\textwidth}L{0.40\textwidth}}
+\toprule Test & Expected pattern & Alternative result and next check \\
+\midrule
+WT response & Higher N/C after amino-acid withdrawal or Torin1; lower N/C after refeeding than continued starvation & No change: check treatment engagement, viability, protein integrity and segmentation. \\
+Endogenous agreement & Endogenous IF and fractionation show the same direction as the reporter & Reporter-only response: test abundance dependence and label effects. \\
+S211 contribution & S211A has a higher baseline N/C and lower 14-3-3 association than WT, and a reduced but nonzero response to Torin1 & S211A responds like WT, or is nuclear without any Torin1 response: verify expression and sequence; further sites such as S122 account for the residual response. \\
+S142 / combined sites & S142A clears more slowly after refeeding than WT; the double mutant differs from each single mutant & No added double-mutant effect: compare with each genotype's leptomycin B ceiling and starting N/C. \\
+mTOR complex & RPTOR siRNAs reproduce the response with verified engagement; RICTOR depletion differs & Both act, or RICTOR depletion fails: attribution is shared; check cross-talk and toxicity. \\
+TFEB-dependent output & Both TFEB siRNAs reduce target-gene induction; WT restores it at controlled expression & Failed rescue: check transgene abundance and resistance. Residual induction: incomplete depletion or TFE3/parallel pathways. \\
+Turnover & Torin1 raises the inhibitor-dependent LC3-II increment; TFEB siRNAs reduce it partly (a TFEB-independent part remains) and WT rescue restores the reduction & High LC3-II without added inhibitor accumulation indicates blocked clearance; check blockade efficacy and use an orthogonal assay. \\
+\bottomrule
+\end{tabular}
+\end{table*}
 
-Localization is concluded when independent-day effects reproduce and agree with the protein and imaging quality controls. A TFEB contribution to target-gene RNA responses is concluded from the loss-and-rescue comparison, and transcription rate from the nascent-RNA assay. Increased operational autophagic turnover is concluded from the paired-inhibitor result. Kinase--substrate chemistry, exclusive TFEB mediation and responses outside the tested HeLa conditions are addressed by the dedicated modules and the second-cell-system confirmation described in the Discussion.
+\subsection{Predicted Extension Outcomes}
+The two literature models and an architecture artifact predict distinguishable patterns for 3A (Table~\ref{tab:research-decisions}). Equal effects under both drugs cancel in $C$, so $A_M$ and $A_T$ are always inspected separately.
+
+\begin{table*}[!t]\centering\small
+\caption{Possible extension outcomes and the interpretation or follow-up each one prompts.}\label{tab:research-decisions}
+\begin{tabularx}{\textwidth}{L{0.36\textwidth}Y}
+\toprule Observed pattern & Interpretation and resolving step \\
+\midrule
+3A lowers drug-induced \textit{MCOLN1} in both architectures ($A_s=0$) & Consistent with activation by cluster phosphorylation (Paquette et al.); R03--R04 test the AMPK/Akt route and the phosphosite. \\
+3A retains or exceeds WT induction in both architectures; MK-8722 response lost after AMPK depletion, Torin1 response retained & Consistent with the Negoita et al.\ model; R04 tests dephosphorylation directly. \\
+3A defect only with EGFP ($A_s\neq0$) & Fusion-architecture dependence; R06 assigns it to the linker or to EGFP, and the transgene RNA and expression checks exclude delivery artifacts. \\
+3T resembles WT while 3A differs & Side-chain chemistry contributes; 3T phosphorylation is measured to separate hydroxyl retention from phosphorylation. \\
+Different effects under Torin1 and MK-8722 ($C\neq0$) & Stimulus dependence after verified engagement; R03 identifies the route and R04 direct modification. \\
+Mature RNA differs, nascent RNA does not & RNA stability or processing contributes; stability studies follow. \\
+Nuclear exposure or abundance also differs & The total effect stands; matched-exposure analyses assess intrinsic transactivation. \\
+No interaction with wide intervals & The interval gives the precision reached; component effects are inspected. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
