@@ -79,7 +79,7 @@ def main():
     payload = {
         "status": "ready", "stage": "research-v3 report", "design_version": "B-v1 plus controls-v2 and research-v3",
         "ready_at": datetime.now(ZoneInfo("America/New_York")).isoformat(),
-        "scope": "Controlled replication plus C-terminal research extension, ten native SnapGene maps and ten main figures; historical P9 acceptance applies only to B-v1",
+        "scope": "Controlled replication plus C-terminal research extension, ten native SnapGene maps (two shown in the report after the 2026-12-11 shortening) and five main figures, plus the 2026-12-05 additions (Q5 mutagenesis primers, qPCR primers, siRNA targets, CLEAR-reporter oligonucleotides, R07/R08, materials table); historical P9 acceptance applies only to B-v1",
         "inputs": {sequence["path"]: sequence["sha256"], methods["path"]: methods["sha256"]},
         "files": files,
         "validation": {
@@ -93,9 +93,9 @@ def main():
             "actual_finalize_command": shlex.join([sys.executable, str(__file__)]),
         },
         "necessary_A_changes": ["Construct and empty-vector identity", "Calculated fusion mass and WB interpretation", "Matched nutrient/vehicle controls", "Localization interpretation and limits", "C-terminal genotype-tag-stimulus comparison and conditional follow-ups", "Honest planned contributions and AI declaration"],
-        "remaining_independent_A": ["Exact siRNA targets/qPCR oligos and pilot-validated reagent/dose settings", "Authors' actual contributions, identity and submission confirmation"],
+        "remaining_independent_A": ["Bench validation of every designed oligonucleotide and plasmid, and pilot-validated reagent/dose settings", "Authors' actual contributions, identity and submission confirmation"],
         "unresolved_report_issues": [], "user_decisions_required_for_B_report": [],
-        "limitations": ["No wet-lab data or measured sequencing coverage", "Not the final complete course submission", "No author review or individual contribution is certified", "Historical B-v1 P9 does not constitute independent acceptance of this expansion; new work is locally reviewed", "Ignored build intermediates and page rasters remain local evidence; regenerate for a new PDF"],
+        "limitations": ["No wet-lab data or measured sequencing coverage", "All mutagenesis, qPCR, siRNA and reporter oligonucleotides are in-silico designs; BLAST screened only against human RefSeq RNA", "Not the final complete course submission", "No author review or individual contribution is certified", "Historical B-v1 P9 does not constitute independent acceptance of this expansion; new work is locally reviewed", "Ignored build intermediates and page rasters remain local evidence; regenerate for a new PDF"],
     }
     for relative, expected in files.items():
         assert sha256(ROOT / relative) == expected, relative
