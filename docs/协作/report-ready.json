@@ -2,7 +2,7 @@
   "status": "ready",
   "stage": "research-v3 report",
   "design_version": "B-v1 plus controls-v2 and research-v3",
-  "ready_at": "2026-12-11T11:24:07.603869-05:00",
+  "ready_at": "2026-12-11T11:33:58.447944-05:00",
   "scope": "Controlled replication plus C-terminal research extension, ten native SnapGene maps (two shown in the report after the 2026-12-11 shortening) and five main figures, plus the 2026-12-05 additions (Q5 mutagenesis primers, qPCR primers, siRNA targets, CLEAR-reporter oligonucleotides, R07/R08, materials table); historical P9 acceptance applies only to B-v1",
   "inputs": {
     "docs/协作/sequence-ready.json": "a4e279688d8179a91ff5dfe7d6e1e1df7df06915d95f14dc3e9633ba08ac9cde",
@@ -42,7 +42,7 @@
     "scripts/B-figures/figure_layouts.py": "7b84eb96f87eef07e9286c71ee8ac89b4f09ff052db28eb0b92ca68a0f27365d",
     "scripts/B-figures/finalize_report.py": "f98c53a2cb4078c49bc181631108bf0696825514ff8f311763fd8664cfa7e693",
     "scripts/B-figures/handoff.py": "23360abef2285abfa531f5817fd39cae15c24cc6a7c8270849f8231e383b56a6",
-    "scripts/B-figures/make_twocolumn_trial.py": "f52934ee23a690b7b0db02eae44acf2814d394e62e576be0ae8a8d977e7f8cd1",
+    "scripts/B-figures/make_twocolumn_trial.py": "da7639f383e3e96836b19e8d9a72b11cfd34dd4e9edaab33437f110dee0d5362",
     "scripts/B-figures/prepare_snapgene_maps.py": "063c27d418fff1dbdd00ca0a8697898dff29442e63895127c5ca13ba700a2ef1",
     "scripts/B-figures/publication_style.py": "1b1aaa144d0da17be4e3729fa2795c4358e2d44286871284126922cd0ca18234",
     "scripts/B-figures/render_accepted_map.py": "f3f2476a6369cb096e85347b8544d837965165d0e23a7da1f583dd6a82ac5ab8",
