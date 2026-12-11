@@ -1,0 +1,39 @@
+\section{Extension Methods}\label{sec:si-extension}
+\subsection{Expression, Drug and Localization Pilots}
+Bulk RNA averages over transfected and untransfected cells, and untagged TFEB has no fluorescent label, so the transfected fraction is measured in parallel wells by anti-TFEB IF for every construct. Transgene RNA (backbone--TFEB-junction and shared-CDS assays), endogenous RNA (3$'$-UTR assay) and protein are measured at baseline and 6 h; the transgene assays also amplify plasmid DNA, so RNA is DNase treated and every reaction has a no-RT control that must lie at least 5 Cq above the RT reaction.
+
+MK-8722 is piloted at 1, 3 and 10\,$\mu$M and Torin1 at 125/250/500 nM; the lowest tolerated dose with reproducible engagement is used. p-ACC/ACC, p-S6K/S6K, p-AKT(T308)/AKT, p-PRAS40(T246), p-TFEB(S211), TFEB abundance, cell counts and viability are measured under both drugs, and engagement is rechecked at 6 h. Torin1 also inhibits mTORC2 and Akt signaling, so the drug comparison tests stimulus dependence and pathway attribution comes from R03. Localization is monitored at 0, 30, 60, 120, 240 and 360 min in matched destructive samples, and RNA is collected at 6 h. N/C, nuclear concentration, integrated nuclear signal and nuclear size are recorded because N/C can be equal when nuclear amounts differ; the area under the sampled nuclear-signal curve summarizes population exposure. Nuclear exposure is a mediator, and all samples stay in the primary analysis.
+
+\subsection{Controls of Modules R02--R05}
+The 4-thiouridine experiment (R02) includes unlabeled-background, input-RNA and recovery-standard controls and a check that incorporation does not differ between treatments; intronic RT-qPCR is exploratory. The PRKAA1/PRKAA2 siRNA pairs (R03) run beside non-targeting, single-subunit, no-rescue and mock controls with matched total siRNA. ChIP--qPCR (R05) includes input, IgG, TFEB-depleted/no-rescue material, a negative region, a positive locus and matched cell equivalents.
+
+\subsection{Linker-Only Constructs (R06)}
+The two linker-only plasmids are made with the TFEB-linker-F/-R pair (reactions J09 and J10 of Table~\ref{tab:sdm-reactions}) and sequenced without S-F5 and S-R2, which bind inside EGFP. The three architectures are drawn in Figure~\ref{fig:architecture}.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.92\textwidth]{images/B/architecture-panel.pdf}
+\caption{Fusion architectures compared in R06. Untagged TFEB ends at residue 476 with its native stop; the linker-only construct adds the seven-residue GDPPVAT linker (coral) and a TAA stop 21 nt later; the EGFP fusion adds 239 residues of EGFP (cyan). Black blocks mark stop codons, and plasmid lengths and residue counts are read from the sequence files.}
+\label{fig:architecture}
+\end{figure}
+
+
+\subsection{CLEAR Reporter (R07)}
+\textbf{Constructs.} The array is cloned between the NheI and XhoI sites of pGL3-Promoter (Promega, GenBank U47298.2, \ReporterVectorBp{} bp), upstream of the SV40 promoter and the firefly \textit{luc+} ORF~\cite{pGL3Ref}. The copies are separated by the spacer \oligo{\ReporterSpacer{}}, and the array is \ReporterPayloadBp{} bp, giving pGL3P-4xCLEAR (\ReporterBp{} bp). The control pGL3P-4xCLEAR-mut replaces each CACGTG E-box core by ATAT (\oligo{GTCAATATAC}) at the same array length. The backbone differs from that of the published reporter, so the pilot gates below qualify this reporter in HeLa cells. pRL-TK (Renilla luciferase under the HSV-TK promoter, GenBank AF025846.2) is the co-transfected normalization control~\cite{pRLTKRef}.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Reporter oligonucleotides and screening primers, 5$'$ to 3$'$. Each pair anneals to leave a 5$'$ CTAG (NheI) and a 5$'$ TCGA (XhoI) overhang. RVprimer3 and GLprimer2 are the Promega sequencing primers annotated in U47298.2 ($T_m$ 58.0 and 60.0\,$^{\circ}$C).}\label{tab:reporter-oligos}
+\begin{tabular}{@{}L{0.24\linewidth}L{0.62\linewidth}r@{}}
+\toprule Oligonucleotide & Sequence & nt\\\midrule
+\input{sections/gen-reporter-oligos}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Cloning and acceptance.} The four oligonucleotides are phosphorylated with T4 polynucleotide kinase, annealed in pairs (cooling from $95\,^{\circ}$C to $25\,^{\circ}$C), diluted and ligated at 3:1 insert:vector to 50 ng of NheI-HF/XhoI-digested, gel-purified backbone; the two different cohesive ends prevent self-ligation. Transformants are selected on LB-ampicillin (100\,$\mu$g/mL). Ligation regenerates both sites, removes the 11-bp NheI--XhoI segment with its SmaI site, and leaves \textit{luc+} unchanged. Colony PCR with RVprimer3 and GLprimer2 gives \ReporterPCRempty{} bp for the empty vector and \ReporterPCRfour{} bp for the four-copy array; slipped annealing of the tandem repeat can give three- or five-copy inserts of \ReporterPCRthree{} and \ReporterPCRfive{} bp, which the screen rejects. Candidates are digested with SmaI, which no longer cuts insert-bearing plasmids, and sequenced in both directions; acceptance requires the exact array, both restored sites and unchanged flanks.
+
+\textbf{Assay.} HeLa cells in 24-well plates receive 100 ng reporter, 10 ng pRL-TK and the siRNA, TFEB plasmid and carrier combination of R02 at the frozen doses with matched total DNA. After 6 h of vehicle, Torin1 or MK-8722 (16 h as secondary time point), firefly and Renilla luminescence are read with the Dual-Luciferase Reporter Assay System (Promega E1910)~\cite{DualLuc} and expressed as log$_2$(firefly/Renilla) per well. The reporter arms and well counts are given in Section~\ref{sec:extension} (R07).
+
+
+\subsection{HEK293 Repeat (R08)}
+LKB1 and AMPK p-T172 are confirmed by immunoblot against HeLa. Dose, depletion, rescue abundance and pathway engagement are requalified with the R02 gates before the R08 factorial.
