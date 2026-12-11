@@ -1,0 +1,1267 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-12-05T12:09:19.607990+00:00",
+  "command": "python -I scripts/B-oligos/verify_oligos.py",
+  "scope": "Computational design and checks only: no oligo was synthesised or tested at the bench.",
+  "tools": {
+    "python": "3.12.15",
+    "primer3_py": "2.4.0",
+    "biopython": "1.88",
+    "blast": "BLASTN 2.18.0+",
+    "blast_siRNA": "BLASTN 2.18.0+"
+  },
+  "parameters": {
+    "salt": {
+      "mv_conc": 50.0,
+      "dv_conc": 1.5,
+      "dntp_conc": 0.6,
+      "dna_conc": 50.0
+    },
+    "tm_range": [
+      58.0,
+      62.0
+    ],
+    "gc_range": [
+      40.0,
+      60.0
+    ],
+    "amplicon": [
+      70,
+      150
+    ],
+    "blast_database": "refseq_rna, Homo sapiens[organism], word size 7, E 100, filter off, 200 hits",
+    "blast_results_parsed_utc": [
+      "2026-12-05T12:04:06.395849+00:00",
+      "2026-12-05T12:07:31.585410+00:00"
+    ],
+    "blast_submitted": "all BLAST requests were submitted to NCBI on 2026-12-05; the stored XML is the response"
+  },
+  "qpcr": [
+    {
+      "assay": "MCOLN1",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "junction_spanning_primer_gives_no_contiguous_genomic_site": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "junction_primers": {
+        "forward": [
+          18,
+          4
+        ],
+        "reverse": null
+      },
+      "junctions_in_amplicon": 1,
+      "blast_on_target_products": [
+        "NM_020533:96"
+      ]
+    },
+    {
+      "assay": "LAMP1",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "junction_spanning_primer_gives_no_contiguous_genomic_site": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "junction_primers": {
+        "forward": null,
+        "reverse": [
+          16,
+          4
+        ]
+      },
+      "junctions_in_amplicon": 1,
+      "blast_on_target_products": [
+        "NM_001445942:101",
+        "NM_005561:101",
+        "XM_011537494:101",
+        "XM_054374518:101"
+      ]
+    },
+    {
+      "assay": "CTSD",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "junction_spanning_primer_gives_no_contiguous_genomic_site": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "junction_primers": {
+        "forward": [
+          15,
+          5
+        ],
+        "reverse": null
+      },
+      "junctions_in_amplicon": 1,
+      "blast_on_target_products": [
+        "NM_001909:97"
+      ]
+    },
+    {
+      "assay": "SQSTM1",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "junction_spanning_primer_gives_no_contiguous_genomic_site": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "junction_primers": {
+        "forward": null,
+        "reverse": [
+          18,
+          6
+        ]
+      },
+      "junctions_in_amplicon": 1,
+      "blast_on_target_products": [
+        "NM_001142298:99",
+        "NM_001142299:99",
+        "NM_003900:99"
+      ]
+    },
+    {
+      "assay": "TFE3",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "junction_spanning_primer_gives_no_contiguous_genomic_site": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "junction_primers": {
+        "forward": [
+          11,
+          8
+        ],
+        "reverse": null
+      },
+      "junctions_in_amplicon": 1,
+      "blast_on_target_products": [
+        "NM_001282142:99",
+        "NM_006521:99",
+        "XM_024452432:99",
+        "XM_054327658:99",
+        "XR_007068199:99",
+        "XR_008485505:99"
+      ]
+    },
+    {
+      "assay": "RPLP0",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "junction_spanning_primer_gives_no_contiguous_genomic_site": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "junction_primers": {
+        "forward": null,
+        "reverse": [
+          14,
+          8
+        ]
+      },
+      "junctions_in_amplicon": 1,
+      "blast_on_target_products": [
+        "NM_001002:97",
+        "NM_053275:97"
+      ]
+    },
+    {
+      "assay": "HPRT1",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "genomic_product_matches_table_and_long": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "genomic_product_bp": 4899,
+      "junctions_in_amplicon": 1,
+      "blast_on_target_products": [
+        "NM_000194:100"
+      ]
+    },
+    {
+      "assay": "TBP",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "junction_spanning_primer_gives_no_contiguous_genomic_site": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "junction_primers": {
+        "forward": null,
+        "reverse": [
+          16,
+          7
+        ]
+      },
+      "junctions_in_amplicon": 1,
+      "blast_on_target_products": [
+        "NM_001172085:90",
+        "NM_003194:90"
+      ]
+    },
+    {
+      "assay": "RPTOR",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "junction_spanning_primer_gives_no_contiguous_genomic_site": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "junction_primers": {
+        "forward": null,
+        "reverse": [
+          11,
+          8
+        ]
+      },
+      "junctions_in_amplicon": 1,
+      "blast_on_target_products": [
+        "NM_001163034:99",
+        "NM_020761:99"
+      ]
+    },
+    {
+      "assay": "RICTOR",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "junction_spanning_primer_gives_no_contiguous_genomic_site": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "junction_primers": {
+        "forward": null,
+        "reverse": [
+          16,
+          6
+        ]
+      },
+      "junctions_in_amplicon": 1,
+      "blast_on_target_products": [
+        "NM_001285439:104",
+        "NM_001285440:104",
+        "NM_001438007:104",
+        "NM_001438049:104",
+        "NM_001438246:104",
+        "NM_001438247:104",
+        "NM_001438248:104",
+        "NM_001438249:104",
+        "NM_152756:104",
+        "XM_011514006:104",
+        "XM_047417068:104",
+        "XM_054352282:104",
+        "XM_054352285:104"
+      ]
+    },
+    {
+      "assay": "PRKAA1",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "junction_spanning_primer_gives_no_contiguous_genomic_site": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "junction_primers": {
+        "forward": [
+          17,
+          4
+        ],
+        "reverse": null
+      },
+      "junctions_in_amplicon": 1,
+      "blast_on_target_products": [
+        "NM_001355029:97",
+        "NM_001355034:97",
+        "NM_001355035:97",
+        "NM_001355036:97",
+        "NM_001355037:97",
+        "NM_006251:97",
+        "NM_206907:97"
+      ]
+    },
+    {
+      "assay": "PRKAA2",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "genomic_product_matches_table_and_long": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "genomic_product_bp": 1360,
+      "junctions_in_amplicon": 1,
+      "blast_on_target_products": [
+        "NM_006252:98",
+        "XM_017001693:98",
+        "XM_054337539:98"
+      ]
+    },
+    {
+      "assay": "TFEB-3UTR",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_inside_3utr": true,
+        "detected_in_all_five_variants_same_size": true,
+        "absent_from_every_construct": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "variant_products": {
+        "NM_007162.3": [
+          [
+            1808,
+            85
+          ]
+        ],
+        "NM_001167827": [
+          [
+            1606,
+            85
+          ]
+        ],
+        "NM_001271944": [
+          [
+            1787,
+            85
+          ]
+        ],
+        "NM_001271945": [
+          [
+            1617,
+            85
+          ]
+        ],
+        "NM_001271943": [
+          [
+            1532,
+            85
+          ]
+        ]
+      },
+      "construct_products": {
+        "设计/construct.gb": [],
+        "设计/controls-v2/pEGFP-N1-annotated.gb": [],
+        "设计/controls-v2/TFEB-WT-EGFP.gb": [],
+        "设计/controls-v2/TFEB-S142A-EGFP.gb": [],
+        "设计/controls-v2/TFEB-S211A-EGFP.gb": [],
+        "设计/controls-v2/TFEB-S142A-S211A-EGFP.gb": [],
+        "设计/research-v3/TFEB-3A-EGFP.gb": [],
+        "设计/research-v3/TFEB-3T-EGFP.gb": [],
+        "设计/research-v3/TFEB-WT-untagged.gb": [],
+        "设计/research-v3/TFEB-3A-untagged.gb": [],
+        "设计/research-v3/TFEB-3T-untagged.gb": [],
+        "设计/linker-v4/TFEB-WT-linker.gb": [],
+        "设计/linker-v4/TFEB-3A-linker.gb": []
+      },
+      "blast_on_target_products": [
+        "NM_001167827:85",
+        "NM_001271943:85",
+        "NM_001271944:85",
+        "NM_001271945:85",
+        "NM_007162:85",
+        "XM_005249411:85",
+        "XM_006715212:85",
+        "XM_047419361:85",
+        "XM_054356421:85",
+        "XM_054356422:85"
+      ]
+    },
+    {
+      "assay": "TFEB-CDS-shared",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "amplicon_crosses_exon_junction": true,
+        "junction_anchors_within_primer_blast_defaults": true,
+        "genomic_product_matches_table_and_long": true,
+        "detected_in_all_five_variants_same_size": true,
+        "detected_in_every_TFEB_construct_same_size": true,
+        "absent_from_EGFP_only_parental_vector": true,
+        "blast_expected_product_on_target_gene": true,
+        "blast_no_off_target_product": true
+      },
+      "genomic_product_bp": 1800,
+      "junctions_in_amplicon": 1,
+      "variant_products": {
+        "NM_007162.3": [
+          [
+            781,
+            98
+          ]
+        ],
+        "NM_001167827": [
+          [
+            579,
+            98
+          ]
+        ],
+        "NM_001271944": [
+          [
+            760,
+            98
+          ]
+        ],
+        "NM_001271945": [
+          [
+            590,
+            98
+          ]
+        ],
+        "NM_001271943": [
+          [
+            505,
+            98
+          ]
+        ]
+      },
+      "construct_products": {
+        "设计/construct.gb": [
+          [
+            1109,
+            98
+          ]
+        ],
+        "设计/controls-v2/pEGFP-N1-annotated.gb": [],
+        "设计/controls-v2/TFEB-WT-EGFP.gb": [
+          [
+            1109,
+            98
+          ]
+        ],
+        "设计/controls-v2/TFEB-S142A-EGFP.gb": [
+          [
+            1109,
+            98
+          ]
+        ],
+        "设计/controls-v2/TFEB-S211A-EGFP.gb": [
+          [
+            1109,
+            98
+          ]
+        ],
+        "设计/controls-v2/TFEB-S142A-S211A-EGFP.gb": [
+          [
+            1109,
+            98
+          ]
+        ],
+        "设计/research-v3/TFEB-3A-EGFP.gb": [
+          [
+            1109,
+            98
+          ]
+        ],
+        "设计/research-v3/TFEB-3T-EGFP.gb": [
+          [
+            1109,
+            98
+          ]
+        ],
+        "设计/research-v3/TFEB-WT-untagged.gb": [
+          [
+            1109,
+            98
+          ]
+        ],
+        "设计/research-v3/TFEB-3A-untagged.gb": [
+          [
+            1109,
+            98
+          ]
+        ],
+        "设计/research-v3/TFEB-3T-untagged.gb": [
+          [
+            1109,
+            98
+          ]
+        ],
+        "设计/linker-v4/TFEB-WT-linker.gb": [
+          [
+            1109,
+            98
+          ]
+        ],
+        "设计/linker-v4/TFEB-3A-linker.gb": [
+          [
+            1109,
+            98
+          ]
+        ]
+      },
+      "blast_on_target_products": [
+        "NM_001167827:98",
+        "NM_001271943:98",
+        "NM_001271944:98",
+        "NM_001271945:98",
+        "NM_007162:98",
+        "XM_005249411:98",
+        "XM_006715212:98",
+        "XM_047419361:98",
+        "XM_054356421:98",
+        "XM_054356422:98"
+      ]
+    },
+    {
+      "assay": "TFEB-junction",
+      "passed": true,
+      "checks": {
+        "exactly_one_product_on_template": true,
+        "amplicon_size_matches_table": true,
+        "positions_match_table": true,
+        "primers_bind_once_each_strand_set": true,
+        "forward_tm_in_range_and_matches": true,
+        "forward_gc_in_range_and_matches": true,
+        "forward_clamp_and_no_runs": true,
+        "forward_hairpin_tm_below_45": true,
+        "reverse_tm_in_range_and_matches": true,
+        "reverse_gc_in_range_and_matches": true,
+        "reverse_clamp_and_no_runs": true,
+        "reverse_hairpin_tm_below_45": true,
+        "pair_tm_difference_le_2": true,
+        "heterodimer_dg_above_minus8": true,
+        "absent_from_all_endogenous_variants": true,
+        "detected_in_every_TFEB_construct_same_size": true,
+        "absent_from_EGFP_only_parental_vector": true,
+        "blast_no_product_on_any_human_refseq_rna": true
+      },
+      "variant_products": {
+        "NM_007162.3": [],
+        "NM_001167827": [],
+        "NM_001271944": [],
+        "NM_001271945": [],
+        "NM_001271943": []
+      },
+      "construct_products": {
+        "设计/construct.gb": [
+          [
+            597,
+            131
+          ]
+        ],
+        "设计/controls-v2/pEGFP-N1-annotated.gb": [],
+        "设计/controls-v2/TFEB-WT-EGFP.gb": [
+          [
+            597,
+            131
+          ]
+        ],
+        "设计/controls-v2/TFEB-S142A-EGFP.gb": [
+          [
+            597,
+            131
+          ]
+        ],
+        "设计/controls-v2/TFEB-S211A-EGFP.gb": [
+          [
+            597,
+            131
+          ]
+        ],
+        "设计/controls-v2/TFEB-S142A-S211A-EGFP.gb": [
+          [
+            597,
+            131
+          ]
+        ],
+        "设计/research-v3/TFEB-3A-EGFP.gb": [
+          [
+            597,
+            131
+          ]
+        ],
+        "设计/research-v3/TFEB-3T-EGFP.gb": [
+          [
+            597,
+            131
+          ]
+        ],
+        "设计/research-v3/TFEB-WT-untagged.gb": [
+          [
+            597,
+            131
+          ]
+        ],
+        "设计/research-v3/TFEB-3A-untagged.gb": [
+          [
+            597,
+            131
+          ]
+        ],
+        "设计/research-v3/TFEB-3T-untagged.gb": [
+          [
+            597,
+            131
+          ]
+        ],
+        "设计/linker-v4/TFEB-WT-linker.gb": [
+          [
+            597,
+            131
+          ]
+        ],
+        "设计/linker-v4/TFEB-3A-linker.gb": [
+          [
+            597,
+            131
+          ]
+        ]
+      },
+      "blast_on_target_products": []
+    }
+  ],
+  "sirna": [
+    {
+      "id": "siTFEB-1",
+      "passed": true,
+      "checks": {
+        "target_at_stated_position": true,
+        "binds_once_on_sense_strand_and_not_on_reverse": true,
+        "inside_3utr": true,
+        "gc_within_declared_limit_and_matches_table": true,
+        "no_4_runs": true,
+        "sense_is_target_plus_dTdT": true,
+        "antisense_is_reverse_complement_plus_dTdT": true,
+        "ui_tei_tier_consistent_with_sequence": true,
+        "no_gc_stretch_beyond_limit": true,
+        "outside_qpcr_amplicon_TFEB-3UTR": true,
+        "outside_qpcr_amplicon_TFEB-CDS-shared": true,
+        "present_once_in_all_five_TFEB_variants": true,
+        "absent_from_every_construct": true,
+        "blast_guide_flag_count_matches_table": true,
+        "blast_passenger_flag_count_matches_table": true,
+        "blast_hits_own_gene": true
+      },
+      "ui_tei_tier": 5,
+      "full_ui_tei_rules": false,
+      "own_gene_transcripts": 10,
+      "clean_of_guide_flags": true,
+      "residual_guide_flags": "none",
+      "passenger_flags": 0
+    },
+    {
+      "id": "siTFEB-2",
+      "passed": true,
+      "checks": {
+        "target_at_stated_position": true,
+        "binds_once_on_sense_strand_and_not_on_reverse": true,
+        "inside_3utr": true,
+        "gc_within_declared_limit_and_matches_table": true,
+        "no_4_runs": true,
+        "sense_is_target_plus_dTdT": true,
+        "antisense_is_reverse_complement_plus_dTdT": true,
+        "ui_tei_tier_consistent_with_sequence": true,
+        "no_gc_stretch_beyond_limit": true,
+        "outside_qpcr_amplicon_TFEB-3UTR": true,
+        "outside_qpcr_amplicon_TFEB-CDS-shared": true,
+        "present_once_in_all_five_TFEB_variants": true,
+        "absent_from_every_construct": true,
+        "blast_guide_flag_count_matches_table": true,
+        "blast_passenger_flag_count_matches_table": true,
+        "blast_hits_own_gene": true
+      },
+      "ui_tei_tier": 5,
+      "full_ui_tei_rules": false,
+      "own_gene_transcripts": 10,
+      "clean_of_guide_flags": false,
+      "residual_guide_flags": "FZD7 NM_003507 16/19 (seed+>=16/19)",
+      "passenger_flags": 8
+    },
+    {
+      "id": "siRPTOR-1",
+      "passed": true,
+      "checks": {
+        "target_at_stated_position": true,
+        "binds_once_on_sense_strand_and_not_on_reverse": true,
+        "inside_3utr": true,
+        "gc_within_declared_limit_and_matches_table": true,
+        "no_4_runs": true,
+        "sense_is_target_plus_dTdT": true,
+        "antisense_is_reverse_complement_plus_dTdT": true,
+        "ui_tei_tier_consistent_with_sequence": true,
+        "no_gc_stretch_beyond_limit": true,
+        "outside_qpcr_amplicon_RPTOR": true,
+        "blast_guide_flag_count_matches_table": true,
+        "blast_passenger_flag_count_matches_table": true,
+        "blast_hits_own_gene": true
+      },
+      "ui_tei_tier": 4,
+      "full_ui_tei_rules": false,
+      "own_gene_transcripts": 2,
+      "clean_of_guide_flags": true,
+      "residual_guide_flags": "none",
+      "passenger_flags": 0
+    },
+    {
+      "id": "siRPTOR-2",
+      "passed": true,
+      "checks": {
+        "target_at_stated_position": true,
+        "binds_once_on_sense_strand_and_not_on_reverse": true,
+        "inside_3utr": true,
+        "gc_within_declared_limit_and_matches_table": true,
+        "no_4_runs": true,
+        "sense_is_target_plus_dTdT": true,
+        "antisense_is_reverse_complement_plus_dTdT": true,
+        "ui_tei_tier_consistent_with_sequence": true,
+        "no_gc_stretch_beyond_limit": true,
+        "outside_qpcr_amplicon_RPTOR": true,
+        "blast_guide_flag_count_matches_table": true,
+        "blast_passenger_flag_count_matches_table": true,
+        "blast_hits_own_gene": true
+      },
+      "ui_tei_tier": 2,
+      "full_ui_tei_rules": false,
+      "own_gene_transcripts": 2,
+      "clean_of_guide_flags": true,
+      "residual_guide_flags": "none",
+      "passenger_flags": 0
+    },
+    {
+      "id": "siRICTOR-1",
+      "passed": true,
+      "checks": {
+        "target_at_stated_position": true,
+        "binds_once_on_sense_strand_and_not_on_reverse": true,
+        "inside_3utr": true,
+        "gc_within_declared_limit_and_matches_table": true,
+        "no_4_runs": true,
+        "sense_is_target_plus_dTdT": true,
+        "antisense_is_reverse_complement_plus_dTdT": true,
+        "ui_tei_tier_consistent_with_sequence": true,
+        "no_gc_stretch_beyond_limit": true,
+        "outside_qpcr_amplicon_RICTOR": true,
+        "blast_guide_flag_count_matches_table": true,
+        "blast_passenger_flag_count_matches_table": true,
+        "blast_hits_own_gene": true
+      },
+      "ui_tei_tier": 1,
+      "full_ui_tei_rules": true,
+      "own_gene_transcripts": 13,
+      "clean_of_guide_flags": true,
+      "residual_guide_flags": "none",
+      "passenger_flags": 0
+    },
+    {
+      "id": "siRICTOR-2",
+      "passed": true,
+      "checks": {
+        "target_at_stated_position": true,
+        "binds_once_on_sense_strand_and_not_on_reverse": true,
+        "inside_3utr": true,
+        "gc_within_declared_limit_and_matches_table": true,
+        "no_4_runs": true,
+        "sense_is_target_plus_dTdT": true,
+        "antisense_is_reverse_complement_plus_dTdT": true,
+        "ui_tei_tier_consistent_with_sequence": true,
+        "no_gc_stretch_beyond_limit": true,
+        "outside_qpcr_amplicon_RICTOR": true,
+        "blast_guide_flag_count_matches_table": true,
+        "blast_passenger_flag_count_matches_table": true,
+        "blast_hits_own_gene": true
+      },
+      "ui_tei_tier": 1,
+      "full_ui_tei_rules": true,
+      "own_gene_transcripts": 13,
+      "clean_of_guide_flags": true,
+      "residual_guide_flags": "none",
+      "passenger_flags": 0
+    },
+    {
+      "id": "siPRKAA1-1",
+      "passed": true,
+      "checks": {
+        "target_at_stated_position": true,
+        "binds_once_on_sense_strand_and_not_on_reverse": true,
+        "inside_3utr": true,
+        "gc_within_declared_limit_and_matches_table": true,
+        "no_4_runs": true,
+        "sense_is_target_plus_dTdT": true,
+        "antisense_is_reverse_complement_plus_dTdT": true,
+        "ui_tei_tier_consistent_with_sequence": true,
+        "no_gc_stretch_beyond_limit": true,
+        "outside_qpcr_amplicon_PRKAA1": true,
+        "blast_guide_flag_count_matches_table": true,
+        "blast_passenger_flag_count_matches_table": true,
+        "blast_hits_own_gene": true
+      },
+      "ui_tei_tier": 1,
+      "full_ui_tei_rules": true,
+      "own_gene_transcripts": 8,
+      "clean_of_guide_flags": true,
+      "residual_guide_flags": "none",
+      "passenger_flags": 0
+    },
+    {
+      "id": "siPRKAA1-2",
+      "passed": true,
+      "checks": {
+        "target_at_stated_position": true,
+        "binds_once_on_sense_strand_and_not_on_reverse": true,
+        "inside_3utr": true,
+        "gc_within_declared_limit_and_matches_table": true,
+        "no_4_runs": true,
+        "sense_is_target_plus_dTdT": true,
+        "antisense_is_reverse_complement_plus_dTdT": true,
+        "ui_tei_tier_consistent_with_sequence": true,
+        "no_gc_stretch_beyond_limit": true,
+        "outside_qpcr_amplicon_PRKAA1": true,
+        "blast_guide_flag_count_matches_table": true,
+        "blast_passenger_flag_count_matches_table": true,
+        "blast_hits_own_gene": true
+      },
+      "ui_tei_tier": 1,
+      "full_ui_tei_rules": true,
+      "own_gene_transcripts": 8,
+      "clean_of_guide_flags": true,
+      "residual_guide_flags": "none",
+      "passenger_flags": 0
+    },
+    {
+      "id": "siPRKAA2-1",
+      "passed": true,
+      "checks": {
+        "target_at_stated_position": true,
+        "binds_once_on_sense_strand_and_not_on_reverse": true,
+        "inside_3utr": true,
+        "gc_within_declared_limit_and_matches_table": true,
+        "no_4_runs": true,
+        "sense_is_target_plus_dTdT": true,
+        "antisense_is_reverse_complement_plus_dTdT": true,
+        "ui_tei_tier_consistent_with_sequence": true,
+        "no_gc_stretch_beyond_limit": true,
+        "outside_qpcr_amplicon_PRKAA2": true,
+        "blast_guide_flag_count_matches_table": true,
+        "blast_passenger_flag_count_matches_table": true,
+        "blast_hits_own_gene": true
+      },
+      "ui_tei_tier": 1,
+      "full_ui_tei_rules": true,
+      "own_gene_transcripts": 3,
+      "clean_of_guide_flags": true,
+      "residual_guide_flags": "none",
+      "passenger_flags": 0
+    },
+    {
+      "id": "siPRKAA2-2",
+      "passed": true,
+      "checks": {
+        "target_at_stated_position": true,
+        "binds_once_on_sense_strand_and_not_on_reverse": true,
+        "inside_3utr": true,
+        "gc_within_declared_limit_and_matches_table": true,
+        "no_4_runs": true,
+        "sense_is_target_plus_dTdT": true,
+        "antisense_is_reverse_complement_plus_dTdT": true,
+        "ui_tei_tier_consistent_with_sequence": true,
+        "no_gc_stretch_beyond_limit": true,
+        "outside_qpcr_amplicon_PRKAA2": true,
+        "blast_guide_flag_count_matches_table": true,
+        "blast_passenger_flag_count_matches_table": true,
+        "blast_hits_own_gene": true
+      },
+      "ui_tei_tier": 1,
+      "full_ui_tei_rules": true,
+      "own_gene_transcripts": 3,
+      "clean_of_guide_flags": true,
+      "residual_guide_flags": "none",
+      "passenger_flags": 0
+    },
+    {
+      "id": "siTFE3-1",
+      "passed": true,
+      "checks": {
+        "target_at_stated_position": true,
+        "binds_once_on_sense_strand_and_not_on_reverse": true,
+        "inside_3utr": true,
+        "gc_within_declared_limit_and_matches_table": true,
+        "no_4_runs": true,
+        "sense_is_target_plus_dTdT": true,
+        "antisense_is_reverse_complement_plus_dTdT": true,
+        "ui_tei_tier_consistent_with_sequence": true,
+        "no_gc_stretch_beyond_limit": true,
+        "outside_qpcr_amplicon_TFE3": true,
+        "blast_guide_flag_count_matches_table": true,
+        "blast_passenger_flag_count_matches_table": true,
+        "blast_hits_own_gene": true
+      },
+      "ui_tei_tier": 1,
+      "full_ui_tei_rules": true,
+      "own_gene_transcripts": 4,
+      "clean_of_guide_flags": true,
+      "residual_guide_flags": "none",
+      "passenger_flags": 7
+    },
+    {
+      "id": "siTFE3-2",
+      "passed": true,
+      "checks": {
+        "target_at_stated_position": true,
+        "binds_once_on_sense_strand_and_not_on_reverse": true,
+        "inside_3utr": true,
+        "gc_within_declared_limit_and_matches_table": true,
+        "no_4_runs": true,
+        "sense_is_target_plus_dTdT": true,
+        "antisense_is_reverse_complement_plus_dTdT": true,
+        "ui_tei_tier_consistent_with_sequence": true,
+        "no_gc_stretch_beyond_limit": true,
+        "outside_qpcr_amplicon_TFE3": true,
+        "blast_guide_flag_count_matches_table": true,
+        "blast_passenger_flag_count_matches_table": true,
+        "blast_hits_own_gene": true
+      },
+      "ui_tei_tier": 2,
+      "full_ui_tei_rules": false,
+      "own_gene_transcripts": 4,
+      "clean_of_guide_flags": true,
+      "residual_guide_flags": "none",
+      "passenger_flags": 0
+    }
+  ],
+  "refseq_records_cached": {
+    "CTSD_genomic_NC_000011.10_1752754-1763926_minus.gb": "NC_000011.10",
+    "HPRT1_genomic_NC_000023.11_134460164-134500667_plus.gb": "NC_000023.11",
+    "LAMP1_genomic_NC_000013.11_113297238-113323671_plus.gb": "NC_000013.11",
+    "MCOLN1_genomic_NC_000019.10_7522623-7534008_plus.gb": "NC_000019.10",
+    "NM_000194.3.gb": "NM_000194.3",
+    "NM_000194.gb": "NM_000194.3",
+    "NM_001002.4.gb": "NM_001002.4",
+    "NM_001002.gb": "NM_001002.4",
+    "NM_001167827.gb": "NM_001167827.3",
+    "NM_001271943.gb": "NM_001271943.2",
+    "NM_001271944.gb": "NM_001271944.2",
+    "NM_001271945.gb": "NM_001271945.2",
+    "NM_001909.5.gb": "NM_001909.5",
+    "NM_001909.gb": "NM_001909.5",
+    "NM_003194.5.gb": "NM_003194.5",
+    "NM_003194.gb": "NM_003194.5",
+    "NM_003900.5.gb": "NM_003900.5",
+    "NM_003900.gb": "NM_003900.5",
+    "NM_005561.4.gb": "NM_005561.4",
+    "NM_005561.gb": "NM_005561.4",
+    "NM_006251.6.gb": "NM_006251.6",
+    "NM_006251.gb": "NM_006251.6",
+    "NM_006252.4.gb": "NM_006252.4",
+    "NM_006252.gb": "NM_006252.4",
+    "NM_006521.6.gb": "NM_006521.6",
+    "NM_006521.gb": "NM_006521.6",
+    "NM_007162.3.gb": "NM_007162.3",
+    "NM_020533.3.gb": "NM_020533.3",
+    "NM_020533.gb": "NM_020533.3",
+    "NM_020761.3.gb": "NM_020761.3",
+    "NM_020761.gb": "NM_020761.3",
+    "NM_152756.5.gb": "NM_152756.5",
+    "NM_152756.gb": "NM_152756.5",
+    "PRKAA1_genomic_NC_000005.10_40759388-40798373_minus.gb": "NC_000005.10",
+    "PRKAA2_genomic_NC_000001.11_56645313-56715334_plus.gb": "NC_000001.11",
+    "RICTOR_genomic_NC_000005.10_38937919-39074398_minus.gb": "NC_000005.10",
+    "RPLP0_genomic_NC_000012.12_120196698-120201110_minus.gb": "NC_000012.12",
+    "RPTOR_genomic_NC_000017.11_80544837-80966367_plus.gb": "NC_000017.11",
+    "SQSTM1_genomic_NC_000005.10_179806392-179838077_plus.gb": "NC_000005.10",
+    "TBP_genomic_NC_000006.12_170554368-170572858_plus.gb": "NC_000006.12",
+    "TFE3_genomic_NC_000023.11_49028725-49043356_minus.gb": "NC_000023.11",
+    "TFEB_genomic_NC_000006.12_41683977-41736222_minus.gb": "NC_000006.12"
+  },
+  "input_sha256": {
+    "设计/oligos-v5/blast/primer-specificity.json": "011680fe571df937d008f51ea0f5bd6d6d2462e3dad6e6ba25eb9230fc6682cf",
+    "设计/oligos-v5/blast/primers-batch1-query.fasta": "12cbbc5228956ddaa133e0bc4c2d9d8511c20783620a01ef3860e6b57fa97cee",
+    "设计/oligos-v5/blast/primers-batch1.xml.gz": "80214c1fba4817d1f9e999d2d5c1d0af1660660404763736b6e8d6fe90b2e859",
+    "设计/oligos-v5/blast/primers-batch2-query.fasta": "aecf45f9fb910e96275ed3c63bbe203af7f69feb35565cf4a2ee9f9975b502ce",
+    "设计/oligos-v5/blast/primers-batch2.xml.gz": "0ab37dde934bb8ef55057b75b418d9c1fcf01d112c750aeddb7d48cdb32d565a",
+    "设计/oligos-v5/blast/primers-batch3-query.fasta": "a9be375d92f1b34257bbed3c15d806ad7ded16a1382b7e9cc78421edc90c4ab8",
+    "设计/oligos-v5/blast/primers-batch3.xml.gz": "c9913e2cfc5d1185de099c10a9fc701561df003bafb6bf6c79e94b5d3192a02d",
+    "设计/oligos-v5/blast/primers-batch4-query.fasta": "10a2753bd93ed0458de612d5a4206598f80684ccee8d55d935221ceb14578266",
+    "设计/oligos-v5/blast/primers-batch4.xml.gz": "9eb8abad05b722ff5d87d66cee644ba9b2186af6817f22f2b83bffe2d7e198d5",
+    "设计/oligos-v5/blast/sirna-query.fasta": "2f45b1b4e5212ad392ae5d832016ea2fc3514317abeddc32deb532c6a7011823",
+    "设计/oligos-v5/blast/sirna-round1-candidates.json": "443208e28ba9e7f473339027411d190091b67804cc7bee828061efb1825d8234",
+    "设计/oligos-v5/blast/sirna-round1-query.fasta": "f5f7699d2c3a3177ecce9dedeef25f609badb7ac937e7bbb86ddad5abb850ffb",
+    "设计/oligos-v5/blast/sirna-round1-specificity.json": "c253c719774f7128919eb03252ba1282c1b68aa0efd6e5dfcb50432100c4b108",
+    "设计/oligos-v5/blast/sirna-round1.xml.gz": "419e34f147dd0924c2dd1631e2029befbc1bc41631331d2be8d0e0ccf95c71c9",
+    "设计/oligos-v5/blast/sirna-round2-candidates.json": "d0c43137f28de555fb715fee8c6a2f73cc8ca2d4ab500897e2ebd11fb63c30f3",
+    "设计/oligos-v5/blast/sirna-round2-query.fasta": "339dea6633973f212ada4b8ba2ae039481cbea37923233a05a0c97f678da548e",
+    "设计/oligos-v5/blast/sirna-round2-specificity.json": "1896c9273c84597276d78ae1e3fa74093e9114ab3bc1c68566b51cbb06a20609",
+    "设计/oligos-v5/blast/sirna-round2.xml.gz": "a00dc55db3699ef6787f22fabfda7a31996fe1cd8e47ca3d7753974e41cb7442",
+    "设计/oligos-v5/blast/sirna-round3-candidates.json": "61a761b21b08bdd9cf3dc4f68b2c2b3b05e53aad8fd25119e6ba423a8b285b4b",
+    "设计/oligos-v5/blast/sirna-round3-query.fasta": "8fb89d0a3e577c7ea7a6295bd59ceee4b673af33b1102e37da8fe7f79dc518b8",
+    "设计/oligos-v5/blast/sirna-round3-specificity.json": "eac2cbc9bda74a341f572bf27999f249ffe969e52328ace282c79f1fa7c74729",
+    "设计/oligos-v5/blast/sirna-round3.xml.gz": "024fa583d89b790ab08e2b05ffce8549829bb93f93c94a005ba04ffa17b33b8c",
+    "设计/oligos-v5/blast/sirna-specificity.json": "67538dc35b8647f620d7dc69966b01a225038e5a9cc0f85308f52aa114644b81",
+    "设计/oligos-v5/blast/sirna.xml.gz": "11244da41a8ec523c4bce7a56bfa0073ca8e2e2a612e940a0aab35807ff0bf64",
+    "设计/oligos-v5/ncbi/CTSD_genomic_NC_000011.10_1752754-1763926_minus.gb": "a200b914284e7248f957ba1c66f4f55ae38bfe7ba0469d42669e3b32b0a4d949",
+    "设计/oligos-v5/ncbi/HPRT1_genomic_NC_000023.11_134460164-134500667_plus.gb": "d2962ec0f4717fe7fe7d2770268cff5b7c2eee1e6276d7520f420ba76130698c",
+    "设计/oligos-v5/ncbi/LAMP1_genomic_NC_000013.11_113297238-113323671_plus.gb": "1c96936c50e93e825cacb8dd4b50aa4e00b1dd779d6377f3c9440f31b46c0af6",
+    "设计/oligos-v5/ncbi/MCOLN1_genomic_NC_000019.10_7522623-7534008_plus.gb": "919061764abe2a94d9c5cc1c434223f77c9c46966aa8d2c381138bda674f1c40",
+    "设计/oligos-v5/ncbi/NM_000194.3.gb": "92da7cd4d272b043e37209b9bc8affda7939f1bcd595677c98280a1146707a31",
+    "设计/oligos-v5/ncbi/NM_000194.gb": "92da7cd4d272b043e37209b9bc8affda7939f1bcd595677c98280a1146707a31",
+    "设计/oligos-v5/ncbi/NM_001002.4.gb": "87e9c141f08770d3f6e627c267cfb293257a881651a8923c500ea31f3bb82507",
+    "设计/oligos-v5/ncbi/NM_001002.gb": "87e9c141f08770d3f6e627c267cfb293257a881651a8923c500ea31f3bb82507",
+    "设计/oligos-v5/ncbi/NM_001167827.gb": "f0cc715deb7372efc4fc476dde7d4e305874071b03789570e087d30bf133e8ce",
+    "设计/oligos-v5/ncbi/NM_001271943.gb": "391d602def4e11fbc88a1ec83a1fd077d52977d253dd4a4f7a91b06c6ad83244",
+    "设计/oligos-v5/ncbi/NM_001271944.gb": "cd30d3cdb8cbc55e46b9865c0a6df141371d350eea1c5d76230e43fc059b3370",
+    "设计/oligos-v5/ncbi/NM_001271945.gb": "8ca225619116c1a5caa728c7fcf26f7f092f451668294c44d2dd4c46b4227ec7",
+    "设计/oligos-v5/ncbi/NM_001909.5.gb": "b96cc2c67ceb14e5043e9e95f8f98fb9abbd8a290c212dea6fc9fee7f8e02b68",
+    "设计/oligos-v5/ncbi/NM_001909.gb": "b96cc2c67ceb14e5043e9e95f8f98fb9abbd8a290c212dea6fc9fee7f8e02b68",
+    "设计/oligos-v5/ncbi/NM_003194.5.gb": "1ce6cc77fff48a26b1b2ccaf50e0e334d7dd665f6e3c15cb538239c9ef9fd5b2",
+    "设计/oligos-v5/ncbi/NM_003194.gb": "1ce6cc77fff48a26b1b2ccaf50e0e334d7dd665f6e3c15cb538239c9ef9fd5b2",
+    "设计/oligos-v5/ncbi/NM_003900.5.gb": "bc1872a9d5b59e0eda590a7d5815bb8b54218a89ac776ffd6c8b5349c621f721",
+    "设计/oligos-v5/ncbi/NM_003900.gb": "bc1872a9d5b59e0eda590a7d5815bb8b54218a89ac776ffd6c8b5349c621f721",
+    "设计/oligos-v5/ncbi/NM_005561.4.gb": "3b86cc55ad6feb0d2d0c64503870fc818649d0cbd5f7afd057588a7e1c4ea1ad",
+    "设计/oligos-v5/ncbi/NM_005561.gb": "3b86cc55ad6feb0d2d0c64503870fc818649d0cbd5f7afd057588a7e1c4ea1ad",
+    "设计/oligos-v5/ncbi/NM_006251.6.gb": "a3943c76a3f09e19e911428a02071355c511f1501cfd9e36e8fe0c190cc0da06",
+    "设计/oligos-v5/ncbi/NM_006251.gb": "a3943c76a3f09e19e911428a02071355c511f1501cfd9e36e8fe0c190cc0da06",
+    "设计/oligos-v5/ncbi/NM_006252.4.gb": "83b5a988e228f53909cc372f0cac87216937522cda0c57c5b5f5bb5142792854",
+    "设计/oligos-v5/ncbi/NM_006252.gb": "83b5a988e228f53909cc372f0cac87216937522cda0c57c5b5f5bb5142792854",
+    "设计/oligos-v5/ncbi/NM_006521.6.gb": "fffd1ff981a61d100f7e0eec7380907ee06e0980765a16281bc54f648a74d4ba",
+    "设计/oligos-v5/ncbi/NM_006521.gb": "fffd1ff981a61d100f7e0eec7380907ee06e0980765a16281bc54f648a74d4ba",
+    "设计/oligos-v5/ncbi/NM_007162.3.gb": "b5224b01c9f0eeca9ea7b05c5af8021f686a657099a18a62d1989eadefad0594",
+    "设计/oligos-v5/ncbi/NM_020533.3.gb": "663a10d96c59d027baf5f9c8c83100a2524339c5448d8bfe06a4e29ac577d279",
+    "设计/oligos-v5/ncbi/NM_020533.gb": "663a10d96c59d027baf5f9c8c83100a2524339c5448d8bfe06a4e29ac577d279",
+    "设计/oligos-v5/ncbi/NM_020761.3.gb": "0711489e22237c097bb06f59da5fa620f05b4567fe18ebd06e537b5ad0d5ab32",
+    "设计/oligos-v5/ncbi/NM_020761.gb": "0711489e22237c097bb06f59da5fa620f05b4567fe18ebd06e537b5ad0d5ab32",
+    "设计/oligos-v5/ncbi/NM_152756.5.gb": "97d807a6bfbcdeaec830452295d3fa9cbbdcfb4167e156a616e5690e34b74f97",
+    "设计/oligos-v5/ncbi/NM_152756.gb": "97d807a6bfbcdeaec830452295d3fa9cbbdcfb4167e156a616e5690e34b74f97",
+    "设计/oligos-v5/ncbi/PRKAA1_genomic_NC_000005.10_40759388-40798373_minus.gb": "fbd7e553e123770588e78df154506b8d24619d83921bf5175a65857d963eb0a1",
+    "设计/oligos-v5/ncbi/PRKAA2_genomic_NC_000001.11_56645313-56715334_plus.gb": "1a4a2a0671a2308114aa5e37637304accd32e6a898509ef14804cc4c906d7d51",
+    "设计/oligos-v5/ncbi/RICTOR_genomic_NC_000005.10_38937919-39074398_minus.gb": "81f9c065e852126f5eab49cd4ffe8622f44c1cceda176babb25f5b3bcb32eada",
+    "设计/oligos-v5/ncbi/RPLP0_genomic_NC_000012.12_120196698-120201110_minus.gb": "da0ada29931e628661150b055e66a0f082665c05876ad27029097ab8308c2940",
+    "设计/oligos-v5/ncbi/RPTOR_genomic_NC_000017.11_80544837-80966367_plus.gb": "5d34cc1c87eee16032dd0add03a17a984f6c00444695cd13fb8441f6dbe6fd7a",
+    "设计/oligos-v5/ncbi/SQSTM1_genomic_NC_000005.10_179806392-179838077_plus.gb": "b2c9b7891b9ae0dfed0775d0224fc68ada879d894bb9708ed9a41fd4c915aed7",
+    "设计/oligos-v5/ncbi/TBP_genomic_NC_000006.12_170554368-170572858_plus.gb": "37b7f36b1e0a3e1e04ae24c0e040bcd0595791d13f8dca6c7a423fe1dca4842e",
+    "设计/oligos-v5/ncbi/TFE3_genomic_NC_000023.11_49028725-49043356_minus.gb": "fd1adcfaf2fc642142557d59380360108eea5d145ec0fd54ea466720c6d636db",
+    "设计/oligos-v5/ncbi/TFEB_genomic_NC_000006.12_41683977-41736222_minus.gb": "c05bad1c32bb77fdba9cae6659e8d8115785529b441e30fda3a0948ff6ab6ab5",
+    "设计/oligos-v5/qpcr-candidates.json": "08c04fc51296d31e44afce2c9ff80171601b71ac99c8eb5f7dce916e665b71ef",
+    "设计/oligos-v5/qpcr-selection.json": "61d81859ede9b063d5f1c8014093caa401bcebc77c990e8e7ce5bf35c6f59502",
+    "设计/oligos-v5/qpcr_primers.tsv": "1a091909ee1e2b5cfbb407841c6af40c1917ccd41a83a91948fb5ddea4a20610",
+    "设计/oligos-v5/sirna-candidates.json": "bf0f0f7b58b7cbb20a40a569e48491bb5fe8c5a6d7ae7acaf515c5b9448371b4",
+    "设计/oligos-v5/sirna-selection.json": "2146c98ca596879f1f9b35956c0bea1c9f3c968c931e2a572e8d6a25c04c765a",
+    "设计/oligos-v5/sirna_targets.tsv": "fdadec5b691c666b11c13a8762a9b66d4dd97515c21c95812364d8f918749b66"
+  },
+  "limitations": [
+    "BLAST was run against human RefSeq RNA only; genomic DNA, processed pseudogenes and SNPs under the primer sites were not screened.",
+    "Primer Tm values are nearest-neighbour estimates (primer3-py, SantaLucia 1998) under the stated salts, not measured melting temperatures.",
+    "The siRNAs are computationally designed against RefSeq 3' UTRs and are not experimentally validated; knockdown must be confirmed by RT-qPCR and immunoblot.",
+    "Amplification efficiency, single-product melt curves and dynamic range of each qPCR assay are not tested.",
+    "The 3' UTR assay for TFEB lies in a single exon and cannot exclude genomic DNA; a no-RT control is required."
+  ]
+}
