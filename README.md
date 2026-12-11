@@ -14,6 +14,10 @@
 
 2026-10-25 Claude 独立复查进一步补设计：主要估计量改为架构依赖的 3A 效应 A_M、A_T 及其差 C，新增 Akt/S467、HeLa 缺 LKB1、主终点靶基因预选、TFE3 背景前置、数值成功标准等，并重新设计两个 linker-only 质粒（`设计/linker-v4/`，条件模块 R06）。正文同时删除防御性写作，重画时间表与研究设计图。详见 [Claude 独立审稿复查](docs/10-25%20Claude独立审稿复查与措辞修订.md)。
 
+2026-12-05 补齐评分点缺口：新增 Q5 定点突变引物（11 条、10 个反应）、15 个 qPCR assay 与 6 个基因各 2 条 siRNA 的序列、独立的材料与试剂表，并新增研究模块 R07（4×CLEAR 双荧光素酶报告基因）和 R08（HEK293 第二细胞系）。所有寡核苷酸与质粒都是计算设计并经 in silico 核查，没有订购、合成或实验验证。依据与限制见 [补充项设计依据](docs/12-05%20补充项设计依据.md)。学号不入库：提交版用 git 忽略的 `报告/submission.tex` 构建，入库的 `报告/main.pdf` 只含姓名。
+
+2026-12-11 报告改为“正文 + 补充材料（SI）”结构：正文（双栏）只讲设计与预期结果，材料与试剂、克隆与细胞方法、全部寡核苷酸表、质粒图和执行计划移到参考文献之后的 SI（编号 S1–S6，单栏）；PDF 共 28 页。实验设计、估计量与计数没有改变。过程与核验见 [STATUS](docs/STATUS.md)。
+
 以下为已合并 B-v1 的历史基线；其独立验收不自动覆盖本次新增细胞方案。
 
 截至 2026-10-23，B 的 P0–P9 已完成并通过父会话独立总验收，[PR #4](https://github.com/siyuanj/tfeb-experimental-design/pull/4) 已合并到 `main`；交付见 [验收记录](docs/B验收记录.md)。B-v1 固定为人 TFEB `NM_007162.3` / `NP_009093.1`、pEGFP-N1 空载体 `U55762.1` 与 C 端 EGFP 融合。序列设计经本地独立路径验收：最终质粒 6134 bp，融合蛋白 722 aa，理论未修饰平均质量约 80.425 kDa；英文 PDF 为 14 页。阶段结果以 [B 执行进度](docs/B执行进度.md) 与 [STATUS](docs/STATUS.md) 的实际证据为准。
@@ -40,6 +44,9 @@
 | `设计/construct_spec.json`、`construct.gb`、`construct.fasta` | 唯一设计参数及可导入序列工具的最终构建 |
 | `设计/primers.tsv`、`expected_fragments.tsv`、`sanger_coverage.tsv` | 完整引物、鉴定预测及测序覆盖 |
 | `设计/linker-v4/` | R06 条件模块的两个 linker-only 质粒（WT/3A，5,417 bp）、清单与独立核查 |
+| `设计/oligos-v5/` | 突变引物（`mutagenesis_*`）、qPCR 引物（`qpcr_primers.tsv`）、siRNA 靶点（`sirna_targets.tsv`）、核查记录、NCBI 记录与 BLAST 缓存；入口 `README.md` |
+| `设计/reporter-v5/` | R07 的 pGL3P-4xCLEAR 与突变对照质粒（GenBank/FASTA）、报告寡核苷酸与核查 |
+| `scripts/B-oligos/` | 上述寡核苷酸的设计、BLAST、核查脚本，及生成报告表格的 `write_oligo_tex.py` |
 | `资料/B来源索引.tsv`、`资料/序列/` | 来源台账、带版本原始记录与派生参考序列 |
 | `scripts/B-sequence/`、`scripts/B-methods/`、`scripts/B-figures/` | 可复算序列、方法与图表；运行前阅读对应说明 |
 

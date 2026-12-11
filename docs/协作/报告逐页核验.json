@@ -1,312 +1,239 @@
 {
   "status": "passed",
-  "reviewed_pdf_sha256": "5781f01a2e5f674274f94265eb6dd567c009cea9f56ff53818671251689517c9",
-  "page_count": 34,
-  "compilation_record_sha256": "2bcff6acbdc89a31d4a6ea64d0a90fd57d1c4b5b8d6d524530967b4d30ce2278",
+  "reviewed_pdf_sha256": "e65bfbd282bcf1cd8179d721bba6ea647692330cd70e280d31e0b162c0e59034",
+  "page_count": 28,
+  "compilation_record_sha256": "e15adfbf2e19246a6a029159cacc4983f268dc30dc0da3f239501e097246adee",
   "review_actor": "Claude Code direct visual inspection; not human author sign-off",
   "render_dpi": 140,
   "pages": [
     {
       "page": 1,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-01.png",
-      "sha256": "e7f90f51cc512ebf2cfd260cf77641dad9d14982ea9892f4a52bd4ab268c4117",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-a297f72d6a0842d3935cdaf8b51e7d07/page-01.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-01.png",
+      "sha256": "126be63087e277f8da97f654784ac9c645a370e8fdb893ba77d6dbb20f68c646",
+      "findings": "Title block (single column), abstract and keywords; section 1 and 1.1 in two columns.",
+      "inspection_basis": "Directly viewed as one half of a two-page contact sheet built from this exact raster (page height scaled to 1150 px)"
     },
     {
       "page": 2,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-02.png",
-      "sha256": "70e40e750b9b233e322a9d68a51cbdd287b39b11b3d068109cf5c75766a1df72",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-a297f72d6a0842d3935cdaf8b51e7d07/page-02.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-02.png",
+      "sha256": "569c4e630b4f193981eefdd54cce664a960dce00f77078707d675d4217c67eda",
+      "findings": "Figures 1-2 at column width; section 2.1-2.4 with equation (1).",
+      "inspection_basis": "Directly viewed as one half of a two-page contact sheet built from this exact raster (page height scaled to 1150 px)"
     },
     {
       "page": 3,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-03.png",
-      "sha256": "6eafcef195ebfe759339b6d44337643099dd43cf29426967b0dcb0448045283d",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-baed2ce03aa341cc8950c8bfbd1b6407/page-03.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-03.png",
+      "sha256": "60cbb0bfd00728a340718bdd7a1284004faec363987abc5bb11f8c9bb4ff9b2e",
+      "findings": "Table 1 spanning both columns; end of 2.4; 3.1-3.2.",
+      "inspection_basis": "Directly viewed as one half of a two-page contact sheet built from this exact raster (page height scaled to 1150 px)"
     },
     {
       "page": 4,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-04.png",
-      "sha256": "1a721ab4948c8577653a1e7a5ecb37126abbd377682ee8e64f76b8354db1b4c2",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-baed2ce03aa341cc8950c8bfbd1b6407/page-04.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-04.png",
+      "sha256": "e740b83136929835097ee85e80bfd2470a50d19bd4d4bb36d4bb61bc3d256e58",
+      "findings": "3.2-3.4: acceptance gates, expression calibration, equation (2) split over two lines.",
+      "inspection_basis": "Directly viewed as one half of a two-page contact sheet built from this exact raster (page height scaled to 1150 px)"
     },
     {
       "page": 5,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-05.png",
-      "sha256": "8d2260a2d39a8b33de69b3bbeb50b3312589d9d38c12456e956c64d0c9a6866d",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-baed2ce03aa341cc8950c8bfbd1b6407/page-05.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-05.png",
+      "sha256": "c0eda78e0e952ec70432777dc54e70b2947446ab2b104743e830dd34d088d6a9",
+      "findings": "Table 2 and Figure 3 spanning both columns; Table 3 at column width; 3.4 continues.",
+      "inspection_basis": "Directly viewed as one half of a two-page contact sheet built from this exact raster (page height scaled to 1150 px)"
     },
     {
       "page": 6,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-06.png",
-      "sha256": "7f90fef3ab3a9421605779ab40464e815bae6f96c1524117efd188714c378029",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-baed2ce03aa341cc8950c8bfbd1b6407/page-06.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-06.png",
+      "sha256": "60fe3b225c8a32285aea411aca40aab1fd2c7d303ab8d5602a1f6ec765eb0a0a",
+      "findings": "3.5 modules R02-R07; equation (3) split over two lines.",
+      "inspection_basis": "Directly viewed as one half of a two-page contact sheet built from this exact raster (page height scaled to 1150 px)"
     },
     {
       "page": 7,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-07.png",
-      "sha256": "62f1326d2707c56921662af03bc1625b97d9691197d856b37b8ef2df9d00b2b4",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-baed2ce03aa341cc8950c8bfbd1b6407/page-07.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-07.png",
+      "sha256": "33e9b9e495cc05332ced027dc01053aa4bf2c3090fa78e6498ad6d2c28de174b",
+      "findings": "R08, 3.6, Figure 4, section 4.1 and Table 4 at column width.",
+      "inspection_basis": "Directly viewed as one half of a two-page contact sheet built from this exact raster (page height scaled to 1150 px)"
     },
     {
       "page": 8,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-08.png",
-      "sha256": "7d9326aea4e142d7df71f70b8fcdd450f6819434a8725368953dd4b162f01f4f",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-a297f72d6a0842d3935cdaf8b51e7d07/page-08.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-08.png",
+      "sha256": "a95437b63bab3979f5d437f8f6411954bdd940d453fb3d3133fe4a35356eac3e",
+      "findings": "4.2-4.3, section 5, author contributions and AI declaration; the right column ends early.",
+      "inspection_basis": "Directly viewed as one half of a two-page contact sheet built from this exact raster (page height scaled to 1150 px)"
     },
     {
       "page": 9,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-09.png",
-      "sha256": "14b44165045cdf4a27251eab52b056ac58b6d2e0c603e9b7146316cd7a0fe0ce",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-a297f72d6a0842d3935cdaf8b51e7d07/page-09.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-09.png",
+      "sha256": "0b65358c0adae829c4cefb9cbadf03522b57b5e3d69f83cdc55a8e1e712c2418",
+      "findings": "Tables 5 and 6 spanning both columns; lower part of the page blank.",
+      "inspection_basis": "Directly viewed as one half of a two-page contact sheet built from this exact raster (page height scaled to 1150 px)"
     },
     {
       "page": 10,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-10.png",
-      "sha256": "2227695693459a555c90cdac579604f3d63d22d0c61b03f1438dfae16fe0d36e",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-a297f72d6a0842d3935cdaf8b51e7d07/page-10.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-10.png",
+      "sha256": "f83a2ab1a8df9f8d7e12c9ffae860f5e2f138145dd9840fb8e59273823fde8da",
+      "findings": "Return to single column: References 1-21.",
+      "inspection_basis": "Directly viewed as one half of a two-page contact sheet built from this exact raster (page height scaled to 1150 px)"
     },
     {
       "page": 11,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-11.png",
-      "sha256": "ed220cd79296f6fe9b606a4c4e717632369ead976e2960340c7d27d7740264bf",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Directly viewed raster, byte-identical to the final page image"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-11.png",
+      "sha256": "462252009ed0ce7eec38f9e546e59d5f4f08d41c0542b9e3fb9d9387cc188bd3",
+      "findings": "References 22-37; lower part of the page blank.",
+      "inspection_basis": "Directly viewed as one half of a two-page contact sheet built from this exact raster (page height scaled to 1150 px)"
     },
     {
       "page": 12,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-12.png",
-      "sha256": "9fd5e12d16921c01474c7cbdc4e49fc13964415a4193f197960b1eb0a9570767",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Directly viewed raster, byte-identical to the final page image"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-12.png",
+      "sha256": "2d2b033166ce1dfed3e77888fbd792ee2a750d90f7cac469a3db37ad3ad6b957",
+      "findings": "Start of the Supplementary Information; Table S1.",
+      "inspection_basis": "Directly viewed as one half of a two-page contact sheet built from this exact raster (page height scaled to 1150 px)"
     },
     {
       "page": 13,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-13.png",
-      "sha256": "26f69c2d9ee88afe5532be69a384f4b736bc918f3310e6a1d3d42657d995301b",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Directly viewed raster, byte-identical to the final page image"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-13.png",
+      "sha256": "14b7d370af6095ac7903618d265c2308597a1756f8e5eb429967e558f5c141a5",
+      "findings": "Supplementary Information (S2.1-S2.2), single column; raster identical above the footer to page 17 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 14,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-14.png",
-      "sha256": "16d67df3c2a4d77ec9b80b293e45f208e575eb5a7e96959dc6ca43eff8ad978b",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Directly viewed raster, byte-identical to the final page image"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-14.png",
+      "sha256": "8dfcca6bc3d73dc747861b41cb17ccd6bc5b6c1b04ac226b13256972c403bbf1",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 18 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 15,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-15.png",
-      "sha256": "e9299c8a3d008a11d51358c8bc02bebde8404be8ac7175832f1fafdf0226aa4d",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Directly viewed raster, byte-identical to the final page image"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-15.png",
+      "sha256": "45b7bcde8266aeac535987bdd9148c56d11d19200e96cd11da7ac8e1b975e76c",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 19 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 16,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-16.png",
-      "sha256": "f37e164bb23a7bd4204a687868b456cb5dd9d6f25f43fb2dfa371d7a807be0c5",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Directly viewed raster, byte-identical to the final page image"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-16.png",
+      "sha256": "9a44e3b41dd15b6277fdeee5f701ffe078ca13553a136bb7af0bb6a2139a552c",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 20 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 17,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-17.png",
-      "sha256": "400bccb1520244c2307e95a89b77a1308b696e4e525946a8092f448208482b03",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Directly viewed raster, byte-identical to the final page image"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-17.png",
+      "sha256": "0a1a6b858914a6542506f04ed89e30f735f821705c2d1c50894a7f09596770d9",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 21 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 18,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-18.png",
-      "sha256": "3da1ce0c90da0e8956397dac6a0067f5efbf01fea6c79ed52a21f83108d6f958",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Directly viewed raster, byte-identical to the final page image"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-18.png",
+      "sha256": "a0e914469f3c57d11f4d8d3c659864500e7d9798dbb575872c8c19674f54445b",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 22 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 19,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-19.png",
-      "sha256": "273fa15232ac9aa843265a8c4757321478cfca19498ec6ec0f15d73a22e8e8d5",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Directly viewed raster, byte-identical to the final page image"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-19.png",
+      "sha256": "4d73a36aebb65fd193ec5320dd378140a15e2dfc2eeb772e3b414cfa114cceb3",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 23 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 20,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-20.png",
-      "sha256": "8805766f6778e7de77c7b5a82d1319e9aad45bacb1e9b8b225cfc2dd06f3ffed",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Directly viewed raster, byte-identical to the final page image"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-20.png",
+      "sha256": "5d7cca1ea04273879ed6db49de7436e24e586cf06bcd142be761da79c0b34470",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 24 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 21,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-21.png",
-      "sha256": "26a687b7d97600553eb66b6c040e5d7d80b04172ce2029b5a310a975d9197a33",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-3879806109ad4144889a0a5e42991b52/page-21.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-21.png",
+      "sha256": "8d1dcc22b16fa8108a4aae8038edd1190ad07e644903edd0c52216b21e7028d4",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 25 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 22,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-22.png",
-      "sha256": "940343a0285f1e45f01d4275bdebafd50d49700369cf2730ddabb8fa69d385b7",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-cd58a9bd3893442ba4e518c0643ff4c8/page-22.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-22.png",
+      "sha256": "32f3c5f798371254e455072896eda6a91d7b217dccd5053a1e2c9a14b40ddbda",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 26 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 23,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-23.png",
-      "sha256": "d665b19ae48391005f71059f2840d08635dfd61a9508a0a1ec27f670829ffe66",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-cd58a9bd3893442ba4e518c0643ff4c8/page-23.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-23.png",
+      "sha256": "58201ff33d9368f39dd32e2045d387006e94ec8767e489e8a442b6e5bc5d1248",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 27 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 24,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-24.png",
-      "sha256": "3b230e5831e097e958e295ab18d79767ee56b22d27455f83f1fd66cfac3ea42a",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-cd58a9bd3893442ba4e518c0643ff4c8/page-24.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-24.png",
+      "sha256": "3a02c8119bc9628cb54ae4ecddff939ad1e85c2165be1af5ac9b6718e655e037",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 28 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 25,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-25.png",
-      "sha256": "a69989dfa9de9a99f90e243af2df6fa957d5ca6d2b927a0da51e0d4f3f62d18a",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-cd58a9bd3893442ba4e518c0643ff4c8/page-25.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-25.png",
+      "sha256": "e62729b7dad490be64eca17ac568e3feabab741ab0012d496618a14d3b386a94",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 29 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 26,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-26.png",
-      "sha256": "cc73fe927c0ff30d3f174d3cb4ff6054e5de8ccc271ee2d7c9047fca710de7df",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-cd58a9bd3893442ba4e518c0643ff4c8/page-26.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-26.png",
+      "sha256": "255264d02c931fbd3042e8e966186b247497197111de46ffb1538bed94b5bb9c",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 30 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 27,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-27.png",
-      "sha256": "85a3fe78bf0dedd832caf6c7479b67b597665652530327d288ac13d0fcf15590",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-cd58a9bd3893442ba4e518c0643ff4c8/page-27.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-27.png",
+      "sha256": "a000d2fb45ab96184218ac68e037c83f83430e7d39aabdc8b2bf57ab0c3c9966",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 31 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     },
     {
       "page": 28,
       "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-28.png",
-      "sha256": "ef00224680f88cbe39e86c1be513658a2b5108b3dbd8ef48d83be01b7225ebb0",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-a297f72d6a0842d3935cdaf8b51e7d07/page-28.png"
-    },
-    {
-      "page": 29,
-      "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-29.png",
-      "sha256": "1d6e30f48327a397c665a6a074b991c85278e19e425d10f973d775979ca8a75d",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-a297f72d6a0842d3935cdaf8b51e7d07/page-29.png"
-    },
-    {
-      "page": 30,
-      "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-30.png",
-      "sha256": "30e41e815c965e7814b7409a49093cc3ba9bd14a2d9cbaf8d7d8e3464d4e4ae4",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-f659ca2589e34197865e6a2c2a9aef70/page-30.png"
-    },
-    {
-      "page": 31,
-      "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-31.png",
-      "sha256": "52f7fce5c3a600d385a84585ca3645ad33f8252d6bd1b771edfd5a6b708898f5",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-f659ca2589e34197865e6a2c2a9aef70/page-31.png"
-    },
-    {
-      "page": 32,
-      "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-32.png",
-      "sha256": "5ae5e80a1ef8198729fb45764b2620e2230fefbe99eb820e4a9ff1fb5556fb57",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-f659ca2589e34197865e6a2c2a9aef70/page-32.png"
-    },
-    {
-      "page": 33,
-      "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-33.png",
-      "sha256": "4d415321e8fef9488326f60742f0906064a4780e0a0a41aa61ddec257398c163",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-f659ca2589e34197865e6a2c2a9aef70/page-33.png"
-    },
-    {
-      "page": 34,
-      "status": "visually_reviewed",
-      "image": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-34.png",
-      "sha256": "f2671cfcf4bb317b346d5d31e45d8576cb071c6015776e37097eefcb276e94dd",
-      "findings": "Text, equations, tables and figures legible; no clipping, overlap or missing glyphs observed.",
-      "inspection_basis": "Byte-identical to a raster directly viewed in this review",
-      "directly_viewed_matching_image": "报告/build/compile-pages-f659ca2589e34197865e6a2c2a9aef70/page-34.png"
+      "image": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-28.png",
+      "sha256": "17e0f9bcc07c1fcbdfbfe3bf3da8a72df240a668d9ac85627c37dda3a3c76f82",
+      "findings": "Supplementary Information, single column; page raster identical (above the page-number footer) to page 32 of the previously reviewed 32-page single-column build.",
+      "inspection_basis": "Pixel comparison of this raster with the page already reviewed in the 32-page single-column build (identical above the page-number footer); that page was viewed directly in a contact sheet"
     }
   ],
   "limitations": [
-    "Visual inspection of rasters only; scientific content is not certified by this record",
-    "Pages whose raster is byte-identical to an earlier directly viewed page rely on that earlier view",
-    "Panel letters and badges in composed SnapGene panels were checked after the vendor-badge mask fix"
+    "Contact-sheet resolution: layout, clipping, float placement and table integrity were judged; fine text was not proofread character by character",
+    "Two-column main text (pages 1-9); pages 13-28 were matched by pixel comparison to pages reviewed in the previous single-column build rather than viewed again"
   ],
-  "reviewed_at": "2026-10-25T15:02:13.030197-04:00"
+  "reviewed_at": "2026-12-11T11:23:10.684950-05:00"
 }

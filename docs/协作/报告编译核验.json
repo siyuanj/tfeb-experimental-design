@@ -1,8 +1,8 @@
 {
   "status": "passed",
-  "started_at": "2026-10-25T15:01:17.820218-04:00",
+  "started_at": "2026-12-11T11:22:17.884845-05:00",
   "scope": "Compilation and artifact binding only; visual review is separate",
-  "actual_command": "/Library/Developer/CommandLineTools/usr/bin/python3 '/Volumes/Work/课程/TFEB综合实验设计/scripts/B-figures/compile_report.py'",
+  "actual_command": "'/Volumes/Work/课程/10-18 分子生物学实验/.venv-plasmid/bin/python' '/Volumes/Work/课程/TFEB综合实验设计/scripts/B-figures/compile_report.py'",
   "commands": [
     {
       "argv": [
@@ -11,9 +11,9 @@
       ],
       "command": "/opt/homebrew/Cellar/tectonic/0.17.0/bin/tectonic --version",
       "cwd": "/Volumes/Work/课程/TFEB综合实验设计/报告",
-      "started_at": "2026-10-25T15:01:17.873571-04:00",
+      "started_at": "2026-12-11T11:22:17.940120-05:00",
       "returncode": 0,
-      "completed_at": "2026-10-25T15:01:17.895171-04:00"
+      "completed_at": "2026-12-11T11:22:17.955334-05:00"
     },
     {
       "argv": [
@@ -22,9 +22,9 @@
       ],
       "command": "/opt/homebrew/Cellar/poppler/26.10.0/bin/pdftotext -v",
       "cwd": "/Volumes/Work/课程/TFEB综合实验设计/报告",
-      "started_at": "2026-10-25T15:01:17.895345-04:00",
+      "started_at": "2026-12-11T11:22:17.955444-05:00",
       "returncode": 0,
-      "completed_at": "2026-10-25T15:01:17.913539-04:00"
+      "completed_at": "2026-12-11T11:22:17.972677-05:00"
     },
     {
       "argv": [
@@ -33,9 +33,9 @@
       ],
       "command": "/opt/homebrew/Cellar/poppler/26.10.0/bin/pdftoppm -v",
       "cwd": "/Volumes/Work/课程/TFEB综合实验设计/报告",
-      "started_at": "2026-10-25T15:01:17.913689-04:00",
+      "started_at": "2026-12-11T11:22:17.972788-05:00",
       "returncode": 0,
-      "completed_at": "2026-10-25T15:01:17.923994-04:00"
+      "completed_at": "2026-12-11T11:22:17.982284-05:00"
     },
     {
       "argv": [
@@ -44,9 +44,9 @@
       ],
       "command": "/opt/homebrew/Cellar/poppler/26.10.0/bin/pdfinfo -v",
       "cwd": "/Volumes/Work/课程/TFEB综合实验设计/报告",
-      "started_at": "2026-10-25T15:01:17.924137-04:00",
+      "started_at": "2026-12-11T11:22:17.982385-05:00",
       "returncode": 0,
-      "completed_at": "2026-10-25T15:01:17.934415-04:00"
+      "completed_at": "2026-12-11T11:22:17.991478-05:00"
     },
     {
       "argv": [
@@ -59,10 +59,10 @@
       ],
       "command": "/opt/homebrew/Cellar/tectonic/0.17.0/bin/tectonic -X compile --keep-logs --keep-intermediates main.tex",
       "cwd": "/Volumes/Work/课程/TFEB综合实验设计/报告",
-      "started_at": "2026-10-25T15:01:17.934491-04:00",
+      "started_at": "2026-12-11T11:22:17.991510-05:00",
       "output_path": "报告/build/tectonic-output.txt",
       "returncode": 0,
-      "completed_at": "2026-10-25T15:01:19.538766-04:00"
+      "completed_at": "2026-12-11T11:22:19.498573-05:00"
     },
     {
       "argv": [
@@ -73,9 +73,9 @@
       ],
       "command": "/opt/homebrew/Cellar/poppler/26.10.0/bin/pdftotext -layout '/Volumes/Work/课程/TFEB综合实验设计/报告/main.pdf' '/Volumes/Work/课程/TFEB综合实验设计/报告/build/main.txt'",
       "cwd": "/Volumes/Work/课程/TFEB综合实验设计/报告",
-      "started_at": "2026-10-25T15:01:19.539342-04:00",
+      "started_at": "2026-12-11T11:22:19.498985-05:00",
       "returncode": 0,
-      "completed_at": "2026-10-25T15:01:19.592682-04:00"
+      "completed_at": "2026-12-11T11:22:19.554563-05:00"
     },
     {
       "argv": [
@@ -84,13 +84,13 @@
         "-r",
         "140",
         "/Volumes/Work/课程/TFEB综合实验设计/报告/main.pdf",
-        "/Volumes/Work/课程/TFEB综合实验设计/报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page"
+        "/Volumes/Work/课程/TFEB综合实验设计/报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page"
       ],
-      "command": "/opt/homebrew/Cellar/poppler/26.10.0/bin/pdftoppm -png -r 140 '/Volumes/Work/课程/TFEB综合实验设计/报告/main.pdf' '/Volumes/Work/课程/TFEB综合实验设计/报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page'",
+      "command": "/opt/homebrew/Cellar/poppler/26.10.0/bin/pdftoppm -png -r 140 '/Volumes/Work/课程/TFEB综合实验设计/报告/main.pdf' '/Volumes/Work/课程/TFEB综合实验设计/报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page'",
       "cwd": "/Volumes/Work/课程/TFEB综合实验设计/报告",
-      "started_at": "2026-10-25T15:01:19.593008-04:00",
+      "started_at": "2026-12-11T11:22:19.554715-05:00",
       "returncode": 0,
-      "completed_at": "2026-10-25T15:01:27.069087-04:00"
+      "completed_at": "2026-12-11T11:22:25.264634-05:00"
     },
     {
       "argv": [
@@ -99,9 +99,9 @@
       ],
       "command": "/opt/homebrew/Cellar/poppler/26.10.0/bin/pdfinfo '/Volumes/Work/课程/TFEB综合实验设计/报告/main.pdf'",
       "cwd": "/Volumes/Work/课程/TFEB综合实验设计/报告",
-      "started_at": "2026-10-25T15:01:27.069220-04:00",
+      "started_at": "2026-12-11T11:22:25.264696-05:00",
       "returncode": 0,
-      "completed_at": "2026-10-25T15:01:27.087128-04:00"
+      "completed_at": "2026-12-11T11:22:25.280507-05:00"
     }
   ],
   "inputs": {
@@ -161,23 +161,31 @@
     "报告/images/B/research-untagged-plasmids.pdf": "ce4ca56f57f2f178892e92c13af6b2cf2ee53e1f7dea5d0ae8b86996ca3f3d4c",
     "报告/images/B/research-untagged-plasmids.png": "6beba537b3b6b8320f4a18fd8344a1fdec3aea04d44a662b901cae9681017841",
     "报告/images/B/research-untagged-plasmids.svg": "e99b0bcc281369a951072a4ee94210fa80ffbc34ec6ca6146037db2ee44f3959",
-    "报告/main.tex": "e1430184e9877c46d9373da998711025fc12da8d8d5dc0dffea3dfc17739b24b",
-    "报告/references.bib": "cf1432f9f98808b9ad2e2354a7bb43cff9c6bd740acfa4d56e8491946349f4b3",
-    "报告/sections/abstract.tex": "655f8e382b6b81b10019ba4031092fc9934a22175d8a3a0eee07ff1d98c14f58",
-    "报告/sections/background.tex": "012f06776ad90fe733904e695d343316cbff35685048fddd8df65bc45c48e925",
+    "报告/main.tex": "a9effbcb186bc6767e95fd97cba4f5dba1820777ed199e7c58fe1a03de8f68ca",
+    "报告/references.bib": "e6dd4ce43acefd5eecb07a2621c16abf0b5b4b6958bd0cbd6889f6ba32580863",
+    "报告/sections/abstract.tex": "311b1b145fe995f5c44fbf5eb77c38b017eac279c49b4fe78d51f0cd2b7dccbc",
+    "报告/sections/background.tex": "6c37eb7ab5c1f607a1f4cc422b0ec764124b1f8c31cd6140be41ac9e8ebd11a4",
     "报告/sections/construct-values.tex": "0c532eae821598e1760bd78a01fcdb4e80295fac8bc03936cbbc98c14fadd285",
-    "报告/sections/control-constructs.tex": "8e8d1c1b65a98fe5db2bd1df77d2f625f60926508ed0a13fd5dc3ee739b1e419",
-    "报告/sections/declarations.tex": "a2397ddab15956a7bb11125636f99da01a204501fc578d4d8f7d7167199be166",
-    "报告/sections/design.tex": "c4574b234741a9b67bb7cfcf3823b29858535b1c56a55527e1ff53d02f098215",
-    "报告/sections/discussion.tex": "a07e6ea7a9f279cb0ef46dc04bef543326b9ca7aeb658e4a6b0a52a389eecfa5",
-    "报告/sections/expected-results.tex": "6dfd1515842cd8003e22a63d25aab2cddf64512de619f101a6b076e5cf2af43b",
-    "报告/sections/methods-cell.tex": "a96c38ef6790ce212e01ac18206db6bb43d8f1f2d1bf871ad61c944a78c56306",
-    "报告/sections/methods-cloning.tex": "ad7ccafc391a886d0075f0a14891747b4f4bb6ac959eb3c7024a1cd0e9106cc0",
-    "报告/sections/research-extension.tex": "0cb00c8fc1e8856317bfb63237ac71275b58d44845adda57cc902cf8100a363f",
-    "报告/sections/results-cell.tex": "2b2511c1fdb2f9c77fd33c1c30be6ffba7ba866c9e4a9aed36772a6fc714d83a",
-    "报告/sections/results-cloning.tex": "a533533eb8e3768c5d8aa62e43b7df04e753edb9d13e05b3573977887d5cd440",
-    "报告/sections/screening-results.tex": "149dd8ebed23a272d79955e443abc9a1b4c03e2bb37e5fb08fa6f96f913b7c52",
-    "报告/sections/workplan.tex": "27445035e336b89e77c7ce63b7e612a2245df5eea683df7937ec9d12dc7e0238"
+    "报告/sections/control-constructs.tex": "89847f9915928ecaa9c4f8213e7a3603e7e1badd15428d49d4b0c74d79e28568",
+    "报告/sections/declarations.tex": "a3a027205540d725417b844fbaff307228c53d6aa1ffbbc7a3dfb926b7cc893d",
+    "报告/sections/design.tex": "b702a2448e01c523fd43bccb2d4a02d5228c56b43c409680105765f232836863",
+    "报告/sections/discussion.tex": "400de8d4d01e5ad07a93ec5cc12019a2427bfe9565882adcbf9277ca7e8103c0",
+    "报告/sections/execution-plan.tex": "1fb97ee66c0adbf9a4f863b00056543b4a25c020640e6a83986dffae2feb437a",
+    "报告/sections/expected-results.tex": "994462454b3772e7cda9697cae691d7aafd13166a3cf19182739c393ec9d6f44",
+    "报告/sections/extension-methods.tex": "a6cfc36f643d1f2d3d2d05cbf882ef0718eaf6250788384b78235b92fe42a643",
+    "报告/sections/gen-qpcr.tex": "1e86102d87fcc9842892fd1f338206637557f68821c5d8771d89ae29224c75af",
+    "报告/sections/gen-reporter-oligos.tex": "3ad6a8d4dc64d9f4d043b9db6daed0d3f1d1390325b0d44c6d906f724bc5f7af",
+    "报告/sections/gen-sdm-primers.tex": "15d313e0de76831bec3724c4643355f8fbbf6c8a3688bdcf62700e4f20dc31ae",
+    "报告/sections/gen-sdm-reactions.tex": "f5df7f668d2bd7618bafba6e6836e69bc59749f16af42afea9bd51b92857c123",
+    "报告/sections/gen-sirna.tex": "05cf554cbe8be028291e7b07236d168673edcb4f11463f4e137274b1f579e20f",
+    "报告/sections/materials.tex": "513f2a0b107425eab8ddc118d3dfb1baf4d341256bd571346da6f3a7830eb8b6",
+    "报告/sections/methods-cell.tex": "a40c308c80754215500b7da52d3aef0c4b54656a2aabadae3c0c97e41e158701",
+    "报告/sections/methods-cloning.tex": "c43368aa5317ba1f08e5524ec46257215fa7fa5174d559f794732eab95f91f5b",
+    "报告/sections/oligo-values.tex": "a839df7ec9029b35a3aa035c357c4fc1bff1294cec0db66be86d2a75aef56ec7",
+    "报告/sections/research-extension.tex": "c4ddcf514ecf42b511262dcd4ea3e66e6da517e92254db995783cea5426d2608",
+    "报告/sections/results-cell.tex": "3c4108880b290a415bfc4fc9ccd6a9ac9d34a0705306cbc335f7a4c51439567f",
+    "报告/sections/results-cloning.tex": "bd98d637a3be9e6622edde6cfe994c87ea91d11ae4b12ef75a9888441a74c165",
+    "报告/sections/si.tex": "00ab44dba83ba833e840b0b3565ac679e0b24befe523d06869d29636e0a569e6"
   },
   "sequence_gate": {
     "path": "docs/协作/sequence-ready.json",
@@ -279,190 +287,160 @@
       "version_output": "pdfinfo version 26.10.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC"
     }
   },
-  "completed_at": "2026-10-25T15:01:27.152893-04:00",
+  "completed_at": "2026-12-11T11:22:25.297500-05:00",
   "pdf": {
     "path": "报告/main.pdf",
-    "sha256": "5781f01a2e5f674274f94265eb6dd567c009cea9f56ff53818671251689517c9",
-    "pages": 34
+    "sha256": "e65bfbd282bcf1cd8179d721bba6ea647692330cd70e280d31e0b162c0e59034",
+    "pages": 28
   },
   "pdf_text": {
     "path": "报告/build/main.txt",
-    "sha256": "6ce63c8bea7d050ce65736cca2bbb12d5ba31992c9ef24ad495e3f88a6b61d7e"
+    "sha256": "32673ece0e1ab10a3e009363a57805d54a212ef6bb042965c69c392f57a50e9b"
   },
   "compiler_log": {
     "path": "报告/build/tectonic-output.txt",
-    "sha256": "48c4d3c714bf222a56ebbd7a7052f24841204fe1a8667986b2d0ca1d5df91391"
+    "sha256": "477cc8d8083a1a22816a40102a9fe6beed575569026d6c03ad0ffa98f1ba09ab"
   },
   "page_images": [
     {
       "page": 1,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-01.png",
-      "sha256": "e7f90f51cc512ebf2cfd260cf77641dad9d14982ea9892f4a52bd4ab268c4117"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-01.png",
+      "sha256": "126be63087e277f8da97f654784ac9c645a370e8fdb893ba77d6dbb20f68c646"
     },
     {
       "page": 2,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-02.png",
-      "sha256": "70e40e750b9b233e322a9d68a51cbdd287b39b11b3d068109cf5c75766a1df72"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-02.png",
+      "sha256": "569c4e630b4f193981eefdd54cce664a960dce00f77078707d675d4217c67eda"
     },
     {
       "page": 3,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-03.png",
-      "sha256": "6eafcef195ebfe759339b6d44337643099dd43cf29426967b0dcb0448045283d"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-03.png",
+      "sha256": "60cbb0bfd00728a340718bdd7a1284004faec363987abc5bb11f8c9bb4ff9b2e"
     },
     {
       "page": 4,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-04.png",
-      "sha256": "1a721ab4948c8577653a1e7a5ecb37126abbd377682ee8e64f76b8354db1b4c2"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-04.png",
+      "sha256": "e740b83136929835097ee85e80bfd2470a50d19bd4d4bb36d4bb61bc3d256e58"
     },
     {
       "page": 5,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-05.png",
-      "sha256": "8d2260a2d39a8b33de69b3bbeb50b3312589d9d38c12456e956c64d0c9a6866d"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-05.png",
+      "sha256": "c0eda78e0e952ec70432777dc54e70b2947446ab2b104743e830dd34d088d6a9"
     },
     {
       "page": 6,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-06.png",
-      "sha256": "7f90fef3ab3a9421605779ab40464e815bae6f96c1524117efd188714c378029"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-06.png",
+      "sha256": "60fe3b225c8a32285aea411aca40aab1fd2c7d303ab8d5602a1f6ec765eb0a0a"
     },
     {
       "page": 7,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-07.png",
-      "sha256": "62f1326d2707c56921662af03bc1625b97d9691197d856b37b8ef2df9d00b2b4"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-07.png",
+      "sha256": "33e9b9e495cc05332ced027dc01053aa4bf2c3090fa78e6498ad6d2c28de174b"
     },
     {
       "page": 8,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-08.png",
-      "sha256": "7d9326aea4e142d7df71f70b8fcdd450f6819434a8725368953dd4b162f01f4f"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-08.png",
+      "sha256": "a95437b63bab3979f5d437f8f6411954bdd940d453fb3d3133fe4a35356eac3e"
     },
     {
       "page": 9,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-09.png",
-      "sha256": "14b44165045cdf4a27251eab52b056ac58b6d2e0c603e9b7146316cd7a0fe0ce"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-09.png",
+      "sha256": "0b65358c0adae829c4cefb9cbadf03522b57b5e3d69f83cdc55a8e1e712c2418"
     },
     {
       "page": 10,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-10.png",
-      "sha256": "2227695693459a555c90cdac579604f3d63d22d0c61b03f1438dfae16fe0d36e"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-10.png",
+      "sha256": "f83a2ab1a8df9f8d7e12c9ffae860f5e2f138145dd9840fb8e59273823fde8da"
     },
     {
       "page": 11,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-11.png",
-      "sha256": "ed220cd79296f6fe9b606a4c4e717632369ead976e2960340c7d27d7740264bf"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-11.png",
+      "sha256": "462252009ed0ce7eec38f9e546e59d5f4f08d41c0542b9e3fb9d9387cc188bd3"
     },
     {
       "page": 12,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-12.png",
-      "sha256": "9fd5e12d16921c01474c7cbdc4e49fc13964415a4193f197960b1eb0a9570767"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-12.png",
+      "sha256": "2d2b033166ce1dfed3e77888fbd792ee2a750d90f7cac469a3db37ad3ad6b957"
     },
     {
       "page": 13,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-13.png",
-      "sha256": "26f69c2d9ee88afe5532be69a384f4b736bc918f3310e6a1d3d42657d995301b"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-13.png",
+      "sha256": "14b7d370af6095ac7903618d265c2308597a1756f8e5eb429967e558f5c141a5"
     },
     {
       "page": 14,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-14.png",
-      "sha256": "16d67df3c2a4d77ec9b80b293e45f208e575eb5a7e96959dc6ca43eff8ad978b"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-14.png",
+      "sha256": "8dfcca6bc3d73dc747861b41cb17ccd6bc5b6c1b04ac226b13256972c403bbf1"
     },
     {
       "page": 15,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-15.png",
-      "sha256": "e9299c8a3d008a11d51358c8bc02bebde8404be8ac7175832f1fafdf0226aa4d"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-15.png",
+      "sha256": "45b7bcde8266aeac535987bdd9148c56d11d19200e96cd11da7ac8e1b975e76c"
     },
     {
       "page": 16,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-16.png",
-      "sha256": "f37e164bb23a7bd4204a687868b456cb5dd9d6f25f43fb2dfa371d7a807be0c5"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-16.png",
+      "sha256": "9a44e3b41dd15b6277fdeee5f701ffe078ca13553a136bb7af0bb6a2139a552c"
     },
     {
       "page": 17,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-17.png",
-      "sha256": "400bccb1520244c2307e95a89b77a1308b696e4e525946a8092f448208482b03"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-17.png",
+      "sha256": "0a1a6b858914a6542506f04ed89e30f735f821705c2d1c50894a7f09596770d9"
     },
     {
       "page": 18,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-18.png",
-      "sha256": "3da1ce0c90da0e8956397dac6a0067f5efbf01fea6c79ed52a21f83108d6f958"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-18.png",
+      "sha256": "a0e914469f3c57d11f4d8d3c659864500e7d9798dbb575872c8c19674f54445b"
     },
     {
       "page": 19,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-19.png",
-      "sha256": "273fa15232ac9aa843265a8c4757321478cfca19498ec6ec0f15d73a22e8e8d5"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-19.png",
+      "sha256": "4d73a36aebb65fd193ec5320dd378140a15e2dfc2eeb772e3b414cfa114cceb3"
     },
     {
       "page": 20,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-20.png",
-      "sha256": "8805766f6778e7de77c7b5a82d1319e9aad45bacb1e9b8b225cfc2dd06f3ffed"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-20.png",
+      "sha256": "5d7cca1ea04273879ed6db49de7436e24e586cf06bcd142be761da79c0b34470"
     },
     {
       "page": 21,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-21.png",
-      "sha256": "26a687b7d97600553eb66b6c040e5d7d80b04172ce2029b5a310a975d9197a33"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-21.png",
+      "sha256": "8d1dcc22b16fa8108a4aae8038edd1190ad07e644903edd0c52216b21e7028d4"
     },
     {
       "page": 22,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-22.png",
-      "sha256": "940343a0285f1e45f01d4275bdebafd50d49700369cf2730ddabb8fa69d385b7"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-22.png",
+      "sha256": "32f3c5f798371254e455072896eda6a91d7b217dccd5053a1e2c9a14b40ddbda"
     },
     {
       "page": 23,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-23.png",
-      "sha256": "d665b19ae48391005f71059f2840d08635dfd61a9508a0a1ec27f670829ffe66"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-23.png",
+      "sha256": "58201ff33d9368f39dd32e2045d387006e94ec8767e489e8a442b6e5bc5d1248"
     },
     {
       "page": 24,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-24.png",
-      "sha256": "3b230e5831e097e958e295ab18d79767ee56b22d27455f83f1fd66cfac3ea42a"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-24.png",
+      "sha256": "3a02c8119bc9628cb54ae4ecddff939ad1e85c2165be1af5ac9b6718e655e037"
     },
     {
       "page": 25,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-25.png",
-      "sha256": "a69989dfa9de9a99f90e243af2df6fa957d5ca6d2b927a0da51e0d4f3f62d18a"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-25.png",
+      "sha256": "e62729b7dad490be64eca17ac568e3feabab741ab0012d496618a14d3b386a94"
     },
     {
       "page": 26,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-26.png",
-      "sha256": "cc73fe927c0ff30d3f174d3cb4ff6054e5de8ccc271ee2d7c9047fca710de7df"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-26.png",
+      "sha256": "255264d02c931fbd3042e8e966186b247497197111de46ffb1538bed94b5bb9c"
     },
     {
       "page": 27,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-27.png",
-      "sha256": "85a3fe78bf0dedd832caf6c7479b67b597665652530327d288ac13d0fcf15590"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-27.png",
+      "sha256": "a000d2fb45ab96184218ac68e037c83f83430e7d39aabdc8b2bf57ab0c3c9966"
     },
     {
       "page": 28,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-28.png",
-      "sha256": "ef00224680f88cbe39e86c1be513658a2b5108b3dbd8ef48d83be01b7225ebb0"
-    },
-    {
-      "page": 29,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-29.png",
-      "sha256": "1d6e30f48327a397c665a6a074b991c85278e19e425d10f973d775979ca8a75d"
-    },
-    {
-      "page": 30,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-30.png",
-      "sha256": "30e41e815c965e7814b7409a49093cc3ba9bd14a2d9cbaf8d7d8e3464d4e4ae4"
-    },
-    {
-      "page": 31,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-31.png",
-      "sha256": "52f7fce5c3a600d385a84585ca3645ad33f8252d6bd1b771edfd5a6b708898f5"
-    },
-    {
-      "page": 32,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-32.png",
-      "sha256": "5ae5e80a1ef8198729fb45764b2620e2230fefbe99eb820e4a9ff1fb5556fb57"
-    },
-    {
-      "page": 33,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-33.png",
-      "sha256": "4d415321e8fef9488326f60742f0906064a4780e0a0a41aa61ddec257398c163"
-    },
-    {
-      "page": 34,
-      "path": "报告/build/compile-pages-dcdcd9d0414641c78b5ace90f36f986e/page-34.png",
-      "sha256": "f2671cfcf4bb317b346d5d31e45d8576cb071c6015776e37097eefcb276e94dd"
+      "path": "报告/build/compile-pages-7af3872e2113454eb8ea7acc60257fde/page-28.png",
+      "sha256": "17e0f9bcc07c1fcbdfbfe3bf3da8a72df240a668d9ac85627c37dda3a3c76f82"
     }
   ],
   "limitations": [
